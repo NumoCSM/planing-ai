@@ -1,0 +1,891 @@
+[
+  {"code": "1.1", "grade": 1, "week": 1, "hours": 13, "title_lv": "Kā izstāsta un parāda: cik, kur, kāds?", "title_en": "Counting and comparing to 10", "prereq": [], "skills": [
+      {"code": "1.1.1", "text_lv": "Nosaka objektu skaitu. Pārliecinoši skaita uz priekšu un atpakaļ 10 apjomā."},
+      {"code": "1.1.2", "text_lv": "Raksturo un salīdzina dažādus objektus pēc lieluma, formas vai citām pazīmēm."},
+      {"code": "1.1.3", "text_lv": "Salīdzina garumus (īsāks, garāks, vienāds) bez mērīšanas – uzliekot vienu uz otra."},
+      {"code": "1.1.4", "text_lv": "Lasa un izpilda vārdiski noformulētas un/vai grafiski attēlotas pēctecīgas darbības (soļus)."},
+      {"code": "1.1.5", "text_lv": "Pārbauda soļu izpildes rezultātu."},
+      {"code": "1.1.6", "text_lv": "Pieraksta vienkāršu algoritmu dota uzdevuma izpildei."},
+      {"code": "1.1.7", "text_lv": "Novelk taisnu līniju ar lineālu, ar brīvu roku pa rūtiņām."},
+      {"code": "1.1.8", "text_lv": "Izveido figūru atbilstoši dotajām norādēm."},
+      {"code": "1.1.9", "text_lv": "Raksta ciparus."},
+      {"code": "1.1.10", "text_lv": "Atbilstoši lieto pamata un kārtas skaitļa vārdus."},
+      {"code": "1.1.11", "text_lv": "Par skaitu lieto jēdzienus “vairāk”/“mazāk”/“tikpat”, par pašiem skaitļiem – “lielāks”/“mazāks”/“vienāds”."},
+      {"code": "1.1.K", "text_lv": "Kompleksie uzdevumi: zināšanu lietošana jaunās situācijās", "results_lv": ["Salīdzina objektu skaitu, lietojot jēdzienus “tikpat”/“vairāk”/“mazāk”, un komentē savu domu, meklējot atbildi uz šādiem jautājumiem: kā tu zini, ka tikpat, kā tu vari parādīt, ka vairāk? (M.3.1.2.2.)", "Grupē ģeometriskus objektus pēc kopīgas pazīmes, atlasa atšķirīgo, lieko, skaidrojot/ pamatojot savu rīcību, izvēli. (M.3.2.1.4.)", "Saplāno, pieraksta un izpilda 3–5 soļu algoritmu, kā pārvietoties pa spēles laukumu, izmantojot vārdus “pa labi”/“pa kreisi”/“uz augšu”/“uz leju”. Skaidro, kā citādi var pārvietoties, kas mainās, ja soļus veido citādi. (M.3.2.2.4., T.3.2.6.1.)", "Spriež no konkrētā uz vispārīgo – raksturojot virknes (ritmiskas objektu virknes, vienkāršas skaitļu virknes), secina iespējamo nākamo virknes elementu. (M.3.2.1.2., M.3.4.1.1.)"]}
+  ]},
+  {"code": "1.2", "grade": 1, "week": 5, "hours": 18, "title_lv": "Cik kopā, cik palika?", "title_en": "Add and subtract within 10", "prereq": ["1.1"], "skills": [
+      {"code": "1.2.1", "text_lv": "Modelē, shematiski attēlo skaitļu līdz 10 sastāvu un skaitli pieraksta kā summu."},
+      {"code": "1.2.2", "text_lv": "Saskaita un atņem 10 apjomā, demonstrējot izpratni par skaitļa sastāvu un darbību jēgu."},
+      {"code": "1.2.3", "text_lv": "Modelē saskaitīšanu un atņemšanu (objekti, sloksnītes, lineāls) un lieto sakarības starp summām un starpībām."},
+      {"code": "1.2.4", "text_lv": "Sadzīves situācijas, kuras raksturo jēdzieni/darbības “kopā”, “pienāk”, “aiziet”, pieraksta ar atbilstošu aritmētisko darbību, ja nepieciešams, praktiski modelējot situāciju."},
+      {"code": "1.2.5", "text_lv": "Nosauc piemērus no dzīves, kuri atbilst dotajai izteiksmei – saskaitīšana, atņemšana 10 apjomā."},
+      {"code": "1.2.K", "text_lv": "Kompleksie uzdevumi: zināšanu lietošana jaunās situācijās", "results_lv": []}
+  ]},
+  {"code": "1.3", "grade": 1, "week": 9, "hours": 9, "title_lv": "Kā mēra garumus un kā iegūst simetrisku figūru?", "title_en": "Measuring length, symmetry", "prereq": ["1.1"], "skills": [
+      {"code": "1.3.1", "text_lv": "Ar lineālu mēra garumu centimetros un skaidro savas darbības, mērīšanas procesu."},
+      {"code": "1.3.2", "text_lv": "Salīdzina objektus pēc to lielumu (garums, platums, augstums) skaitliskajām vērtībām."},
+      {"code": "1.3.3", "text_lv": "Uzzīmē noteikta garuma nogriežņus, lauztas līnijas, izmantojot lineālu."},
+      {"code": "1.3.4", "text_lv": "Zīmē taisnstūrus ar lineālu, izmantojot rūtiņas."},
+      {"code": "1.3.5", "text_lv": "Modelē un nosaka, cik kopā un cik pietrūkst līdz veselam desmitam, noteiktam skaitam."},
+      {"code": "1.3.6", "text_lv": "Saskaita un atņem mērījumos iegūtos lielumus (10 apjomā), veidojot atbilstošu pierakstu (piemēram, 2 cm + 3 cm = 5 cm)."},
+      {"code": "1.3.7", "text_lv": "Iegūst simetriskas figūras lokot, izgriežot vai zīmējot."},
+      {"code": "1.3.K", "text_lv": "Kompleksie uzdevumi: zināšanu lietošana jaunās situācijās", "results_lv": ["Salīdzina nogriežņu garumus, izsaka pieņēmumu par objekta garumu, pārbauda to izmērot – mācās izmantot paņēmienu “mēģinu un pārbaudu”. (M.3.2.2.5., M.3.5.3.2., M.3.6.4.3.)", "Skaidro jēdzienus “tikpat”, “par 1 (par 2) garāks/īsāks nekā”, “tikpat un vēl 1 (vēl 2)”, izmantojot sloksnītes. Skaidro, kā to izdomājis, kā var zināt, kāpēc ir par 1 (par 2) garās/īsāks, tikpat un vēl 1 (vēl 2). (M.3.1.2.2.)"]}
+  ]},
+  {"code": "1.4", "grade": 1, "week": 12, "hours": 18, "title_lv": "Kā pieraksta un salīdzina skaitļus, kuri ir lielāki nekā 10?", "title_en": "Numbers above 10", "prereq": ["1.1"], "skills": [
+      {"code": "1.4.1", "text_lv": "Lasa uzrakstītus skaitļus līdz 100."},
+      {"code": "1.4.2", "text_lv": "Ar cipariem pieraksta nosauktus skaitļus līdz 100."},
+      {"code": "1.4.3", "text_lv": "Nosaka decimālo sastāvu (termins nav jālieto) skaitļiem līdz 100."},
+      {"code": "1.4.4", "text_lv": "Izmanto simbolus “<“ un “>”, lai parādītu, kurš skaitlis ir lielāks/ mazāks."},
+      {"code": "1.4.5", "text_lv": "Salīdzina divciparu skaitļus, vispirms salīdzinot desmitus, tad – vienus."},
+      {"code": "1.4.6", "text_lv": "Sakārto dotus viencipara un divciparu skaitļus augošā/dilstošā secībā."},
+      {"code": "1.4.7", "text_lv": "Lasa skaitliskas nevienādības (termins nav jālieto) no abām pusēm (piemēram, 9 < 11 nozīmē gan to, ka 9 mazāks nekā 11, gan to, ka 11 lielāks nekā 9)."},
+      {"code": "1.4.8", "text_lv": "Veido dažādas objektu un skaitļu virknes pēc dotiem vai paša izvēlētiem nosacījumiem"},
+      {"code": "1.4.9", "text_lv": "Mēra garumus centimetros."},
+      {"code": "1.4.10", "text_lv": "Pieraksta un lasa mērvienības (dm, cm, m)."},
+      {"code": "1.4.11", "text_lv": "Nosaka priekšmeta iespējamo garumu un pārbauda izmērot."},
+      {"code": "1.4.12", "text_lv": "Nolasa analogajā pulkstenī pilnas stundas."},
+      {"code": "1.4.13", "text_lv": "Lasa un izpilda vienkāršas secīgas darbības/soļus (piemēram, skaitļu salīdzināšanai), pārvietošanās algoritmus. Pārbauda rezultātu."},
+      {"code": "1.4.K", "text_lv": "Kompleksie uzdevumi: zināšanu lietošana jaunās situācijās", "results_lv": ["Turpina vai ieraksta trūkstošo elementu skaitļu virknē un paskaidro savu izvēli (spriež no konkrētā uz vispārīgo, izsakot pieņēmumu par virknes nākamo elementu vai nezināmo elementu). (M.3.4.1.1.)", "Atliek skaitļus uz skaitļu taisnes, ieraksta trūkstošos, izvēloties uz skaitļu taisnes piemērotu vienību, skaidrojot skaitļu salīdzināšanu. (M.3.3.1.4., M.3.1.2.2.)", "Spriež no konkrētā uz vispārīgo, formulējot likumsakarības daļēji aizpildītā vai tukšā skaitļu kvadrātā (no 1 līdz 100); izmanto izpratni par skaitļa decimālo sastāvu, nosakot kāda skaitļa vietu. (M.3.2.1.2., M.3.3.1.1.)", "Izpilda un veido pārvietošanās algoritmus ar nosacījumiem simta kvadrātā. (M.3.1.1.1., T.3.2.6.1.)"]}
+  ]},
+  {"code": "1.5", "grade": 1, "week": 17, "hours": 22, "title_lv": "Kā saskaita un atņem skaitļus, kuri lielāki nekā 10?", "title_en": "Add and subtract within 20", "prereq": ["1.2", "1.4"], "skills": [
+      {"code": "1.5.1", "text_lv": "Nosaka/atrod nezināmo skaitli vienādībā (zīmes “+”; “–”; “=” un 3 skaitļi 10 apjomā)."},
+      {"code": "1.5.2", "text_lv": "Veic aprēķinus situācijā, kuras aprakstīšanai nepieciešama 3 skaitļu saskaitīšana 20 apjomā."},
+      {"code": "1.5.3", "text_lv": "Nosauc piemērus dzīvē, kas atbilst dotajai izteiksmei – saskaitīšanai, atņemšanai 20 apjomā."},
+      {"code": "1.5.4", "text_lv": "Zīmē lauztu līniju atbilstoši nosacījumiem; aprēķina lauztas līnijas garumu, ja tas ir 10–20 cm."},
+      {"code": "1.5.K", "text_lv": "Kompleksie uzdevumi: zināšanu lietošana jaunās situācijās", "results_lv": ["Saskaita un atņem 20 apjomā, izvēloties kādu no paņēmieniem, skaidro, kā rezultāts iegūts, kā zina, ka rezultāts pareizs. (M.3.3.2.1.)", "Izsakot skaitli kā summu visos iespējamos veidos, skaidro, kā var būt drošs, ka ir izveidoti visi gadījumi. (M.3.2.3.3.)"]}
+  ]},
+  {"code": "1.6", "grade": 1, "week": 23, "hours": 16, "title_lv": "Ko nozīmē “par tik vairāk”, “par tik mazāk”?", "title_en": "More by, less by", "prereq": ["1.5"], "skills": [
+      {"code": "1.6.1", "text_lv": "Salīdzina skaitļus un raksturo tos, lietojot izteikumus “par tik lielāks (mazāks) nekā otrs”."},
+      {"code": "1.6.2", "text_lv": "Attēlo tādas situācijas shematiskā zīmējumā, kurās ir divi skaitļi un ir zināms vai ir jānoskaidro, par cik viens lielāks/mazāks nekā otrs."},
+      {"code": "1.6.3", "text_lv": "Izdomā situāciju, kura atbilst shematiskam zīmējumam un kurā salīdzināti 2 lielumi."},
+      {"code": "1.6.4", "text_lv": "Aprēķina skaitli, kurš ir par tik lielāks/mazāks, ja zināms otrs."},
+      {"code": "1.6.K", "text_lv": "Kompleksie uzdevumi: zināšanu lietošana jaunās situācijās", "results_lv": ["Lieto saskaitīšanu un atņemšanu 20 apjomā situācijās, kurās jānosaka, cik kopā, cik pienāk klāt, aiziet prom, paņem nost, jāsalīdzina (par cik vairāk/mazāk) ar nezināmo jebkurā pozīcijā, izmantojot modeļus, zīmējumus un pierakstot kā vienādību, ar simbolu aizstājot nezināmo. (M.3.2.2.1., M.3.3.3.1., M.3.4.4.2., M.3.1.2.1.)", "Veido jautājumus un atbildes (par to, cik kopā, par cik vairāk u. tml.) par datiem, kuri doti dažādos veidos, t. sk. tekstā, tabulā, vienkāršā stabiņu diagrammā. (M.3.2.2.2., M.3.5.1.2., M.3.5.1.4.)", "Salīdzina summu/starpību ar skaitli, lietojot simbolus “<”, “>”, “=”, un nosaka, vai pierakstītais ir patiess vai aplams, neveicot precīzus aprēķinus. (M.3.3.2.6., M.3.1.1.1., M.3.2.3.1.)"]}
+  ]},
+  {"code": "1.7", "grade": 1, "week": 27, "hours": 18, "title_lv": "Kur sastopamies ar lieliem skaitļiem?", "title_en": "Big numbers around us", "prereq": ["1.4"], "skills": [
+      {"code": "1.7.1", "text_lv": "Mēra garumu līdz 100 cm un pilnos metros."},
+      {"code": "1.7.2", "text_lv": "Skaidro/demonstrē mērīšanas procesu pa soļiem."},
+      {"code": "1.7.3", "text_lv": "Nosaka un pieraksta laiku 5 minūšu intervālos ar analogo pulksteni; nosaka laiku ar precizitāti līdz minūtei, izmantojot digitālo pulksteni."},
+      {"code": "1.7.4", "text_lv": "Pieraksta mērīšanas rezultātu, lietojot mērvienību apzīmējumus."},
+      {"code": "1.7.5", "text_lv": "Vienlaikus lieto vairākus garuma mērus (m, dm, cm), naudas vienības (centi, eiro)."},
+      {"code": "1.7.6", "text_lv": "Lielākas garuma un laika mērvienības pārveido uz mazākām mērvienībām, izmantojot modeļus, atgādnes."},
+      {"code": "1.7.7", "text_lv": "100 apjomā saskaita un atņem pilnus desmitus; divciparu skaitlim pieskaita/atņem pilnus desmitus un viencipara skaitli."},
+      {"code": "1.7.8", "text_lv": "Veic aprēķinus ar lielumiem (garums, masa, tilpums)."},
+      {"code": "1.7.9", "text_lv": "Ja dots divciparu skaitlis, var nosaukt par 10 lielāku/mazāku skaitli, neizmantojot skaitāmo materiālu."},
+      {"code": "1.7.10", "text_lv": "Nosauc piemērus sadzīvē, kas atbilst dotajai izteiksmei – saskaitīšana, atņemšana 100 apjomā."},
+      {"code": "1.7.11", "text_lv": "Iegūst informāciju (cena un iepirkumu saraksts) no teksta, nolasa garumu, masu, tilpumu, laiku no tabulām."},
+      {"code": "1.7.12", "text_lv": "Veido vienkāršas tabulas mērījumu un aprēķinu pierakstīšanai."},
+      {"code": "1.7.K", "text_lv": "Kompleksie uzdevumi: zināšanu lietošana jaunās situācijās", "results_lv": ["Situācijas, kuras raksturo skaitļi līdz 100 un jēdzieni “kopā”, “pienāk”, “aiziet”, “par tik vairāk/mazāk”; veic aprēķinus, pierakstot darbību ar skaitļiem, ja nepieciešams, praktiski modelējot situāciju. (M.3.2.2.1., M.3.3.3.1., M.3.1.2.1.)", "Nosaka un skaidro, kāds var būt aptuvenais darbības rezultāts. (M.3.3.2.7.)"]}
+  ]},
+  {"code": "1.8", "grade": 1, "week": 32, "hours": 12, "title_lv": "Kā apraksta un veido figūras?", "title_en": "Describing shapes", "prereq": ["1.3"], "skills": [
+      {"code": "1.8.1", "text_lv": "Sadala doto figūru, piemēram, taisnstūri, riņķi divās (četrās) vienādās daļās."},
+      {"code": "1.8.2", "text_lv": "Praktiski lokot taisnstūri, kvadrātu, patvaļīgu četrstūri utt., nosaka, vai figūras ir simetriskas."},
+      {"code": "1.8.3", "text_lv": "Zīmē vienkāršas simetriskas figūras rūtiņu lapā."},
+      {"code": "1.8.4", "text_lv": "Apraksta dotu figūru, atpazīst figūru pēc apraksta."},
+      {"code": "1.8.5", "text_lv": "Sadala soļos kvadrāta vai cita veida taisnstūra zīmēšanai rūtiņu lapā nepieciešamās darbības un pieraksta algoritmu."},
+      {"code": "1.8.6", "text_lv": "Pārbauda uzrakstīto algoritmu, precīzi izpildot soļus pēc dotas instrukcijas, ja nepieciešams, veicot labojumus algoritma pierakstā."},
+      {"code": "1.8.7", "text_lv": "Nosaka figūru kopīgās un atšķirīgās īpašības."},
+      {"code": "1.8.8", "text_lv": "Grupē figūras pēc dotas vai paša izvēlētas pazīmes."},
+      {"code": "1.8.9", "text_lv": "Veido jaunus telpiskus objektus no telpiskām figūrām (kubiem, taisnām regulārām prizmām, piramīdām, cilindriem, konusiem – nosaukumi nav jālieto)."},
+      {"code": "1.8.K", "text_lv": "Kompleksie uzdevumi: zināšanu lietošana jaunās situācijās", "results_lv": ["Darbu veicot mazās grupās, pēta, kādas ir dažādas iespējas dalīt dotu plaknes figūru daļās (vienādās vai dažādās; lai iegūtu tāda paša vai cita veida figūras, figūras ar tādām pašām vai atšķirīgām īpašībām; ar dažādu iegūto figūru skaitu), izvēloties no dotajiem pētījuma jautājumiem sev interesējošo, kā arī praktiski veicot pētījumu un apkopojot rezultātus (zīmējot, griežot un līmējot). (M.3.6.2.2., M.3.2.1.3., M.3.6.1.2.)", "Nosaka kuba vai cita telpiska modeļa izveidei nepieciešamo kociņu un stiprinājumu skaitu, pārī plāno un vārdiski apraksta savu darbību (ko izveido vispirms, ko darīs pēc tam). (M.3.6.1.1., M.3.6.1.5.)", "No vienādiem kubiem veido telpiskus ķermeņus pēc izvēles (piemēram, rotājumus, ēku modeļus); pirms veidošanas plāno savu darbību, piemēram, uzzīmē pretskatu, nosaka nepieciešamo kubu skaitu. (M.3.6.1.1., M.3.6.1.5., M.3.6.1.6.)"]}
+  ]},
+  {"code": "2.1", "grade": 2, "week": 1, "hours": 7, "title_lv": "Kā grupē objektus?", "title_en": "Grouping objects", "prereq": ["1.1"], "skills": [
+      {"code": "2.1.1", "text_lv": "Nosauc objekta (ģeometriska figūra, skaitlis, dabas objekts u. c.) kopīgās un atšķirīgās īpašības."},
+      {"code": "2.1.2", "text_lv": "Izveidotai grupai nosauc kopīgo pazīmi."},
+      {"code": "2.1.3", "text_lv": "Pārbauda konkrētā objekta piederību grupai."},
+      {"code": "2.1.4", "text_lv": "Lasa tabulā, shēmā, diagrammā attēlotu informāciju par objektu grupām."},
+      {"code": "2.1.K", "text_lv": "Kompleksie uzdevumi: zināšanu lietošana jaunās situācijās", "results_lv": ["Grupē objektus ar kopīgām un atšķirīgām īpašībām Venna diagrammās, nosaucot katras grupas pazīmi. (M.3.2.1.4., M.3.3.1.5.)", "Iegūst datus par kādiem objektiem un veic šo datu apkopojumu, grupē objektus. (M.3.5.1.1., M.3.5.1.3.)"]}
+  ]},
+  {"code": "2.2", "grade": 2, "week": 3, "hours": 11, "title_lv": "Kā nosaka dažādus garumus?", "title_en": "Measuring lengths", "prereq": ["1.3", "1.5"], "skills": [
+      {"code": "2.2.1", "text_lv": "Mēra garumu cm, dm, mm, m, pareizi novietojot lineālu, mērlenti."},
+      {"code": "2.2.2", "text_lv": "Zīmē dota garuma nogriezni, ja tā garums dots cm un mm."},
+      {"code": "2.2.3", "text_lv": "Izsaka lielākas garuma mērvienības mazākās."},
+      {"code": "2.2.4", "text_lv": "Salīdzina “īsāks”/“garāks”, “mazāks”/“lielāks”, mērot garumus situācijās, kurās nav iespējams objektus novietot blakus."},
+      {"code": "2.2.5", "text_lv": "Veic aprēķinus ar garumiem situāciju uzdevumos."},
+      {"code": "2.2.6", "text_lv": "Atzīmē nogriežņa pusi, ceturtdaļu, izmantojot lentītes, sloksnītes."},
+      {"code": "2.2.7", "text_lv": "Nosaka, par cik vienībām viens objekts garāks nekā otrs."},
+      {"code": "2.2.8", "text_lv": "Apkopo mērījumu rezultātus tabulā."},
+      {"code": "2.2.K", "text_lv": "Kompleksie uzdevumi: zināšanu lietošana jaunās situācijās", "results_lv": []}
+  ]},
+  {"code": "2.3", "grade": 2, "week": 6, "hours": 22, "title_lv": "Kā saskaita un atņem divciparu skaitļus?", "title_en": "Add and subtract two-digit numbers", "prereq": ["1.5", "1.4"], "skills": [
+      {"code": "2.3.1", "text_lv": "Saskaita un atņem 100 apjomā arī tad, ja notiek pāreja jaunā desmitā, lietojot dažādus paņēmienus."},
+      {"code": "2.3.2", "text_lv": "Veido shematisku zīmējumu, lai atrisinātu situāciju uzdevumus, kuri ietver saskaitīšanu un atņemšanu 100 apjomā."},
+      {"code": "2.3.3", "text_lv": "Aprēķinos izmanto decimāldaļas veidā dotas naudas summas."},
+      {"code": "2.3.K", "text_lv": "Kompleksie uzdevumi: zināšanu lietošana jaunās situācijās", "results_lv": ["Izmantojot prasmi saskaitīt skaitļus 20 apjomā, iegūst divciparu skaitļu saskaitīšanas algoritmu – secina, prot izstāstīt/skaidro, kā ieguvis rezultātu, kā pārbaudīs. (M.3.2.1.1.)", "Lieto saskaitīšanu un atņemšanu 100 apjomā situācijās, kurās ir 1 vai 2 soļi, lai atrastu “cik kopā”, “pienāk klāt”, “aiziet prom”, “paņem nost”, veidojot atbilstošu pierakstu un skaidrojot risinājumu. (M.3.2.2.1., M.3.3.2.1., M.3.3.3.1.)"]}
+  ]},
+  {"code": "2.4", "grade": 2, "week": 12, "hours": 10, "title_lv": "Kā laika rēķini palīdz plānot?", "title_en": "Time calculations", "prereq": ["2.3"], "skills": [
+      {"code": "2.4.1", "text_lv": "Nolasa, pieraksta pulksteņa laiku no digitālā un analogā pulksteņa (ar precizitāti līdz minūtei), no hronometra."},
+      {"code": "2.4.2", "text_lv": "Atrod informāciju kalendārā."},
+      {"code": "2.4.3", "text_lv": "Lasa informāciju, kas satur norādes par laiku (piemēram, afišas, transporta kustību saraksti, pasākumu plāni)."},
+      {"code": "2.4.4", "text_lv": "Veic vienkāršus aprēķinus, izmantojot laika mērvienības."},
+      {"code": "2.4.5", "text_lv": "Aprēķina laika intervāla garumu (notikuma ilgumu), ja zināms sākums un beigas, kā arī aprēķina notikuma sākuma (beigu) laiku, ja zināms beigu (sākuma) laiks un notikuma ilgums."},
+      {"code": "2.4.6", "text_lv": "Apkopo dažādus datus par laiku tabulā."},
+      {"code": "2.4.7", "text_lv": "Veido vienkāršu stabiņu diagrammu."},
+      {"code": "2.4.K", "text_lv": "Kompleksie uzdevumi: zināšanu lietošana jaunās situācijās", "results_lv": []}
+  ]},
+  {"code": "2.5", "grade": 2, "week": 14, "hours": 22, "title_lv": "Kā rodas izteiksme?", "title_en": "Numeric expressions", "prereq": ["2.3", "1.6"], "skills": [
+      {"code": "2.5.1", "text_lv": "Veido dažādas izteiksmes, izmantojot dotos skaitļus; ja iespējams, aprēķina izteiksmes vērtību."},
+      {"code": "2.5.2", "text_lv": "Veido vienādību, nezināmo lielumu apzīmējot ar izvēlētu simbolu (saskaitīšana, atņemšana 100 apjomā)."},
+      {"code": "2.5.3", "text_lv": "Nosaka darbību secību, aprēķina izteiksmes (ar 2 darbībām) vērtību."},
+      {"code": "2.5.4", "text_lv": "Lasa un izpilda sazarotu algoritmu."},
+      {"code": "2.5.5", "text_lv": "Nosaka, vai vienādība/nevienādība ir patiesa vai aplama, izmantojot dažādus paņēmienus."},
+      {"code": "2.5.6", "text_lv": "Nosaka nezināmo skaitli vienādībā, noteikšanai izmantojot arī minēšanu un pārbaudīšanu."},
+      {"code": "2.5.7", "text_lv": "Nosauc piemērus situācijām, kuras atbilst dotajai izteiksmei vai vienādībai (saskaitīšana un atņemšana 100 apjomā)."},
+      {"code": "2.5.K", "text_lv": "Kompleksie uzdevumi: zināšanu lietošana jaunās situācijās", "results_lv": ["Situāciju raksturo ar divu darbību skaitlisku izteiksmi; ja nepieciešams, izmanto iekavas. (M.3.3.3.1.)", "Salīdzina summu/starpību 100 apjomā ar skaitli, lietojot simbolus “<”, “>”, “=”, skaidro, vai uzrakstītais ir patiess vai aplams, arī neveicot precīzus aprēķinus. (M.3.3.2.6., M.3.2.3.1.)"]}
+  ]},
+  {"code": "2.6", "grade": 2, "week": 20, "hours": 14, "title_lv": "Kā veido un raksturo figūras?", "title_en": "Shape properties", "prereq": ["1.8", "2.2"], "skills": [
+      {"code": "2.6.1", "text_lv": "Atšķir un zīmē figūras pēc būtiskas pazīmes, piemēram, pēc virsotņu/malu skaita, kādas malas dota garuma."},
+      {"code": "2.6.2", "text_lv": "Veido jaunas figūras no dotajām, tās savietojot vai pārklājot, kā arī sadalot doto figūru vairākās."},
+      {"code": "2.6.3", "text_lv": "Lasa, izpilda, pieraksta vienkāršu ciklisku algoritmu."},
+      {"code": "2.6.4", "text_lv": "Spriež par iespējamību iegūt konkrētu daudzstūri, doto daudzstūri sadalot 2 daļās, dotos daudzstūrus savietojot."},
+      {"code": "2.6.5", "text_lv": "Veido un rediģē, atlasa, dublē ģeometrisku figūru attēlus, izmantojot IT – zīmēšanas standartrīkus."},
+      {"code": "2.6.6", "text_lv": "Izmanto datoru ģeometrisko figūru grupēšanai un atbilstoša teksta pievienošanai."},
+      {"code": "2.6.7", "text_lv": "Mēra un aprēķina daudzstūru (t. sk. reālu objektu) perimetru."},
+      {"code": "2.6.8", "text_lv": "Aprēķina perimetru situāciju uzdevumos."},
+      {"code": "2.6.9", "text_lv": "Nosaka taisnstūra laukumu kvadrātos/rūtiņās."},
+      {"code": "2.6.10", "text_lv": "Nosaka dažādu figūru laukumu kā vienību skaitu vai nu precīzi, vai aptuveni, noklājot to ar vienādu kvadrātu/rūtiņu režģi."},
+      {"code": "2.6.K", "text_lv": "Kompleksie uzdevumi: zināšanu lietošana jaunās situācijās", "results_lv": []}
+  ]},
+  {"code": "2.7", "grade": 2, "week": 24, "hours": 14, "title_lv": "Ko nozīmē reizināt un dalīt ar 2?", "title_en": "Multiply and divide by 2", "prereq": ["2.3"], "skills": [
+      {"code": "2.7.1", "text_lv": "Reizina viencipara skaitļus ar 2."},
+      {"code": "2.7.2", "text_lv": "Dala (pāra skaitļus līdz 20) ar 2."},
+      {"code": "2.7.3", "text_lv": "Skaidro dalīšanas darbību un rezultātu, minot piemērus un izmantojot modeļus."},
+      {"code": "2.7.4", "text_lv": "Skaidro sakarību starp reizināšanu un dalīšanu (2 ∙ 5 = 10 un 10 : 2 = 5), izmantojot modeļus."},
+      {"code": "2.7.5", "text_lv": "Lieto jēdzienus “2 reizes vairāk/garāks”, “2 reizes mazāk/īsāks”, “puse”."},
+      {"code": "2.7.6", "text_lv": "Atrisina situāciju uzdevumus, kur viens lielums 2 reizes lielāks/mazāks nekā otrs."},
+      {"code": "2.7.K", "text_lv": "Kompleksie uzdevumi: zināšanu lietošana jaunās situācijās", "results_lv": ["Veido un apraksta dažādas skaitļu virknes, kurās katrs nākamais skaitlis ir 2 reizes lielāks/mazāks nekā iepriekšējais, formulējot iespējams daudz secinājumu. (M.3.4.1.1.)", "Formulē novērotās likumsakarības, pētot, kas notiek ar pāra/nepāra skaitļiem, tos saskaitot, atņemot, reizinot ar 2. (M.3.2.1.2.)", "Spriež par notikuma “dotos skaitļus reizinot/dalot, iegūs pāra/nepāra skaitli” īstenošanās biežumu (vienmēr, nekad, dažreiz). (M.3.5.2.1.)"]}
+  ]},
+  {"code": "2.8", "grade": 2, "week": 28, "hours": 26, "title_lv": "Kā reizina un dala ar 3, 4 un 5?", "title_en": "Multiply and divide by 3, 4, 5", "prereq": ["2.7"], "skills": [
+      {"code": "2.8.1", "text_lv": "Izmanto modeļus, lai iegūtu reizinājumu/dalījumu un/vai pamatotu rezultātu, paskaidrotu, piemēram, kāpēc 3 ∙ 5 = 15 vai 15 : 3 = 5."},
+      {"code": "2.8.2", "text_lv": "Reizina viencipara skaitļus ar 3; 4 un 5."},
+      {"code": "2.8.3", "text_lv": "Dala skaitļus līdz 50 ar 2; 3; 4 un 5 (bez atlikuma)."},
+      {"code": "2.8.4", "text_lv": "Nosauc piemērus situācijām, kuras atbilst dotajai izteiksmei vai vienādībai (reizināšana un dalīšana ar 2; 3; 4 un 5)."},
+      {"code": "2.8.5", "text_lv": "Atrisina situāciju uzdevumus, kuros viens lielums 3, 4 vai 5 reizes lielāks/mazāks nekā otrs."},
+      {"code": "2.8.6", "text_lv": "Veido shematisku zīmējumu, lai attēlotu situācijas, kurās viens lielums ir 2; 3; 4 vai 5 reizes lielāks nekā otrs."},
+      {"code": "2.8.K", "text_lv": "Kompleksie uzdevumi: zināšanu lietošana jaunās situācijās", "results_lv": ["Atrisina situāciju uzdevumus, kuros nepieciešams lietot jēdzienus “tik reižu vairāk/ mazāk”, “par tik vairāk/mazāk”. (M.3.1.2.1., M.3.2.2.1.)", "Izmanto saskaitīšanu un reizināšanu, lai noteiktu ģeometrisku (t. sk. telpisku) figūru izmērus, piemēram, visu šķautņu garumu summu. (M.3.6.4.2., M.3.3.3.1.)"]}
+  ]},
+  {"code": "3.1", "grade": 3, "week": 1, "hours": 26, "title_lv": "Kā reizina un dala ar 6, 7, 8, 9 un 10?", "title_en": "Times table 6-10", "prereq": ["2.8"], "skills": [
+      {"code": "3.1.1", "text_lv": "Modelē reizināšanas ar 6; 7; 8; 9 un 10 tabulu, izvēloties sev piemērotāko veidu (zīmējums, sloksnītes, kociņi u. c.)."},
+      {"code": "3.1.2", "text_lv": "Reizināšanas tabulas robežās reizina un dala ar 2–10."},
+      {"code": "3.1.3", "text_lv": "Izstrādā stratēģiju, kā atcerēties/veikli atrast reizinājumus un dalījumus."},
+      {"code": "3.1.4", "text_lv": "Prot izlasīt (skaidro) ar simboliem pierakstītu reizināšanas īpašību: a ∙ b = b ∙ a."},
+      {"code": "3.1.5", "text_lv": "Atrisina 1 vai 2 darbību situāciju uzdevumus, kuros nepieciešama reizināšana un dalīšana tabulas apjomā."},
+      {"code": "3.1.K", "text_lv": "Kompleksie uzdevumi: zināšanu lietošana jaunās situācijās", "results_lv": ["Atbilstoši izmanto reizināšanu un dalīšanu praktiskās situācijās. (M.3.3.2.1., M.3.3.3.1.)", "Formulē sakarību starp preču daudzumu un pirkuma summu (preces cena nemainās), ja preču daudzumu maina, aplūkojot virkni piemēru. (M.3.4.2.1., M.3.2.1.2.)", "Divciparu skaitļus reizina, dala ar viencipara skaitli ārpus tabulas, nepārejot citā desmitā, simtā. Izmantojot modeļus, ar skolotāja palīdzību vārdiski formulē reizināšanas īpašību: (a + b) ∙ c = a ∙ c + b ∙ c. (M.3.3.2.1., M.3.2.1.2.)"]}
+  ]},
+  {"code": "3.2", "grade": 3, "week": 8, "hours": 18, "title_lv": "Kā izmanto visas darbības?", "title_en": "All four operations", "prereq": ["3.1", "2.5"], "skills": [
+      {"code": "3.2.1", "text_lv": "Veic četras darbības ar skaitļiem 100 apjomā, t. sk. pietiekami veikli galvā saskaitīšanu, atņemšanu 20 apjomā un reizināšanu tabulas apjomā."},
+      {"code": "3.2.2", "text_lv": "Aprēķina izteiksmju vērtības, ievērojot darbību secību (līdz divām darbībām)."},
+      {"code": "3.2.3", "text_lv": "Aprēķina taisnstūra perimetru."},
+      {"code": "3.2.K", "text_lv": "Kompleksie uzdevumi: zināšanu lietošana jaunās situācijās", "results_lv": ["Izveido vārdiskas taisnstūra perimetra aprēķināšanas formulas, lasa/skaidro formulu pierakstu ar burtu izteiksmēm. (M.3.2.1.2., M.3.1.1.2.)", "Zīmē visus taisnstūrus (rūtiņu tīklā) ar dotu perimetru, skaidro, kā zina, ka uzzīmēti visi iespējamie. (M.3.2.2.4., M.3.2.3.3., M.3.6.1.1.)", "Risina 2–3 darbību situāciju uzdevumus, veidojot situācijas shematisku zīmējumu, pierakstot risinājumu pa darbībām vai kā izteiksmi, pārliecinoties par atbildes pareizību. (M.3.2.2.1., M.3.3.3.1., M.3.3.2.7.)"]}
+  ]},
+  {"code": "3.3", "grade": 3, "week": 13, "hours": 10, "title_lv": "Kā veido vietas plānu?", "title_en": "Drawing a plan", "prereq": ["2.2"], "skills": [
+      {"code": "3.3.1", "text_lv": "Lasa, raksta 3 un 4 ciparu skaitļus, kas radīsies, mērot garumu un izsakot to centimetros."},
+      {"code": "3.3.2", "text_lv": "Izsaka garumu metros un centimetros kā centimetrus, garumu centimetros kā milimetrus."},
+      {"code": "3.3.3", "text_lv": "Reizina ar 10 divciparu un trīsciparu skaitļus, reizina ar 100 viencipara un divciparu skaitļus; dala ar 10 un 100 trīs un četrciparu skaitļus (kas dalās bez atlikuma)."},
+      {"code": "3.3.4", "text_lv": "Aprēķinos izmanto kalkulatoru."},
+      {"code": "3.3.5", "text_lv": "Noapaļo mērījumus līdz pilniem desmitiem centimetru."},
+      {"code": "3.3.6", "text_lv": "Veido tabulu garuma mērījumu un aprēķinu pierakstīšanai."},
+      {"code": "3.3.K", "text_lv": "Kompleksie uzdevumi: zināšanu lietošana jaunās situācijās", "results_lv": []}
+  ]},
+  {"code": "3.4", "grade": 3, "week": 15, "hours": 26, "title_lv": "Ko nozīmē daļa no veselā?", "title_en": "Part of a whole", "prereq": ["3.1"], "skills": [
+      {"code": "3.4.1", "text_lv": "Nosaka (parāda, iezīmē, atdala) ģeometriskā figūrā noteiktu daļu."},
+      {"code": "3.4.2", "text_lv": "Nosaka (parāda modelī, uzzīmē) veselo, ja dota daļa no tā."},
+      {"code": "3.4.3", "text_lv": "Zīmējumā, modelī nosaka, kāda daļa no veselā dota."},
+      {"code": "3.4.4", "text_lv": "Prot izlasīt un pierakstīt parasto daļu (saucējā ir viencipara skaitlis vai 10)."},
+      {"code": "3.4.5", "text_lv": "Atliek parasto daļu uz skaitļu taisnes."},
+      {"code": "3.4.6", "text_lv": "Lasa decimāldaļas formā pierakstītas desmitdaļas un simtdaļas (izmanto arī daļskaitļu nosaukumus)."},
+      {"code": "3.4.K", "text_lv": "Kompleksie uzdevumi: zināšanu lietošana jaunās situācijās", "results_lv": ["Modelē dažādos veidos un skaidro parasto daļu salīdzināšanu, kā arī parasto daļu ar vienādiem saucējiem saskaitīšanu un atņemšanu. (M.3.3.1.4., M.3.1.2.1., M.3.1.2.3., M.3.3.1.2.)", "Sadzīves situācijās nosaka daļu no kāda objekta, lieluma, skaita, vārdiski lietojot atbilstošos jēdzienus, spriežot, veidojot sev nepieciešamo pierakstu vai veicot aprēķinus galvā. (M.3.3.2.5.)"]}
+  ]},
+  {"code": "3.5", "grade": 3, "week": 22, "hours": 16, "title_lv": "Kādi lielumi raksturo figūru?", "title_en": "Perimeter and area", "prereq": ["2.6", "3.1"], "skills": [
+      {"code": "3.5.1", "text_lv": "Parāda leņķus daudzstūros, apkārtnē, nosaka leņķa lielumu (šaurs, plats) salīdzinājumā ar taisnu leņķi."},
+      {"code": "3.5.2", "text_lv": "Prot noteikt figūras laukumu ar nosacītu mēru – vienādiem kvadrātiem, rūtiņām."},
+      {"code": "3.5.3", "text_lv": "Nosaka, salīdzina taisnstūru laukumus, izmantojot kvadrātus."},
+      {"code": "3.5.4", "text_lv": "Nosaka taisnstūru skaldņa tilpumu, izmantojot noteiktas vienības – kubus."},
+      {"code": "3.5.5", "text_lv": "Zīmē rūtiņu lapā taisnstūrus ar noteiktiem laukumiem (vienādiem, dažādiem)."},
+      {"code": "3.5.6", "text_lv": "Modelē ar kociņiem, zīmē trijstūrus, četrstūrus pēc dotiem nosacījumiem (kādas malas garums, leņķu veidi)."},
+      {"code": "3.5.7", "text_lv": "Veido piemēru un pretpiemēru, lai ilustrētu apgalvojumu par taisnstūru laukumiem patiesumu."},
+      {"code": "3.5.8", "text_lv": "Zīmē riņķi ar cirkuli."},
+      {"code": "3.5.K", "text_lv": "Kompleksie uzdevumi: zināšanu lietošana jaunās situācijās", "results_lv": ["Nosaka taisnstūra laukumu, nenoklājot visu figūras laukumu ar kvadrātiem – saskata sakarību laukuma aprēķināšanai, formulē to vārdiski. (M.3.6.4.2., M.3.4.2.1., M.3.2.1.2.)", "Pēta taisnstūra laukuma izmaiņas, mainot malu garumus; formulē pamanītās sakarības. (M.3.4.2.1.)"]}
+  ]},
+  {"code": "3.6", "grade": 3, "week": 27, "hours": 22, "title_lv": "Kā saskaita un atņem trīsciparu skaitļus?", "title_en": "Add and subtract three-digit numbers", "prereq": ["2.3"], "skills": [
+      {"code": "3.6.1", "text_lv": "Izlasa skaitļus un raksta tos līdz 1000 ar cipariem, vārdiem, izvērstā formā (kā simtu, desmitu un vienu summu)."},
+      {"code": "3.6.2", "text_lv": "Salīdzina divus trīsciparu skaitļus, izmantojot pierakstu ar simboliem “>” un “<”."},
+      {"code": "3.6.3", "text_lv": "Saskaita 2–4 divciparu skaitļus."},
+      {"code": "3.6.4", "text_lv": "Saskaita un atņem lielumu (garums, masa gramos, kilogramos, tilpums litros) skaitliskās vērtības, lietojot atbilstošus mērvienību apzīmējumus."},
+      {"code": "3.6.5", "text_lv": "Atrisina situāciju uzdevumus, kuros nepieciešama saskaitīšana un atņemšana 1000 apjomā, reizināšana un dalīšana tabulas apjomā."},
+      {"code": "3.6.K", "text_lv": "Kompleksie uzdevumi: zināšanu lietošana jaunās situācijās", "results_lv": ["Saskaita un atņem 1000 apjomā, izmantojot konkrētus modeļus un zīmējot, lietojot paņēmienus, kuri balstās uz skaitļa decimālā sastāva izpratni, darbību īpašībām un/ vai sakarību starp saskaitīšanu un atņemšanu, formulējot sev saprotamu algoritmu. (M.3.3.2.1., M.3.1.2.2., M.3.2.1.1.)", "Sadarbojoties grupā, plāno pasākuma/projekta izmaksas vai izmanto saskaitīšanu un atņemšanu kādas citas reālas situācijas risināšanai, iegūstot datus no teksta, tabulām, diagrammām. (M.3.2.2.1., M.3.5.1.2.)"]}
+  ]},
+  {"code": "3.7", "grade": 3, "week": 33, "hours": 9, "title_lv": "Kā veido telpiskus modeļus?", "title_en": "3D models", "prereq": ["2.6"], "skills": [
+      {"code": "3.7.1", "text_lv": "Raksturo, salīdzina kubus, taisnstūru skaldņus, piramīdas, izmantojot terminus “virsotne”, “šķautne”, “skaldne”."},
+      {"code": "3.7.2", "text_lv": "No dotiem izklājumiem veido telpisku figūru (taisnstūru skaldņu, piramīdu, cilindru, konusu) modeļus."},
+      {"code": "3.7.K", "text_lv": "Kompleksie uzdevumi: zināšanu lietošana jaunās situācijās", "results_lv": []}
+  ]},
+  {"code": "4.1", "grade": 4, "week": 1, "hours": 22, "title_lv": "Kā saskaita un atņem daudzciparu skaitļus?", "title_en": "Add and subtract multi-digit numbers", "prereq": ["3.6"], "skills": [
+      {"code": "4.1.1", "text_lv": "Iegūst skaitliskus datus no dažādi organizētām stabiņu diagrammām."},
+      {"code": "4.1.2", "text_lv": "Attēlo skaitliskus datus stabiņu diagrammā."},
+      {"code": "4.1.3", "text_lv": "Izlasa un raksta skaitļus līdz 10 000 ar cipariem, vārdiem, izvērstā formā (kā tūkstošu, simtu, desmitu un vienu summu)."},
+      {"code": "4.1.4", "text_lv": "Saskaita un atņem 10 000 apjomā."},
+      {"code": "4.1.5", "text_lv": "Salīdzina četrciparu skaitļus, un pieraksta salīdzināšanu, lietojot simbolus “>”, “<”."},
+      {"code": "4.1.6", "text_lv": "Nosaka summas un starpības aptuveno skaitlisko vērtību."},
+      {"code": "4.1.7", "text_lv": "Nosaka, vai vienādības un nevienādības ir patiesas vai aplamas."},
+      {"code": "4.1.8", "text_lv": "Salīdzina daudzciparu skaitļu summas un starpības spriežot, neaprēķinot precīzas vērtības."},
+      {"code": "4.1.9", "text_lv": "Pārbauda iegūtos rezultātus, nosakot aptuveno vērtību vai izmantojot kalkulatoru."},
+      {"code": "4.1.10", "text_lv": "Veido shematisku zīmējumu, lai attēlotu situācijas, kurās lielumi raksturoti ar četrciparu skaitļiem un sakarības starp tiem – ar jēdzieniem “par tik vairāk/mazāk”, “kopā”, “atlika”."},
+      {"code": "4.1.11", "text_lv": "Doto situāciju raksturo ar skaitlisku izteiksmi vai vienādību ar nezināmo, kas satur saskaitīšanu un/vai atņemšanu (līdz 3 darbībām), risinot situāciju uzdevumus."},
+      {"code": "4.1.K", "text_lv": "Kompleksie uzdevumi: zināšanu lietošana jaunās situācijās", "results_lv": ["Sadarbojas, plāno un ar matemātiskām izteiksmēm apraksta kompleksas sadzīves situācijas, piemēram, ceļojuma maršrutu un kopīgos izdevumus. (M.6.2.2.1., M.6.1.2.1.)", "Nolasa informāciju, t. sk. datus, no infogrammām, daudzveidīgi strukturētiem tekstiem; raksturo, grupē un attēlo iegūtos datus. (M.6.5.1.2., M.6.5.1.4.)", "Sadarbojas, plāno un veic vienkāršu pētījumu – iegūst, apkopo un attēlo datus par diviem lielumiem, formulē secinājumus par saskatīto sakarību starp tiem. (M.6.5.1.1., M.6.5.1.4., M.6.5.1.7.)", "Nosaka un pamato, vai apgalvojums par skaitļa decimālo sastāvu un īpašībām, skaitliskām vienādībām vai nevienādībām ir patiess, lieto jēdzienus “patiess/aplams apgalvojums”. (M.6.2.3.6., M.6.2.3.1.)", "Nosaka nezināmo skaitli vienādībā, nevienādībā, kas satur daudzciparu skaitļus, izmantojot skaitļu taisni, vizuālos modeļus; skaidro, kā risināja. (M.6.1.2.2., M.6.3.1.3., M.6.4.3.1.)"]}
+  ]},
+  {"code": "4.2", "grade": 4, "week": 6, "hours": 24, "title_lv": "Kā daudzciparu skaitļus reizina un dala ar viencipara skaitli?", "title_en": "Multiply and divide by one digit", "prereq": ["3.1", "4.1"], "skills": [
+      {"code": "4.2.1", "text_lv": "Reizina un dala divciparu un trīsciparu skaitli ar viencipara skaitli."},
+      {"code": "4.2.2", "text_lv": "Nosaka 3 vai 4 skaitļu reizinājumu (vismaz viens skaitlis ir divciparu vai trīsciparu)."},
+      {"code": "4.2.3", "text_lv": "Nosaka reizinājuma un dalījuma aptuveno vērtību; izmanto šo vērtību rezultātu pārbaudei."},
+      {"code": "4.2.4", "text_lv": "Dala ar atlikumu, nosakot, cik reižu dalītājs ietilpst dalāmajā un kāds ir atlikums."},
+      {"code": "4.2.5", "text_lv": "Veido shematisku zīmējumu, lai attēlotu situācijas, kurās lielumi raksturoti ar daudzciparu skaitļiem un sakarības starp tiem – ar jēdzieniem “tik reižu vairāk/mazāk”, “kopā”, “atlika”."},
+      {"code": "4.2.6", "text_lv": "Lieto reizināšanu un dalīšanu, ar skaitliskām izteiksmēm (līdz 3 darbībām) vai ar tādām vienādībām, kuras satur nezināmo, aprakstot praktiska un matemātiska konteksta situācijas, kuru apraksts ietver sakarības “tik reižu vairāk/mazāk”."},
+      {"code": "4.2.K", "text_lv": "Kompleksie uzdevumi: zināšanu lietošana jaunās situācijās", "results_lv": ["Aplūko konkrētus piemērus un spriež, lai formulētu dalāmības pazīmes (ar 2; 5; 3; 9), paskaidro savus spriedumus. (M.6.2.3.6., M.6.2.3.5., M.6.2.1.3.)", "Risina situāciju uzdevumus, izmantojot dalījumu ar atlikumu, un skaidro, ko izsaka dotie lielumi, dalījums un atlikums. (M.6.3.3.1., M.6.2.2.5.)"]}
+  ]},
+  {"code": "4.3", "grade": 4, "week": 11, "hours": 20, "title_lv": "Kā mēra leņķi?", "title_en": "Measuring angles", "prereq": ["2.6"], "skills": [
+      {"code": "4.3.1", "text_lv": "Uzzīmē šauru, taisnu un platu leņķi; rūtiņu lapā uzzīmē savā starpā paralēlas un perpendikulāras taisnas līnijas/nogriežņus."},
+      {"code": "4.3.2", "text_lv": "Ar transportieri izmēra leņķa lielumu, un uzzīmē leņķi, zinot tā lielumu grādos (lielāks nekā 0° un mazāks nekā 180°)."},
+      {"code": "4.3.3", "text_lv": "Izmanto divus lineālus (vismaz viens no tiem ir uzstūris), lai zīmētu paralēlas taisnas līnijas baltā lapā un pārbaudītu, vai līnijas/daudzstūra malas paralēlas,"},
+      {"code": "4.3.4", "text_lv": "Nosaka leņķa veidu (šaurs, taisns, plats) un salīdzina leņķus pēc to lieluma grādos vai savstarpējā novietojuma (ja tiem ir kopīga virsotne)."},
+      {"code": "4.3.5", "text_lv": "Raksturo rūtiņu lapā uzzīmētu daudzstūru īpašības. Raksturojot lieto jēdzienus “šaurs leņķis”, “taisns leņķis”, “plats leņķis”, “paralēlas malas”, “perpendikulāras malas”."},
+      {"code": "4.3.K", "text_lv": "Kompleksie uzdevumi: zināšanu lietošana jaunās situācijās", "results_lv": ["Izvēlas resursus un praktiski veido leņķa modeli, lai raksturotu dažāda veida leņķus. (M.6.6.1.6.)", "Skaidro, kā mēra leņķi, raksturo kopīgo un atšķirīgo nogriežņa garuma un leņķa lieluma mērīšanā. (M.6.2.1.2., M.6.5.3.1.)", "Figūrā, ko veido 3 vai 4 stari ar vienu sākumpunktu, saskata un raksturo gan katru leņķi atsevišķi, gan leņķus, kas veidojas no tiem; skaidro, kā var pārliecināties, ka apskatīti visi leņķi. (M.6.1.1.4., M.6.2.3.4.)", "Grupē un klasificē dotos leņķus pēc to veida (šaurs, taisns, plats) vai lieluma, piemēram, lielāki/mazāki/vienādi ar 45°. (M.6.6.1.3.)", "Nosaka patiesumu apgalvojumam par leņķiem (leņķu veidi, leņķu lielums, leņķu salīdzināšana), lieto jēdzienus “patiess/aplams apgalvojums”, pastāsta, kā sprieda. (M.6.2.3.1., M.6.2.3.6.)", "Uzzīmē daudzstūri, ievērojot nosacījumus gan par malas(­u) garumu, gan par malu savstarpējo novietojumu (paralēlas/perpendikulāras) vai daudzstūra leņķa(­u) lielumu. (M.6.6.1.2., M.6.6.1.4.)"]}
+  ]},
+  {"code": "4.4", "grade": 4, "week": 15, "hours": 22, "title_lv": "Kā daudzciparu skaitļus reizina un dala ar divciparu skaitli?", "title_en": "Multiply and divide by two digits", "prereq": ["4.2"], "skills": [
+      {"code": "4.4.1", "text_lv": "Reizina un dala daudzciparu skaitli ar divciparu skaitli."},
+      {"code": "4.4.2", "text_lv": "Nosaka 3 vai 4 skaitļu (vismaz divi no tiem ir divciparu vai trīsciparu) reizinājumu."},
+      {"code": "4.4.3", "text_lv": "Paskaidro pilnu desmitu, simtu vai tūkstošu reizināšanu, izmantojot skaitļa pierakstīšanu kā reizinājumu un reizināšanas pārvietojamības īpašību."},
+      {"code": "4.4.4", "text_lv": "Lieto kalkulatoru daudzciparu skaitļu reizināšanai un dalīšanai, izmantojot reizināšanu, lai pārbaudītu dalījumu."},
+      {"code": "4.4.5", "text_lv": "Lieto reizināšanu un dalīšanu, lai atrisinātu situāciju uzdevumus (līdz 3 darbībām uzdevumā), kuru apraksts ietver sakarības “tik reižu vairāk”, “tik reižu mazāk”. Doto situāciju raksturo ar skaitliskām izteiksmēm vai vienādībām ar nezināmo."},
+      {"code": "4.4.6", "text_lv": "Salīdzina divu skaitļu reizinājumus un dalījumus spriežot, neaprēķinot to precīzās vērtības."},
+      {"code": "4.4.K", "text_lv": "Kompleksie uzdevumi: zināšanu lietošana jaunās situācijās", "results_lv": ["Vārdiski raksturo praktisku, “atvērtu” problēmu (problēmu, kurai nav tikai viens atrisinājums), tajā dotos lielumus un sakarības starp lielumiem; plāno, matemātiski apraksta un atrisina problēmu, veicot skaitliskos aprēķinus ar daudzciparu skaitļiem; aprēķinus veic arī ar digitāliem rīkiem. (M.6.2.2.2., M.6.3.3.1., M.6.3.2.6.)", "Nosaka trūkstošos ciparus divu skaitļu reizinājumā rakstos, lietojot paņēmienu “spriežu no beigām” un zināšanas par daudzciparu skaitļu reizināšanu, reizināšanas pierakstu. (M.6.3.2.6., M.6.2.2.6.)", "Salīdzina skaitlisku izteiksmju (izteiksmē ir 2 darbības, piemēram, atņemšana un reizināšana) vērtības spriežot, neaprēķinot precīzas vērtības. (M.6.3.2.5.)"]}
+  ]},
+  {"code": "4.5", "grade": 4, "week": 20, "hours": 24, "title_lv": "Kā salīdzina, saskaita un atņem daļskaitļus?", "title_en": "Compare, add, subtract fractions", "prereq": ["3.4"], "skills": [
+      {"code": "4.5.1", "text_lv": "Uz skaitļu taisnes atliek īstas un neīstas daļas; papildina vai veido skaitļu taisni, lai uz tās atliktu dotās daļas."},
+      {"code": "4.5.2", "text_lv": "Salīdzina gan pamatdaļas, gan daļas ar dažādiem saucējiem (saucēji nepārsniedz 10), modelējot ar shematisku zīmējumu vai atliekot uz skaitļu taisnes (vai divām skaitļu taisnēm)."},
+      {"code": "4.5.3", "text_lv": "Ar shematisku zīmējumu attēlo daļu ar vienādiem saucējiem saskaitīšanu un atņemšanu."},
+      {"code": "4.5.4", "text_lv": "Saskaita un atņem daļas ar vienādiem saucējiem, sareizina veselu skaitli ar īstu daļu (saucēji nepārsniedz 10). Skaidro savu darbību, pareizi lasa un pieraksta daļskaitļus."},
+      {"code": "4.5.5", "text_lv": "Pieraksta daļu dažādi: kā citu daļu summu vai starpību, kā pamatdaļu summu, kā skaitītāja un pamatdaļas reizinājumu, kā vesela skaitļa un daļas reizinājumu."},
+      {"code": "4.5.K", "text_lv": "Kompleksie uzdevumi: zināšanu lietošana jaunās situācijās", "results_lv": ["Formulē skaidrojošus spriedumus (izmanto vārdus “jo”, “tāpēc, ka”, “lai” u. tml.), uz skaitļu taisnes atliekot daļas un salīdzinot tās, izpildot skaitliskus pārveidojumus ar daļām. (M.6.1.2.2., M.6.3.1.3., M.6.2.3.5., M.6.3.2.1.)", "Nosaka nezināmo skaitli vienādībā vai nevienādībā, modelējot situāciju uz skaitļu taisnes, saskaitot un atņemot daļas, kā arī reizinot veselu skaitli ar daļu. (M.6.1.2.2., M.6.3.2.1., M.6.4.3.1.)", "Papildina skaitļu virkni, ko veido daļas. Formulē saskatīto likumsakarību. (M.6.4.1.1.)"]}
+  ]},
+  {"code": "4.6", "grade": 4, "week": 25, "hours": 19, "title_lv": "Ko nozīmē daļa no veselā?", "title_en": "Fraction of a quantity", "prereq": ["4.5", "4.2"], "skills": [
+      {"code": "4.6.1", "text_lv": "Skaidro, kas dotajā situācijā ir veselais, un raksturo to skaitliski."},
+      {"code": "4.6.2", "text_lv": "Veido shematisku zīmējumu, lai attēlotu situācijas, kurās jānosaka daļa no veselā vai veselais, ja zināma pamatdaļas vērtība."},
+      {"code": "4.6.3", "text_lv": "Aprēķina pamatdaļas (saucējs nepārsniedz 6) vērtību, ja veselo veido atsevišķi elementi. Šo vērtību izmanto, lai aprēķinātu daļas (ar to pašu saucēju) vērtību."},
+      {"code": "4.6.4", "text_lv": "Nosaka veselo, ja zināma pamatdaļas vērtība."},
+      {"code": "4.6.5", "text_lv": "Pārveido dotu pamatdaļu no lieluma mazākās mērvienībās ( 1 2 kg; 1 4 km; 1 5 m u. tml.). • Nosaka daļu no dotās figūras laukuma (figūra dota rūtiņās)."},
+      {"code": "4.6.K", "text_lv": "Kompleksie uzdevumi: zināšanu lietošana jaunās situācijās", "results_lv": ["Atrisina situāciju uzdevumu, risinājumā izmantojot gan daļu salīdzināšanu, saskaitīšanu vai atņemšanu, gan daļas skaitliskās vērtības noteikšanu. (M.6.3.3.1.)", "Saskata un formulē likumsakarību figūru virknē (piemēram, virknē, kurā pēc noteiktas likumsakarības attēlotas vienas un tās pašas figūras dažāda lieluma daļas), pieraksta to kā skaitļu virkni. (M.6.4.1.3.)"]}
+  ]},
+  {"code": "4.7", "grade": 4, "week": 29, "hours": 16, "title_lv": "Kā nosaka dažādu figūru laukumu?", "title_en": "Area of shapes", "prereq": ["3.5", "4.2"], "skills": [
+      {"code": "4.7.1", "text_lv": "Rūtiņu lapā uzzīmē figūru ar dotu laukumu, uzzīmē vienlielas figūras."},
+      {"code": "4.7.2", "text_lv": "Aprēķina taisnstūra laukumu, lietojot laukuma mērvienības (cm2, dm2, m2), ja zināmi malu garumi (doti vienādās mērvienībās)."},
+      {"code": "4.7.3", "text_lv": "Aprēķina taisnstūra malas garumu, ja zināms taisnstūra laukums un otras malas garums."},
+      {"code": "4.7.4", "text_lv": "Aprēķina kombinētas figūras laukumu, to izsakot kā divu taisnstūru laukumu summu vai starpību."},
+      {"code": "4.7.5", "text_lv": "Rūtiņu lapā nosaka taisnleņķa trijstūra (jēdziens nav jālieto) laukumu, papildinot to līdz taisnstūrim (divas trijstūra malas atrodas uz rūtiņu līnijām)."},
+      {"code": "4.7.6", "text_lv": "Nosaka laukuma aptuveno vērtību reālu objektu taisnstūrveida virsmām un pārbauda to, pārbaudei izmanto arī digitālos rīkus."},
+      {"code": "4.7.K", "text_lv": "Kompleksie uzdevumi: zināšanu lietošana jaunās situācijās", "results_lv": ["Formulē paņēmienus, kā noteikt figūru laukumus, piemēram, sadalot figūrās, kuru laukums zināms, papildinot līdz figūrai, kuras laukums zināms, sadalot daļās, lai savietotu citādi. (M.6.2.1.1., M.6.2.1.3., M.6.6.4.1., M.6.6.4.2.)", "Sadarbojas, praktiski modelē, spriež un konkrētos piemēros pāriet no mazākām laukuma mērvienībām uz lielākām. (M.6.5.3.4.)", "Praktiski un ar digitāliem rīkiem modelē, pēta un secina, kā mainās taisnstūra laukums, ja visu malu garumus palielina vai samazina vienādu skaitu reižu. Stāsta, kā pieraksts formulas veidā palīdz skaidrot un pamatot iegūtos rezultātus. (M.6.2.1.3., M.6.6.3.3., M.6.4.2.2.)", "Nosaka un pamato patiesumu apgalvojumiem par plaknes figūru perimetru un laukumu, lieto jēdzienus “patiess/aplams apgalvojums”. (M.6.2.3.1., M.6.2.3.6., M.6.6.4.1.)", "Nosaka aptuvenu taisnstūra laukumu dabā un pārbauda atbildi, aprēķina vides objekta laukumu, veicot nepieciešamos mērījumus un aprēķinus. (M.6.4.2.7., M.6.6.4.1., M.6.6.4.4.)"]}
+  ]},
+  {"code": "4.8", "grade": 4, "week": 32, "hours": 12, "title_lv": "Kas kopīgs iepirkšanās un kustības matemātiskajā aprakstā?", "title_en": "Price and speed problems", "prereq": ["4.4"], "skills": [
+      {"code": "4.8.1", "text_lv": "Aprēķina nezināmo lielumu situācijās, kas apraksta kustību, ja divi lielumi ir zināmi."},
+      {"code": "4.8.2", "text_lv": "Salīdzina ātrumus (arī tad, ja tie doti dažādās mērvienībās)."},
+      {"code": "4.8.K", "text_lv": "Kompleksie uzdevumi: zināšanu lietošana jaunās situācijās", "results_lv": ["Sadarbojas ar klasesbiedriem, apkopo pieredzi un formulē vispārīgus spriedumus par nezināmā lieluma aprēķināšanu dažādās situācijās, piemēram, skaits = samaksa : cena; laiks = ceļš : ātrums. Raksturo burtu simbolu lietojumu spriedumu pierakstā. (M.6.2.1.3., M.6.4.2.3., M.6.1.1.3.)", "Skaidro ātruma mērvienības km/h un m/s. Stāsta, kā veido saliktās mērvienības, t. sk. praktiskās mērvienības (piemēram, degvielas patēriņu). Raksturo simbolu lietojumu mērvienību pierakstā. (M.6.1.1.3., M.6.5.3.2., M.6.5.3.4.)", "Situācijās, kas apraksta iepirkšanos, komplektēšanu, kustību u. tml., pēta un formulē sakarības starp diviem lielumiem (kā, mainot vienu, mainās otrs), ja trešais lielums ir nemainīgs. (M.6.4.2.1.)"]}
+  ]},
+  {"code": "5.1", "grade": 5, "week": 1, "hours": 22, "title_lv": "Kā dažādi pieraksta naturālos skaitļus?", "title_en": "Writing natural numbers", "prereq": ["4.1", "4.4"], "skills": [
+      {"code": "5.1.1", "text_lv": "Lasa un pieraksta naturālus skaitļus (līdz miljardam)."},
+      {"code": "5.1.2", "text_lv": "Lasa un pieraksta skaitļus ar romiešu cipariem."},
+      {"code": "5.1.3", "text_lv": "Noapaļo naturālus skaitļus līdz noteiktai šķirai."},
+      {"code": "5.1.4", "text_lv": "Aprēķina vairāku saskaitāmo summas vērtību, saskatot sakarības starp skaitļiem un mainot saskaitāmos vietām."},
+      {"code": "5.1.5", "text_lv": "Veido shematisku zīmējumu, lai attēlotu situācijas, kas ietver divus nosacījumus par nezināmu lielumu summu vai starpību."},
+      {"code": "5.1.6", "text_lv": "Veido skaitliskas izteiksmes un vienādības ar nezināmo (satur daudzciparu skaitļus) situācijās ar praktisku (arī autentisku) un matemātisku kontekstu."},
+      {"code": "5.1.7", "text_lv": "Summas vai starpības vienādībā aprēķina nezināmo skaitli (skaitlis pierakstīts ar burtu), lieto burtu, pierakstot darbību nezināmā aprēķināšanai un atbildi."},
+      {"code": "5.1.K", "text_lv": "Kompleksie uzdevumi: zināšanu lietošana jaunās situācijās", "results_lv": ["Konkrētos piemēros skaidro, kā atšķiras skaitļu pieraksts ar romiešu cipariem no pieraksta decimālajā skaitīšanas sistēmā. (M.6.1.1.2.)", "Veido skaitļus un skaitliskas izteiksmes, skaitļu kopas, skaitļu virknes vai skaitļu sakārtojumus (piemēram, “maģiskos kvadrātus”, “skaitļu trijstūrus”), ievērojot dotos nosacījumus (skaitļu pieraksts, salīdzināšana, saskaitīšana un atņemšana), demonstrējot izpratni par tekstu kopumā un atsevišķu terminu lietojumu. (M.6.2.1.4., M.6.3.2.6., M.6.4.4.2.)", "Raksturo, kā mainās summa, mainot kādu no saskaitāmajiem vai abus saskaitāmos, un kā mainās starpība, mainot mazināmo, mazinātāju vai gan mazināmo, gan mazinātāju. (M.6.4.2.5.)"]}
+  ]},
+  {"code": "5.2", "grade": 5, "week": 6, "hours": 24, "title_lv": "Kā lieto skaitļa sadalīšanu reizinātājos?", "title_en": "Prime factors, GCD, LCM", "prereq": ["4.4"], "skills": [
+      {"code": "5.2.1", "text_lv": "Aprēķina izteiksmju skaitlisko vērtību, lietojot darbību sadalāmības īpašības: 1) b ∙ a + c ∙ a = (b + c) ∙ a; 2) b ∙ a – c ∙ a = (b – c) ∙ a; 3) b : a + c : a = (b + c) : a; 4) b : a – c : a = (b – c) : a."},
+      {"code": "5.2.2", "text_lv": "Vienādībā (reizinājums vai dalījums) aprēķina nezināmo skaitli (skaitlis pierakstīts ar burtu), lieto burtu, pierakstot darbību nezināmā aprēķināšanai un atbildi."},
+      {"code": "5.2.3", "text_lv": "Izteiksmju vērtības (līdz 2 darbībām izteiksmē, darbības ietver reizināšanu vai dalīšanu) salīdzina spriežot, nevis aprēķinot precīzi."},
+      {"code": "5.2.4", "text_lv": "Sadala skaitli reizinātājos. Ja iespējams, to veic dažādos veidos."},
+      {"code": "5.2.5", "text_lv": "Nosaka naturāla skaitļa dalītājus un dalāmos."},
+      {"code": "5.2.6", "text_lv": "Nosaka divu skaitļu mazāko kopīgo dalāmo."},
+      {"code": "5.2.7", "text_lv": "Pieraksta kāpināšanu un kāpina naturālus skaitļus (rezultāts nepārsniedz 300)."},
+      {"code": "5.2.8", "text_lv": "Nosaka darbību secību, ja izteiksme satur visas darbības, t. sk. kāpināšanu, un iekavas."},
+      {"code": "5.2.K", "text_lv": "Kompleksie uzdevumi: zināšanu lietošana jaunās situācijās", "results_lv": ["Grupē naturālus skaitļus, nosaka skaitļu kopu atbilstoši dotiem nosacījumiem, t. sk. nosaka divu vai vairāk skaitļu kopīgos dalītājus vai dalāmos, izmantojot Venna diagrammu vai cita veida vizualizāciju. (M.6.1.2.1., M.6.2.1.4., M.6.3.1.4.)", "Lieto skaitļu mazāko kopīgo dalāmo situāciju uzdevumos (piemēram, divu veidu objektu komplektēšana). (M.6.2.2.1., M.6.3.2.6.)", "Konkrētos piemēros pamato vienādību patiesumu (pamatojumā izmanto arī pretpiemēru), formulē secinājumus, piemēram, ka a : b ∙ c ≠ a : (b ∙ c), lieto jēdzienus “patiess/aplams apgalvojums”. (M.6.2.3.3., M.6.2.3.1.)"]}
+  ]},
+  {"code": "5.3", "grade": 5, "week": 11, "hours": 22, "title_lv": "Kā skaidro un lieto daļas pamatīpašību?", "title_en": "Simplifying fractions", "prereq": ["4.5", "5.2"], "skills": [
+      {"code": "5.3.1", "text_lv": "Skaidro daļu vienādību, izmantojot modeļus, shematiskus zīmējumus un skaitļu taisni."},
+      {"code": "5.3.2", "text_lv": "Veido shematisku zīmējumu, lai attēlotu daļas saīsināšanu, paplašināšanu, daļu ar dažādiem saucējiem salīdzināšanu, saskaitīšanu un atņemšanu."},
+      {"code": "5.3.3", "text_lv": "Saīsina daļu (arī pa soļiem) un skaidro, kā pārliecināties, ka iegūta nesaīsināma daļa."},
+      {"code": "5.3.4", "text_lv": "Paplašina daļu, ievērojot doto nosacījumu par skaitītāju vai saucēju."},
+      {"code": "5.3.5", "text_lv": "Salīdzina daļas, vienādojot to saucējus. Skaidro savas darbības."},
+      {"code": "5.3.6", "text_lv": "Saskaita un atņem daļas ar dažādiem saucējiem, skaidrojot veiktās darbības un veidojot pierakstu, kurā parādīts daļas pamatīpašības lietojums (piemēram, 1 3 + 1 6 = × × 1 2 3 2+ 1 6 = ...)."},
+      {"code": "5.3.K", "text_lv": "Kompleksie uzdevumi: zināšanu lietošana jaunās situācijās", "results_lv": ["Skaidro, ko nozīmē saīsināt/paplašināt daļu un kā tas palīdz atlikt daļas uz skaitļu taisnes, salīdzināt, saskaitīt un atņemt daļas ar dažādiem saucējiem. (M.6.3.2.2., M.6.3.2.1., M.6.3.1.2.)", "Modelē (ar shematisku zīmējumu vai uz skaitļu taisnes) un skaidro pamatdaļas dalījumu ar veselu skaitli (piemēram, 1 4 : 3) un vesela skaitļa dalījumu ar pamatdaļu (piemēram, 6 : 1 3 ). Pārbaudei izmanto vesela skaitļa reizināšanu ar daļu un daļas pamatīpašību (ja pamatdaļas saucējs nepārsniedz 6). (M.6.2.1.2., M.6.3.2.1.)"]}
+  ]},
+  {"code": "5.4", "grade": 5, "week": 15, "hours": 18, "title_lv": "Kā vienu skaitli izsaka kā otra skaitļa daļu?", "title_en": "One number as a fraction of another", "prereq": ["5.3"], "skills": [
+      {"code": "5.4.1", "text_lv": "Praktiskos un matemātiskos kontekstos aprēķina daļas skaitlisko vērtību, ja zināms veselais, un veselo, ja zināma tā daļas skaitliskā vērtība."},
+      {"code": "5.4.2", "text_lv": "Pārveido daļu no lieluma mazākās mērvienībās ( 3 4 kg; 4 5 km u. tml.)."},
+      {"code": "5.4.3", "text_lv": "Veido shematisku zīmējumu, lai attēlotu vienu skaitli kā otra skaitļa daļu."},
+      {"code": "5.4.4", "text_lv": "Izsaka vienu skaitli kā otra skaitļa daļu (arī tad, ja skaitļi raksturo lielumu skaitliskās vērtības)."},
+      {"code": "5.4.5", "text_lv": "Atrisina situāciju uzdevumu, lietojot prasmi vienu skaitli izteikt kā otra skaitļa daļu."},
+      {"code": "5.4.K", "text_lv": "Kompleksie uzdevumi: zināšanu lietošana jaunās situācijās", "results_lv": ["Pēc norādēm formulē jautājumus uzdevuma nosacījumu izpratnei un veido shematisku zīmējumu. Atrisina situāciju uzdevumu (līdz 4 darbībām), kura apraksts ietver gan ar daļu saistītos jēdzienus (“daļa no”, “cik liela daļa”), gan vārdus “kopā”, “atliks”, “par tik vairāk/mazāk”. (M.6.2.2.1., M.6.2.2.3., M.6.3.2.4., M.6.4.4.2.)", "Ar konkrētiem piemēriem ilustrē daļas pierakstīšanu kā dalījumu un dalījuma pierakstīšanu kā daļu. To skaidro, izmantojot daļas pamatīpašību, praktiskus, ģeometriskus modeļus vai skaitļu taisni. (M.6.1.2.2., M.6.1.2.3.)", "Iegūst un apkopo datus (izmanto arī digitālos rīkus), par vienādi iespējamu notikumu biežumu vai izmanto dotus datus, lai skaitliski raksturotu notikuma varbūtību/ iespējamību. Aprakstot datus, lieto daļas. (M.6.5.1.4., M.6.5.2.1.)"]}
+  ]},
+  {"code": "5.5", "grade": 5, "week": 19, "hours": 16, "title_lv": "Kā saskaita un atņem jauktus skaitļus?", "title_en": "Mixed numbers", "prereq": ["5.3"], "skills": [
+      {"code": "5.5.1", "text_lv": "Veido skaitļu taisni un atliek uz tās jauktu skaitli."},
+      {"code": "5.5.2", "text_lv": "Neīstu daļu pārveido par jauktu skaitli, un otrādi – jauktu skaitli pārveido par neīstu daļu."},
+      {"code": "5.5.3", "text_lv": "Salīdzina jauktus skaitļus."},
+      {"code": "5.5.4", "text_lv": "Saskaita un atņem jauktus skaitļus ar vienādiem un dažādiem saucējiem (līdz 3 darbībām)."},
+      {"code": "5.5.5", "text_lv": "Plāno darbību izpildi ar jauktiem skaitļiem, pirms aprēķiniem aprakstot veicamās darbības un to secību."},
+      {"code": "5.5.6", "text_lv": "Aprēķina nezināmo skaitli vienādībā, kura satur jauktus skaitļus, skaidro savu darbību."},
+      {"code": "5.5.7", "text_lv": "Atrisina situāciju uzdevumu (līdz 3 darbībām), lietojot darbības ar jauktiem skaitļiem."},
+      {"code": "5.5.K", "text_lv": "Kompleksie uzdevumi: zināšanu lietošana jaunās situācijās", "results_lv": ["Saista jauno ar jau zināmo, skaidro jauktu skaitļu atlikšanu uz skaitļu taisnes un salīdzināšanu. (M.6.2.1.1., M.6.2.1.2., M.6.3.1.3.)", "Salīdzina jauktu skaitļu izteiksmju vērtības spriežot, neaprēķinot precīzas vērtības. (M.6.3.2.5.)", "Matemātiski apraksta situācijas, lietojot jauktu skaitļu saskaitīšanu un atņemšanu, aprēķinos izpilda darbības ar nosauktiem skaitļiem, veic mērvienību pārveidojumus. (M.6.2.2.1., M.6.3.3.1., M.6.5.3.3.)", "Saskata un formulē likumsakarību figūru virknē (lielumus skaitliski raksturo daļas), daļu virknē, jauktu skaitļu virknē. Veido jauktu skaitļu virkni atbilstoši dotajam nosacījumam. (M.6.4.1.1., M.6.4.1.2., M.6.4.1.3.)"]}
+  ]},
+  {"code": "5.6", "grade": 5, "week": 23, "hours": 22, "title_lv": "Kā nosaka figūru nezināmos lielumus?", "title_en": "Unknown sides and angles of figures", "prereq": ["4.3", "4.7"], "skills": [
+      {"code": "5.6.1", "text_lv": "Nosaka leņķa veidu (šaurs, taisns, plats, izstiepts, atvērts) un salīdzina leņķus pēc to lieluma grādos vai savstarpējā novietojuma (ja virsotne ir kopīga)."},
+      {"code": "5.6.2", "text_lv": "Aprēķina leņķa lielumu kā divu citu leņķu lielumu summu vai starpību (ja visiem leņķiem ir kopīga virsotne)."},
+      {"code": "5.6.3", "text_lv": "Uzzīmē riņķa līniju ar dotu rādiusu vai diametru; izmanto cirkuli, lai konstruētu nogriezni, kas vienāds ar doto nogriezni, 2–4 reizes garāks par doto nogriezni."},
+      {"code": "5.6.4", "text_lv": "Aprēķina riņķa līnijas garumu, izmantojot sakarību “riņķa līnijas garums ir aptuveni 6 riņķa līnijas rādiusa garumi”."},
+      {"code": "5.6.5", "text_lv": "Uzzīmē daudzstūri atbilstoši 2 vai 3 nosacījumiem par leņķiem, malām, to savstarpējo novietojumu."},
+      {"code": "5.6.6", "text_lv": "Raksturo daudzstūru (arī ieliektu, bet šis jēdziens nav jālieto) īpašības."},
+      {"code": "5.6.7", "text_lv": "Aprēķina taisnstūra laukumu (malu garumi zināmi), nezināmās malas garumu (laukums zināms), aprēķinos izmanto mērvienību pārveidošanu."},
+      {"code": "5.6.8", "text_lv": "Aprēķina rūtiņu vai baltā lapā dotas kombinētas figūras laukumu (figūra veidota no vairāk nekā 2 figūrām – taisnstūra, taisnleņķa trijstūra)."},
+      {"code": "5.6.K", "text_lv": "Kompleksie uzdevumi: zināšanu lietošana jaunās situācijās", "results_lv": ["Rūtiņu lapā zīmē figūras, vienlaikus ievērojot nosacījumus gan par figūras veidu un īpašībām, gan par laukuma skaitlisko vērtību. (M.6.6.1.2., M.6.6.4.2.)", "Nosaka figūras laukumu, spriežot un izmantojot citas figūras laukumu, sadalot figūru daļās un savietojot citādi. (M.6.6.4.1., M.6.1.1.4., M.6.6.2.2.)", "Plaknes figūru attēlos saskata un raksturo gan katru figūru atsevišķi, gan kombinētas figūras, kas veidojas no dažādām figūrām; skaidro un lieto burtu simbolus kā apzīmējumus figūru attēlojumos. (M.6.1.1.4., M.6.1.1.3.)", "Pēta un vārdiski formulē sakarību starp riņķa līnijas rādiusa garumu un riņķa līnijas garumu; ar piemēriem ilustrē iegūtās sakarības lietojumu. (M.6.2.1.3., M.6.6.4.1.)", "Nosaka un pamato patiesumu apgalvojumiem par figūru lielumiem, sakarībām starp tiem, lieto jēdzienus “patiess/aplams apgalvojums”. (M.6.6.4.1., M.6.2.3.6., M.6.2.3.1.)"]}
+  ]},
+  {"code": "5.7", "grade": 5, "week": 27, "hours": 24, "title_lv": "Kā lieto decimāldaļas un procentus?", "title_en": "Decimals and percent", "prereq": ["5.4", "5.1"], "skills": [
+      {"code": "5.7.1", "text_lv": "Decimāldaļu pieraksta kā parasto daļu. Lieto daļas pamatīpašību, lai parasto daļu pierakstītu kā decimāldaļu."},
+      {"code": "5.7.2", "text_lv": "Skaidro decimāldaļas decimālo sastāvu, pieraksta decimāldaļu kā summu, izmantojot tās decimālo sastāvu (piemēram, 3,12 = 3 + 0,1 + 0,02)."},
+      {"code": "5.7.3", "text_lv": "Attēlo decimāldaļu (līdz simtdaļām) uz skaitļu taisnes."},
+      {"code": "5.7.4", "text_lv": "Skaidro decimāldaļu paplašināšanu un paplašināšanas izmantošanu skaitļu salīdzināšanai skaitliskajos aprēķinos."},
+      {"code": "5.7.5", "text_lv": "Skaidro decimāldaļu salīdzināšanu."},
+      {"code": "5.7.6", "text_lv": "Saskaita un atņem decimāldaļas."},
+      {"code": "5.7.7", "text_lv": "Pieraksta procentus kā parasto daļu un kā decimāldaļu."},
+      {"code": "5.7.8", "text_lv": "Pieraksta decimāldaļu (līdz simtdaļām) kā procentus."},
+      {"code": "5.7.9", "text_lv": "Aprēķina procentus no veselā; aprēķina veselo, ja zināma procentu skaitliskā vērtība."},
+      {"code": "5.7.10", "text_lv": "Veido shematisku zīmējumu, lai attēlotu procentus no veselā un veselo, ja zināma procentu skaitliskā vērtība."},
+      {"code": "5.7.11", "text_lv": "Nolasa datus sektoru diagrammā."},
+      {"code": "5.7.12", "text_lv": "Veido sektoru diagrammu papīra lapā un ar digitāliem rīkiem."},
+      {"code": "5.7.13", "text_lv": "Aprēķina aritmētisko vidējo."},
+      {"code": "5.7.K", "text_lv": "Kompleksie uzdevumi: zināšanu lietošana jaunās situācijās", "results_lv": ["Jauno saista ar jau zināmo, skaidrojot decimāldaļu atlikšanu uz skaitļu taisnes, salīdzināšanu, saskaitīšanu un atņemšanu. (M.6.2.1.1., M.6.2.1.2., M.6.3.1.3., M.6.3.2.1.)", "Konkrētos piemēros skaidro racionāla skaitļa decimālo sastāvu, ja skaitlis pierakstīts kā decimāldaļa. Skaidrojot lieto matemātikas terminoloģiju. (M.6.1.1.1., M.6.3.1.1.)", "Nolasa informāciju no infogrammām un dažādi strukturētiem tekstiem. Apkopo datus par objektu kopu, attēlo tos sektoru diagrammā un analizē – matemātiski raksturo katru no objektiem un objektu kopu, raksturojot izmanto aritmētisko vidējo, salīdzina datus par atsevišķiem objektiem, par vienu objektu un visu objektu kopu. (M.6.5.1.2., M.6.5.1.3., M.6.5.1.4., M.6.5.1.6.)"]}
+  ]},
+  {"code": "5.8", "grade": 5, "week": 32, "hours": 12, "title_lv": "Kā vizuāli attēlo sakarību starp lielumiem?", "title_en": "Graphs of relationships", "prereq": ["4.8"], "skills": [
+      {"code": "5.8.1", "text_lv": "Grafiski attēlo sakarību starp diviem lielumiem, ja dotas to skaitliskās vērtības vai norādes to aprēķināšanai."},
+      {"code": "5.8.2", "text_lv": "Nolasa lielumu skaitliskās vērtības (precīzās vai aptuvenās) no sakarības grafiskā attēlojuma."},
+      {"code": "5.8.K", "text_lv": "Kompleksie uzdevumi: zināšanu lietošana jaunās situācijās", "results_lv": ["Pēc grafiskā attēla raksturo sakarību, ja tās konteksts ir pazīstams, saistīts ar pieredzi. Salīdzina divas sakarības, izmantojot to grafiskos attēlojumus vienā koordinātu plaknē. (M.6.4.2.2.)", "Konkrētos piemēros raksturo situācijas aprakstā (konteksts pazīstams, saistīts ar pieredzi) izmantotos lielumus, skaidro un argumentē sakarības grafiskā attēla veidu – līnija vai atsevišķu punktu kopums. (M.6.2.2.2., M.6.4.2.2., M.6.2.2.4.)", "Formulē jautājumus un secinājumus par lielumiem un sakarībām starp tiem, izmantojot grafisko attēlu (jauna, nepazīstama situācija). Uzklausa, komentē citu formulētos secinājumus. (M.6.2.2.3., M.6.2.2.2., M.6.2.2.5.)"]}
+  ]},
+  {"code": "6.1", "grade": 6, "week": 1, "hours": 20, "title_lv": "Kā kopumu sadala noteiktā attiecībā?", "title_en": "Ratio and proportion", "prereq": ["5.4"], "skills": [
+      {"code": "6.1.1", "text_lv": "Nosaka divu lielumu attiecību."},
+      {"code": "6.1.2", "text_lv": "Veido shematisku zīmējumu, lai attēlotu divu lielumu attiecību."},
+      {"code": "6.1.3", "text_lv": "Kopumu sadala dotā attiecībā (a : b; a : b : c)."},
+      {"code": "6.1.4", "text_lv": "Aprēķina nezināmo lielumu situācijā, ko raksturo tieši proporcionāli vai apgriezti proporcionāli lielumi."},
+      {"code": "6.1.5", "text_lv": "Aprēķina attālumu dabā, ja dots mērogs un attālums kartē, un otrādi – aprēķina attālumu kartē, ja dots mērogs un attālums dabā."},
+      {"code": "6.1.K", "text_lv": "Kompleksie uzdevumi: zināšanu lietošana jaunās situācijās", "results_lv": ["Jaunas, t. sk. autentiskas situācijas aprakstu raksturo saviem vārdiem, pēc norādēm formulē jautājumus situācijas izpratnei, skaidro lielumus, kas situāciju raksturo, un lieto lieluma sadalīšanu noteiktā attiecībā, piemēram, a : b : c. (M.6.2.2.2., M.6.2.2.3., M.6.4.2.6.)", "Veido un izmanto grafisko attēlu, lai raksturotu sakarību starp tieši proporcionāliem lielumiem un noteiktu lielumu skaitliskās vērtības no grafiskā attēla. (M.6.4.2.4., M.6.4.2.2.)", "Sadarbojas, plāno savu darbību, veic mērījumus, aprēķinus un uzzīmē kāda tuvākās apkārtnes objekta plānu (divdimensionālu) norādītajā mērogā. (M.6.4.2.7.)"]}
+  ]},
+  {"code": "6.2", "grade": 6, "week": 5, "hours": 24, "title_lv": "Kā reizina un dala parastās daļas?", "title_en": "Multiply and divide fractions", "prereq": ["5.5"], "skills": [
+      {"code": "6.2.1", "text_lv": "Sareizina skaitļus, ja viens vai abi reizinātāji ir parasta daļa vai jaukts skaitlis. Skaidro savu darbību, lietojot matemātisko valodu."},
+      {"code": "6.2.2", "text_lv": "Nosaka un uzraksta skaitlim apgriezto skaitli."},
+      {"code": "6.2.3", "text_lv": "Izdala skaitļus, ja dalāmais vai dalītājs ir parasta daļa vai jaukts skaitlis. Skaidro savu darbību, lietojot matemātikas valodu."},
+      {"code": "6.2.4", "text_lv": "Novērtē parasto daļu vai jauktu skaitļu reizinājuma/dalījuma aptuveno vērtību."},
+      {"code": "6.2.5", "text_lv": "Atrisina situāciju uzdevumus, ja to risinājums ietver parasto daļu vai jauktu skaitļu reizināšanu/dalīšanu."},
+      {"code": "6.2.K", "text_lv": "Kompleksie uzdevumi: zināšanu lietošana jaunās situācijās", "results_lv": ["Modelē īstu daļu reizinājumu ģeometriski – kā daļu no 1 × 1 kvadrāta laukuma. (M.6.1.2.2., M.6.3.2.1.)", "Skaidro divu pamatdaļu dalījumu, izmantojot shematisku zīmējumu vai skaitļu taisni. (M.6.1.2.2., M.6.3.2.1.)", "Salīdzina reizinājumus, dalījumus (satur parastās daļas) spriežot, neaprēķinot precīzās vērtības. (M.6.3.2.5.)", "Skaidro burtu lietojumu, lai vispārīgā veidā pierakstītu darbības ar parastajām daļām. Formulē dotam vispārīgam apgalvojumam, piemēram, “lai skaitli izdalītu ar daļu m n , skaitli reizina ar dalītāja apgriezto skaitli n m ”, atbilstošu konkrētu piemēru/apgalvojumu. (M.6.1.1.3., M.6.2.3.2., M.6.3.2.1.)"]}
+  ]},
+  {"code": "6.3", "grade": 6, "week": 9, "hours": 24, "title_lv": "Kā izpratne par komata lietojumu palīdz, ja reizina un dala decimāldaļas?", "title_en": "Multiply and divide decimals", "prereq": ["5.7"], "skills": [
+      {"code": "6.3.1", "text_lv": "Sareizina skaitļus, ja viens vai abi reizinātāji ir decimāldaļa."},
+      {"code": "6.3.2", "text_lv": "Izdala skaitļus, ja dalāmais vai dalītājs ir decimāldaļa."},
+      {"code": "6.3.3", "text_lv": "Novērtē decimāldaļu reizinājuma un dalījuma aptuveno vērtību."},
+      {"code": "6.3.4", "text_lv": "Ar skaitliskām izteiksmēm, kas satur decimāldaļu reizināšanu un dalīšanu, apraksta situācijas praktiskā un matemātiskā kontekstā."},
+      {"code": "6.3.5", "text_lv": "Lieto kalkulatoru decimāldaļu reizinājuma un dalījuma noteikšanai."},
+      {"code": "6.3.K", "text_lv": "Kompleksie uzdevumi: zināšanu lietošana jaunās situācijās", "results_lv": ["Jauno saista ar jau zināmo, skaidrojot daļas pamatīpašības lietojumu, ja dalītājs ir decimāldaļa. (M.6.2.1.2.)", "Saskata, formulē un skaidro algoritmus decimāldaļu 1) reizināšanai ar 10; 100; 1000; ...; 2) reizināšanai ar 0,1; 0,01; 0,001; ...; 3) dalīšanai ar 10; 100; 1000; ...; 4) dalīšanai ar 0,1; 0,01; 0,01; ... Raksturo saistību starp algoritmiem. (M.6.2.1.3., M.6.3.2.1.)", "Veicot aprēķinus, raksturo iespējas tos veikt galvā un izmantot digitālos rīkus, pāriet no vienas daļskaitļu pieraksta formas uz otru, pamatoti izvēloties situācijai atbilstošo vai sev piemērotāko formu. (M.6.3.2.3., M.6.3.1.2.)"]}
+  ]},
+  {"code": "6.4", "grade": 6, "week": 13, "hours": 24, "title_lv": "Kā attēlo un skaitliski raksturo telpiskus ķermeņus?", "title_en": "Solids: volume and surface", "prereq": ["4.7", "3.7"], "skills": [
+      {"code": "6.4.1", "text_lv": "Raksturo telpiska ķermeņa (daudzskaldnis, piramīda, cilindrs, konuss) īpašības un elementus."},
+      {"code": "6.4.2", "text_lv": "Spriež par taisnstūra paralēlskaldņa īpašībām un zīmē taisnstūra paralēlskaldņa virsmas izklājumu plaknē atbilstoši dotajiem izmēriem."},
+      {"code": "6.4.3", "text_lv": "Aprēķina taisnstūra paralēlskaldņa virsmas laukumu."},
+      {"code": "6.4.4", "text_lv": "Aprēķina taisnstūra paralēlskaldņa tilpumu."},
+      {"code": "6.4.5", "text_lv": "Izsaka lielākas laukuma un tilpuma mērvienības mazākās, un otrādi."},
+      {"code": "6.4.6", "text_lv": "Raksturo telpiska ķermeņa (sastāv no vienādiem kubiem) skatus dažādās plaknēs."},
+      {"code": "6.4.K", "text_lv": "Kompleksie uzdevumi: zināšanu lietošana jaunās situācijās", "results_lv": ["Skaidro, kas ir tilpuma vienība, spriež un formulē, kā aprēķināt taisnstūra paralēlskaldņa tilpumu, modelējot ar vienības kubiem. (M.6.5.3.2., M.6.2.1.3., M.6.6.4.1.)", "Ar skaitlisku izteiksmi apraksta virsmas laukumu un tilpumu daudzskaldnim, kuru var sadalīt taisnstūra paralēlskaldņos. (M.6.2.1.1., M.6.6.4.3., M.6.6.4.1.)", "Pēc attēla vārdiski apraksta telpisku ķermeni, raksturojot plaknes figūras, kas veido tā virsmu; zīmē telpiskā ķermeņa skatus dažādās plaknēs. (M.6.6.1.5., M.6.6.1.8.)", "Spriež par taisnstūra paralēlskaldņa īpašībām un zīmē taisnstūra paralēlskaldņa virsmas izklājumu plaknē, ja dots tā zīmējums un izmēri vai tikai izmēri. (M.6.6.1.7.)", "Pēta un skaidro (izmanto arī pierakstu formulu veidā), kā mainās kuba virsmas laukums vai tilpums, ja šķautnes garumu palielina vai samazina 2; 3; ... reizes. (M.6.2.1.3., M.6.4.2.2., M.6.6.4.1.)"]}
+  ]},
+  {"code": "6.5", "grade": 6, "week": 17, "hours": 20, "title_lv": "Kā sadzīves situācijās izmanto procentus?", "title_en": "Percent in real life", "prereq": ["5.7", "6.3"], "skills": [
+      {"code": "6.5.1", "text_lv": "Nosaka vienu skaitli kā otra skaitļa procentus."},
+      {"code": "6.5.2", "text_lv": "Veido shematisku zīmējumu, lai attēlotu vienu skaitli kā otra skaitļa procentus."},
+      {"code": "6.5.3", "text_lv": "Lieto procentus praktiskos, autentiskos kontekstos – aprēķina procentus no skaitļa (lieluma skaitliskās vērtības), visu skaitli, ja zināma tā procentu skaitliskā vērtība, skaitli kā otra skaitļa procentus."},
+      {"code": "6.5.K", "text_lv": "Kompleksie uzdevumi: zināšanu lietošana jaunās situācijās", "results_lv": ["Nolasa informāciju no daudzveidīgi strukturētiem autentiskiem tekstiem, kuros ietverti procenti, daļas un raksturo to lietojumu. (M.6.5.1.2., M.6.2.2.2.)", "Konkrētos piemēros skaidro, kā situāciju, problēmu un tās atrisinājumu var pierakstīt, izmantojot skaitliskas izteiksmes un izteiksmes/vienādības, kas satur nezināmo lielumu. (M.6.4.4.1.)", "Risina praktiska konteksta problēmu, kuras atrisināšanai jāizmanto procenti un attiecība; procenti un sakarības “par tik vairāk/mazāk”, “tik reižu vairāk/mazāk”; procenti un vienādība ar nezināmo u. tml. Pārbauda iegūtā rezultāta atbilstību reālajam kontekstam. (M.6.3.3.1., M.6.3.2.4., M.6.4.4.2., M.6.2.2.4.)"]}
+  ]},
+  {"code": "6.6", "grade": 6, "week": 21, "hours": 30, "title_lv": "Kāpēc nepieciešami skaitļi, kuri ir mazāki nekā nulle?", "title_en": "Negative numbers", "prereq": ["5.1"], "skills": [
+      {"code": "6.6.1", "text_lv": "Nosaka un pieraksta skaitlim (gan pozitīvam, gan negatīvam) pretējo skaitli, lieto arī pierakstu ar divām “–” zīmēm, piemēram, –(–6)."},
+      {"code": "6.6.2", "text_lv": "Nolasa, atliek pozitīvus un negatīvus skaitļus uz skaitļu taisnes."},
+      {"code": "6.6.3", "text_lv": "Salīdzina pozitīvus, negatīvus skaitļus (arī skaitli 0), sakārto tos augošā, dilstošā secībā."},
+      {"code": "6.6.4", "text_lv": "Skaita uz priekšu/atpakaļ no jebkura negatīva skaitļa ar soli 1; 2; 5; 10."},
+      {"code": "6.6.5", "text_lv": "Nosaka attālumu uz skaitļu taisnes starp racionāliem skaitļiem."},
+      {"code": "6.6.6", "text_lv": "Koordinātu plaknē nolasa punkta koordinātas, atzīmē punktus pēc to koordinātām."},
+      {"code": "6.6.7", "text_lv": "Koordinātu plaknē nosaka attālumu no punkta līdz taisnei."},
+      {"code": "6.6.8", "text_lv": "Koordinātu plaknē zīmē figūrai centrāli simetrisku figūru pret dotu punktu (pagriež par 180° ap doto punktu)."},
+      {"code": "6.6.K", "text_lv": "Kompleksie uzdevumi: zināšanu lietošana jaunās situācijās", "results_lv": ["Jaunās situācijās raksturo sakarību grafiskos attēlojumus, lietojot jēdzienus “paaugstinās/pazeminās par tik”, “tik virs/zem nulles”, “par tik lielāks/mazāks”, “mazāks/lielāks nekā nulle”, “negatīvs/pozitīvs” u. tml. (M.6.4.2.2.)", "Nosaka vai veido skaitļus, nosaka skaitļu novietojumu uz skaitļu taisnes, ievērojot dotos nosacījumus; veic pilno pārlasi situācijās, kurās iespējami dažādi skaitļi, to novietojumi uz skaitļu taisnes. (M.6.2.1.2., M.6.2.1.4., M.6.3.1.3.)", "Formulē atsevišķus apgalvojumus atbilstoši dotam vispārīgam apgalvojumam, piemēram: “skaitļi a un –a atrodas vienādā attālumā no nulles”, “ =-aa, ja a ir negatīvs skaitlis”, “punkti ar koordinātām (a; b) un (a; –b) ir simetriski pret x asi”. (M.6.2.3.2.)", "Veido un vārdiski raksturo figūras koordinātu plaknē, izmantojot figūru vienādību, simetriju pret taisni, pagriešanu par 90°, 180°, jēdzienus “attālums no punkta līdz taisnei”, “paralēli”, “perpendikulāri”. (M.6.6.1.1., M.6.6.1.2., M.6.6.2.1., M.6.6.3.1., M.6.6.3.2.)"]}
+  ]},
+  {"code": "6.7", "grade": 6, "week": 26, "hours": 26, "title_lv": "Ko nozīmē skaitlim pieskaitīt negatīvu skaitli, no skaitļa atņemt negatīvu skaitli?", "title_en": "Adding and subtracting negatives", "prereq": ["6.6"], "skills": [
+      {"code": "6.7.1", "text_lv": "Lasa un pieraksta pēc dzirdētā pozitīvu un negatīvu skaitļu izteiksmes, kuras satur saskaitīšanu un atņemšanu. Skaidro simbolu lietojumu."},
+      {"code": "6.7.2", "text_lv": "Raksturo dotas skaitliskas izteiksmes (līdz 4 darbībām) pierakstīšanu citādi, izmantojot saskaitīšanas īpašību (saskaitāmos var mainīt vietām), saistību starp darbībām (piemēram, ka “atņemt skaitli” nozīmē to pašu, ko pieskaitīt tā pretējo skaitli)."},
+      {"code": "6.7.3", "text_lv": "Saskaita un atņem pozitīvus un negatīvus skaitļus, skaidro, kā ieguva rezultātu."},
+      {"code": "6.7.4", "text_lv": "Aprēķina vērtību skaitliskai izteiksmei (līdz 4 darbībām), kura satur pozitīvus un negatīvus skaitļus, saskaitīšanu, atņemšanu un iekavas."},
+      {"code": "6.7.K", "text_lv": "Kompleksie uzdevumi: zināšanu lietošana jaunās situācijās", "results_lv": ["Saista iepriekš apgūto ar jauno, lai noteiktu nezināmo vienādībā un nevienādībā (to pierakstā izmantoti negatīvi skaitļi), skaidrojot savu darbību un, ja nepieciešams, izmantojot skaitļu taisni, vizuālos modeļus. (M.6.2.1.2., M.6.4.3.1.)", "Aprēķina vērtību izteiksmei, kuru veido vairāki saskaitāmie (visus saskaitāmos uzrakstīt ir apgrūtinoši) un kura veidota, ievērojot kādu likumsakarību. Aprēķinos spriež par iespējām izteiksmi pierakstīt citādi, lietot paņēmienus “sadalu problēmu daļās”, “pāreju uz vienkāršāku problēmu”. (M.6.2.2.6., M.6.1.2.3., M.6.3.2.1.)"]}
+  ]},
+  {"code": "6.8", "grade": 6, "week": 30, "hours": 26, "title_lv": "Kā plāno darbību izpildi ar visu veidu skaitļiem?", "title_en": "Operations with all kinds of numbers", "prereq": ["6.2", "6.3", "6.7"], "skills": [
+      {"code": "6.8.1", "text_lv": "Lasa un pieraksta pēc dzirdētā racionālu skaitļu izteiksmes, kas satur reizināšanu un dalīšanu."},
+      {"code": "6.8.2", "text_lv": "Reizina, dala un kāpina racionālus skaitļus."},
+      {"code": "6.8.3", "text_lv": "Aprēķina vērtību racionālu skaitļu izteiksmei (satur zīmes “+”, “–”, “∙”, “:”, kāpināšanu, iekavas; kopā līdz 4 darbībām)."},
+      {"code": "6.8.4", "text_lv": "Šķiro un grupē racionālus skaitļus pēc noteiktas pazīmes."},
+      {"code": "6.8.K", "text_lv": "Kompleksie uzdevumi: zināšanu lietošana jaunās situācijās", "results_lv": ["Formulē vispārīgam apgalvojumam, piemēram, “ja divu skaitļu zīmes ir dažādas, tad skaitļu reizinājums/dalījums ir negatīvs”, atbilstošu konkrētu piemēru/apgalvojumu. (M.6.2.3.2., M.6.3.2.1.)", "Plāno vērtības aprēķināšanu racionālu skaitļu izteiksmei (līdz 4 darbībām) – pirms darbību veikšanas pastāsta par izvēlēto pieraksta veidu, darbību secību, izvēlētajiem paņēmieniem darbību izpildei, iespējām atsevišķas darbības veikt galvā, izmantot darbību īpašības vai kādu no skaitļiem pierakstīt citādi, lietot digitālos rīkus u. tml.; pastāsta, par kādām darbībām/soļiem nav īsti drošs un domā par nepieciešamo atbalstu. (M.6.1.2.3., M.6.3.1.2., M.6.3.2.1., M.6.3.2.3.)"]}
+  ]},
+  {"code": "7.1", "grade": 7, "week": 1, "hours": 17, "title_lv": "Kā nosaka kopas visus elementus, aprēķina notikuma varbūtību?", "title_en": "Sets and probability", "prereq": ["6.1"], "skills": [
+      {"code": "7.1.1", "text_lv": "Nosaka dotas kopas elementus, apakškopas, divu galīgu kopu apvienojumu un šķēlumu."},
+      {"code": "7.1.2", "text_lv": "Spriež un veic nepieciešamos aprēķinus, lai noteiktu, vai eksistē objekti un to kopas (t. sk. sakārtotas un nesakārtotas izlases) ar noteiktām īpašībām, cik objektu ir kopā."},
+      {"code": "7.1.3", "text_lv": "Aprēķina notikuma varbūtību."},
+      {"code": "7.1.K", "text_lv": "Kompleksie uzdevumi: zināšanu lietošana jaunās situācijās", "results_lv": ["Sistematizē un strukturē informāciju par kopām (izlasēm), izvēloties un izmantojot atbilstošus grafiskos organizatorus (piemēram, tabulu, grafu). (M.9.1.2.1.)", "Formulē likumsakarības skaitļu sakārtojumos. (M.9.4.1.2.)", "Skaidro, kas ir varbūtība, izmantojot matemātiskus terminus un ilustrējot ar sadzīves situācijām; ar piemēriem ilustrē, ko nozīmē varbūtību noteikt eksperimentāli vai aprēķināt teorētiski, ilustrēšanai izmanto arī atbilstošas lietotnes. (M.9.5.2.1.)", "Pazīstamās un jaunās situācijās nosaka un pamato objektu skaitu, eksistenci, aprēķina notikuma varbūtību, izmantojot pilno pārlasi, darbības ar kopām (apvienojums, šķēlums), lietojot pieņemtos simbolus. (M.9.2.1.3., M.9.2.3.4., M.9.1.1.1., M.9.5.2.2.)", "Formulē pieredzē balstītu pieņēmumu par notikuma varbūtības skaitlisko vērtību, izvērtē jēdziena varbūtība lietošanu sadzīvē, plašsaziņas līdzekļos. (M.9.5.2.3.)"]}
+  ]},
+  {"code": "7.2", "grade": 7, "week": 5, "hours": 20, "title_lv": "Kā definē ģeometriskas figūras?", "title_en": "Defining geometric figures", "prereq": ["5.6"], "skills": [
+      {"code": "7.2.1", "text_lv": "Veido un izvērtē pazīstamu ģeometrisku figūru definīcijas."},
+      {"code": "7.2.2", "text_lv": "Aprēķina nogriežņa garumu kā citu nogriežņu garumu summu, starpību, izmantojot viduspunkta īpašību."},
+      {"code": "7.2.3", "text_lv": "No situācijas apraksta nosaka, vārdiski raksturo un pieraksta, kas ir zināms/dots un kas jāpierāda."},
+      {"code": "7.2.4", "text_lv": "Aprēķina leņķa lielumu, lietojot blakusleņķu, krustleņķu īpašības."},
+      {"code": "7.2.K", "text_lv": "Kompleksie uzdevumi: zināšanu lietošana jaunās situācijās", "results_lv": ["Definē jaunas/nepazīstamas plaknes figūras, izvēloties kādu no definēšanas veidiem. (M.9.6.1.2.)", "Pierāda plaknes figūru vienādību, figūras īpašības, pierādījumā izmanto arī spriedumus “ja pie vienādiem lielumiem pieskaita vai no tiem atņem vienu un to pašu lielumu, iegūst vienādus lielumus”, “ja par diviem lielumiem zināms, ka tie vienādi ar kādu trešo lielumu, tad tie ir vienādi arī savā starpā”, kā arī veidojot loģiski saistītu spriedumu (vismaz divu) kopumu un atbilstoši lietojot pieņemtos apzīmējumus (piemēram, vienādu nogriežņu apzīmēšanai), burtu simbolus. (M.9.6.1.5., M.9.1.1.5.)", "Spriež, secina par punktu ar noteiktu īpašību novietojumu plaknē; formulē apgalvojumus, kuri raksturo punktu novietojumu plaknē, un sadarbojas, lai šos apgalvojumus izvērtētu. (M.9.6.1.4.)", "Konkrētos piemēros, t. sk. raksturojot punktu ģeometrisko vietu, atšķir vispārīgo apgalvojumu un atsevišķus apgalvojumus par plaknes figūru savstarpējo novietojumu vai īpašībām. (M.9.2.3.1., M.9.6.1.4.)"]}
+  ]},
+  {"code": "7.3", "grade": 7, "week": 9, "hours": 11, "title_lv": "Kā raksturo sakarību starp mainīgiem lielumiem?", "title_en": "Relations between variables", "prereq": ["5.8", "6.6"], "skills": [
+      {"code": "7.3.1", "text_lv": "Nosaka mainīgo lielumu vērtības atbilstoši dotiem nosacījumiem, ja sakarība attēlota ar tabulu, grafiski, ar formulu."},
+      {"code": "7.3.2", "text_lv": "Vārdiski raksturo sakarību starp neatkarīgo un atkarīgo mainīgo, ja tā attēlota grafiski."},
+      {"code": "7.3.3", "text_lv": "Sakarību, kura dota tabulas vai formulas veidā, attēlo grafiski, ievērojot kontekstu, – kā atsevišķus punktus, kā līnijas."},
+      {"code": "7.3.K", "text_lv": "Kompleksie uzdevumi: zināšanu lietošana jaunās situācijās", "results_lv": ["Attēlo sakarību grafiski vai pieraksta formulas veidā, pārveidojot mērvienības atbilstoši situācijas kontekstam. (M.9.4.2.1., M.9.4.2.2., M.9.5.3.2.)", "Dotā situācijā nosaka nemainīgos lielumus, neatkarīgo un atkarīgo mainīgo, pieraksta ar formulu sakarību starp tieši proporcionāliem vai apgriezti proporcionāliem lielumiem, lielumu apzīmēšanai izvēloties un lietojot burtu simbolus. (M.9.4.2.1., M.9.1.1.2.)", "Ar piemēriem skaidro, kā vienu un to pašu sakarību var attēlot tabulā, grafiski un ar formulu, pāriet no viena attēlojuma veida uz citu. (M.9.1.2.3.)"]}
+  ]},
+  {"code": "7.4", "grade": 7, "week": 11, "hours": 18, "title_lv": "Kā pieraksta un pēta funkcijas, kuru grafiks ir taisne?", "title_en": "Linear function", "prereq": ["7.3", "6.8"], "skills": [
+      {"code": "7.4.1", "text_lv": "Uzzīmē lineāras funkcijas grafiku pēc dotas formulas."},
+      {"code": "7.4.2", "text_lv": "No grafika un analītiski nosaka funkcijas vērtību noteiktam argumentam. No grafika nosaka argumentu, kas atbilst noteiktai funkcijas vērtībai, t. sk. krustpunktu ar abscisu asi."},
+      {"code": "7.4.3", "text_lv": "No grafika nosaka argumenta vērtības, ar kurām funkcijas vērtība ir pozitīva/negatīva, funkcija ir augoša/dilstoša."},
+      {"code": "7.4.4", "text_lv": "Analītiski nosaka funkcijas vērtības zīmi noteiktai argumenta vērtībai, punkta piederību grafikam, krustpunktu ar ordinātu asi."},
+      {"code": "7.4.K", "text_lv": "Kompleksie uzdevumi: zināšanu lietošana jaunās situācijās", "results_lv": ["Veido un lasa dažādus lineāras funkcijas attēlojumus, pāriet no vienas attēlojuma formas uz citu, šīm darbībām izmantojot arī digitālos rīkus, situācijās ar matemātisku un citu jomu kontekstu. (M.9.4.2.2.)", "Aplūko konkrētus piemērus, t. sk. ar digitāliem rīkiem izveidotus, pēta un raksturo lineāras funkcijas grafika novietojumu koordinātu plaknē atkarībā no koeficientu vērtībām. (M.9.2.1.2.)", "Raksturo reālu procesu, izmantojot iegūtos datus, lietojot gan matemātikas valodu, gan kontekstu; raksturo lineāru funkciju kā situācijas matemātisko modeli, tās lietojumu konkrētās problēmas raksturošanai. (M.9.4.2.3., M.9.2.2.2.)"]}
+  ]},
+  {"code": "7.5", "grade": 7, "week": 15, "hours": 20, "title_lv": "Kā raksturo trijstūri, izmantojot tā elementus?", "title_en": "Triangle elements", "prereq": ["7.2"], "skills": [
+      {"code": "7.5.1", "text_lv": "Nosaka trijstūra eksistenci, lietojot trijstūra nevienādību."},
+      {"code": "7.5.2", "text_lv": "Ar cirkuli un lineālu (bez skalas) konstruē leņķi, kas vienāds ar doto leņķi, trijstūri, ja doti tā elementi."},
+      {"code": "7.5.3", "text_lv": "Pierāda figūru īpašības, lietojot trijstūru vienādības pazīmes (līdz 2 spriedumiem)."},
+      {"code": "7.5.4", "text_lv": "Aprēķina figūru lielumus, lietojot vienādsānu trijstūra īpašības."},
+      {"code": "7.5.5", "text_lv": "Aprēķina figūru lielumus, lietojot trijstūra augstuma, mediānas, bisektrises definīcijas."},
+      {"code": "7.5.K", "text_lv": "Kompleksie uzdevumi: zināšanu lietošana jaunās situācijās", "results_lv": ["Pēta un secina, kādiem jābūt nogriežņu garumiem, lai nogriežņi veidotu trijstūri; lieto trijstūra nevienādību situācijās ar praktisku un matemātisku kontekstu. (M.9.6.2.1., M.9.6.4.3.)", "Ar cirkuli un lineālu konstruē leņķa bisektrisi, attālumu no punkta līdz taisnei, skaidrojot, pamatojot veiktās darbības un lietojot pieņemtos apzīmējumus (vienādi leņķi, taisns leņķis u. tml.). (M.9.6.1.6., M.9.1.1.5.)", "Veido pierādījumu, lietojot gan trijstūru vienādības pazīmes, gan citas iepriekš pierādītas/zināmas figūru īpašības, definīcijas. (M.9.6.3.2., M.9.6.1.5.)"]}
+  ]},
+  {"code": "7.6", "grade": 7, "week": 20, "hours": 20, "title_lv": "Kādas ir sakarības starp lielumiem trijstūrī?", "title_en": "Relations in a triangle", "prereq": ["7.5"], "skills": [
+      {"code": "7.6.1", "text_lv": "Ar cirkuli un lineālu (bez skalas) konstruē trijstūrus atbilstoši dotajiem lielumiem un nosacījumiem."},
+      {"code": "7.6.2", "text_lv": "Lieto sakarības, kuras pastāv starp malām un leņķiem trijstūros, lai pamatotu figūru īpašības un savstarpējo novietojumu, aprēķinātu nezināmo lielumu."},
+      {"code": "7.6.3", "text_lv": "Lieto leņķu, kuri veidojas, ja divas paralēlas taisnes krustojas ar trešo taisni, īpašības, lai aprēķinātu nezināmos lielumus, formulētu apgalvojumus par figūru īpašībām."},
+      {"code": "7.6.4", "text_lv": "Lieto trijstūra leņķu summu, lai aprēķinātu nezināmos lielumus, formulētu apgalvojumus par figūru īpašībām."},
+      {"code": "7.6.K", "text_lv": "Kompleksie uzdevumi: zināšanu lietošana jaunās situācijās", "results_lv": ["Izvērtē apgalvojumus par vienādsānu vai vienādmalu trijstūri un nosaka, kuri no tiem ir īpašības, kuri – pazīmes. (M.9.2.3.2., M.9.6.1.1.)", "Pierāda iekšējo šķērsleņķu, iekšējo vienpusleņķu pie paralēlām taisnēm īpašības, izmantojot jau zināmo par krustleņķiem, blakusleņķiem un kāpšļu leņķu īpašību. (M.9.2.3.6.)", "Aplūko konkrētus piemērus, spriež, formulē sakarības starp trijstūra malām un leņķiem, pēc dota pierādījuma plāna pamato tās. (M.9.2.1.2.)", "Spriež, lieto paņēmienu “apskatu kaut kādā ziņā “īpašu” lielumu”, pamatojot apgalvojumus par sakarībām starp trijstūra leņķiem/malām, piemēram, nosaka un pamato, vai eksistē trijstūris, kura lielākais leņķis ir 60°. (M.9.2.2.6.)"]}
+  ]},
+  {"code": "7.7", "grade": 7, "week": 24, "hours": 16, "title_lv": "Ko nozīmē pārveidot izteiksmi ar mainīgo lielumu?", "title_en": "Transforming algebraic expressions", "prereq": ["6.8"], "skills": [
+      {"code": "7.7.1", "text_lv": "Aprēķina algebriskas izteiksmes vērtību, ja dota mainīgā skaitliskā vērtība."},
+      {"code": "7.7.2", "text_lv": "Apraksta ar algebrisku izteiksmi situācijas, kuras raksturotas ar sakarībām “par tik vairāk/mazāk”, “tik reižu vairāk/mazāk”, “tik procentu no”, “par tik procentiem vairāk/mazāk/palielinot/samazinot”."},
+      {"code": "7.7.3", "text_lv": "Ar algebrisku izteiksmi apraksta lielumus, kuri doti kā 2 vai 3 skaitļu attiecība."},
+      {"code": "7.7.4", "text_lv": "Pārveido algebriskas izteiksmes, raksturojot izmantoto darbību īpašību (savelk līdzīgus saskaitāmos, t. sk. tādus, kuri pierakstīti kā daļas ar mainīgo tikai skaitītājā; reizina un dala summu ar skaitli; pieskaita un atņem summu un starpību)."},
+      {"code": "7.7.K", "text_lv": "Kompleksie uzdevumi: zināšanu lietošana jaunās situācijās", "results_lv": ["Lieto daļas, procentus, procentuālo palielinājumu, samazinājumu, salīdzinājumu situācijās ar matemātisku, citu mācību jomu un praktisku kontekstu. Analizē un izvērtē procentu lietojumu ikdienā, plašsaziņas līdzekļu materiālos, apzināti seko aprēķinu gaitai kopumā un pārbauda iegūtos rezultātus (to skaitā starprezultātus). (M.9.3.2.4., M.9.3.2.5., M.9.3.2.7.)", "Formulē un pamato algoritmus algebrisku izteiksmju pārveidošanai, lietojot darbību īpašības, t. sk. reizināšanas sadalāmību, modelējot ģeometriski. (M.9.1.2.2., M.9.4.3.2.)", "Ar piemēriem skaidro, ka algebriskas izteiksmes var attēlot dažādos veidos, saglabājot to pašu nozīmi. (M.9.1.2.3.)", "Pamato, ka izteiksmes ir identiski vienādas, veicot vispārīgus spriedumus vai modelējot ģeometriski. (M.9.2.3.6., M.9.1.2.2.)"]}
+  ]},
+  {"code": "7.8", "grade": 7, "week": 27, "hours": 20, "title_lv": "Kādi ir paņēmieni nezināmā noteikšanai?", "title_en": "Linear equations", "prereq": ["7.7"], "skills": [
+      {"code": "7.8.1", "text_lv": "Atrisina lineāru vienādojumu, to ekvivalenti pārveidojot, izmantojot grafiku, spriežot."},
+      {"code": "7.8.2", "text_lv": "Aprēķina nezināmo lielumu proporcijā."},
+      {"code": "7.8.3", "text_lv": "Atrisina situāciju uzdevumus, kuru aprakstā lietotas sakarības – “par tik vairāk/mazāk”, “tik reižu vairāk/mazāk”, “tik procentu no”, “par tik procentiem vairāk/mazāk/palielinot/samazinot” –, lietojot lineāru vienādojumu, proporciju."},
+      {"code": "7.8.4", "text_lv": "Nosaka matemātiskā atrisinājuma atbilstību dzīves situācijai."},
+      {"code": "7.8.5", "text_lv": "Izvērtē vienādojuma risinājumu, izvērtēšanai lieto arī atbilstošus digitālos rīkus."},
+      {"code": "7.8.K", "text_lv": "Kompleksie uzdevumi: zināšanu lietošana jaunās situācijās", "results_lv": ["Ar lineāru vienādojumu apraksta sakarības starp ģeometrisku figūru lielumiem, aprakstam lietojot arī ģeometrisko figūru īpašības. (M.9.6.4.2., M.9.6.1.1.)", "Konkrētos piemēros skaidro sakarības starp lielumiem proporcijā, dažādus pieraksta veidus. (M.9.4.2.4.)", "Jaunā situācijā izvēlas un atbilstoši lieto proporciju, aprēķina proporcijas nezināmo locekli. Izsaka lielumu no formulas (3 vai 4 lielumi), izvēloties sev piemērotu paņēmienu, skaidro savu darbību. (M.9.4.3.5., M.9.4.3.6.)", "Jaunā situācijā sadarbojas, veido problēmas matemātisko modeli (lineārs vienādojums, lineāra funkcija), patstāvīgi formulē jautājumus situācijas precizēšanai, raksturo 3 soļus (raksturošana matemātiski, matemātiskais risinājums, problēmas atrisinājums). (M.9.2.2.3., M.9.2.2.4.)"]}
+  ]},
+  {"code": "7.9", "grade": 7, "week": 32, "hours": 16, "title_lv": "Kā salīdzina izteiksmes, kurās ir mainīgais lielums?", "title_en": "Linear inequalities", "prereq": ["7.8"], "skills": [
+      {"code": "7.9.1", "text_lv": "Situāciju ar praktisku un matemātisku kontekstu apraksta ar lineāru nevienādību, divkāršu nevienādību vai lineāru nevienādību sistēmu."},
+      {"code": "7.9.2", "text_lv": "Nosaka, vai nevienādība ir patiesa/aplama visām nezināmā vērtībām."},
+      {"code": "7.9.3", "text_lv": "Atrisina lineāru nevienādību, to ekvivalenti pārveidojot, attēlojot grafiski."},
+      {"code": "7.9.4", "text_lv": "Pārveido skaitļu intervāla attēlojumu no viena veida citā."},
+      {"code": "7.9.5", "text_lv": "Atrisina lineāru nevienādību sistēmu."},
+      {"code": "7.9.K", "text_lv": "Kompleksie uzdevumi: zināšanu lietošana jaunās situācijās", "results_lv": ["Salīdzina algebriskas izteiksmes (piemēram, x < x + 3; 2x > 3x), spriežot un pamatojot savus spriedumus, izmantojot lielumu novietojumu uz skaitļu taisnes, darbību īpašības, arī šķiro gadījumus, skaidro, ka atsevišķa apgalvojuma patiesums nenodrošina vispārīga apgalvojuma patiesumu. (M.9.2.1.2., M.9.2.3.1., M.9.2.3.6., M.9.4.3.4.)", "Aplūko konkrētus piemērus, formulē un pamato skaitlisku nevienādību īpašības, izmantojot skaitļu taisni, darbību īpašības; izveido pretpiemēru, kas parāda, ka vispārīgs apgalvojums par skaitlisku nevienādību īpašībām nav patiess. (M.9.2.1.2., M.9.2.3.3.)", "Nosaka un skaidro divkāršas nevienādības atrisinājumu, izmantojot izpratni par kopu šķēlumu. (M.9.2.1.3., M.9.4.3.1.)", "Jaunā situācijā sadarbojas un atrisina problēmu, lietojot matemātisko modelēšanu (lineārs vienādojums, lineāra nevienādība, lineāru nevienādību sistēma). (M.9.2.2.3.)"]}
+  ]},
+  {"code": "8.1", "grade": 8, "week": 1, "hours": 14, "title_lv": "Kā matemātiski raksturo un analizē datus?", "title_en": "Data and statistics", "prereq": ["7.1", "6.5"], "skills": [
+      {"code": "8.1.1", "text_lv": "Uzskatāmi attēlo datus un iegūtos rezultātus."},
+      {"code": "8.1.2", "text_lv": "Nosaka datu kopas statistiskos rādītājus – amplitūdu, mediānu, modu, aritmētisko vidējo, absolūto un relatīvo biežumu, izmantojot aprēķinus un digitālos rīkus."},
+      {"code": "8.1.3", "text_lv": "Analizē datus, izmantojot statistiskos rādītājus."},
+      {"code": "8.1.K", "text_lv": "Kompleksie uzdevumi: zināšanu lietošana jaunās situācijās", "results_lv": ["Plāno pētījuma mērķi un gaitu, veic pētījumu – iegūst, apstrādā, attēlo, analizē datus un formulē pamatotus secinājumus. (M.9.5.1.1., M.9.5.1.2., M.9.5.1.3., M.9.5.1.6.)", "Salīdzina datus par divām objektu kopām, lietojot datu kopas vidējos lielumus, amplitūdu, absolūto un relatīvo biežumu. (M.9.5.1.4., M.9.5.1.5.)"]}
+  ]},
+  {"code": "8.2", "grade": 8, "week": 4, "hours": 20, "title_lv": "Kā skaidro un lieto pakāpi ar veselu kāpinātāju?", "title_en": "Powers with integer exponents", "prereq": ["6.8", "7.7"], "skills": [
+      {"code": "8.2.1", "text_lv": "Aprēķina pakāpes skaitlisko vērtību, ja kāpinātājs ir vesels skaitlis."},
+      {"code": "8.2.2", "text_lv": "Izteiksmju pārveidojumos lieto pakāpju ar vienādām bāzēm īpašības."},
+      {"code": "8.2.3", "text_lv": "Kāpina pakāpi, reizinājumu un daļu."},
+      {"code": "8.2.4", "text_lv": "Skaitļa un pakāpes reizinājumu pieraksta kā pakāpi (ja iespējams)."},
+      {"code": "8.2.5", "text_lv": "Pakāpi ar negatīvu kāpinātāju pārveido par pakāpi ar pozitīvu kāpinātāju."},
+      {"code": "8.2.6", "text_lv": "Pieraksta skaitli normālformā, un otrādi – normālformā pierakstītu skaitli pārveido decimālajā pierakstā."},
+      {"code": "8.2.K", "text_lv": "Kompleksie uzdevumi: zināšanu lietošana jaunās situācijās", "results_lv": ["Lieto paņēmienu “pāreju uz līdzīgu, vienkāršāku problēmu”, lai noteiktu likumsakarības pakāpju ar vienu un to pašu bāzi pierakstā. (M.9.4.1.1., M.9.2.2.6.)", "Formulē pieņēmumu par vērtību pakāpei ar kāpinātāju 0, ar negatīvu kāpinātāju, pētot, raksturojot likumsakarību dilstošā vienas un tās pašas bāzes pakāpju virknē, piemēram, 24; 23; 22; 21; ..., papildina virkni. (M.9.4.1.1., M.9.2.1.2.)", "Pēta, formulē un pamato pakāpju īpašības (reizinājums, dalījums, pakāpe), izmantojot pakāpes definīciju; skaidro un pamato, kā citādi var pierakstīt pakāpju summu, piemēram, +23aa, izmantojot reizinājuma sadalāmības īpašību. (M.9.4.3.2., M.9.4.3.1., M.9.2.1.2.)", "Lasa, pieraksta reālu skaitli dažādos veidos atbilstoši situācijas kontekstam, arī izmantojot skaitļa normālformu un lietojot pakāpju īpašības. (M.9.3.1.2., M.9.4.3.3.)"]}
+  ]},
+  {"code": "8.3", "grade": 8, "week": 8, "hours": 26, "title_lv": "Kā rīkojas, ja skaitli nevar pierakstīt kā daļu?", "title_en": "Square roots, irrational numbers", "prereq": ["8.2"], "skills": [
+      {"code": "8.3.1", "text_lv": "Pieraksta mērījuma rezultātu, ievērojot mērījuma kļūdu."},
+      {"code": "8.3.2", "text_lv": "Noapaļo bezgalīgu decimāldaļu ar norādīto vai izvēlēto precizitāti."},
+      {"code": "8.3.3", "text_lv": "Nosaka aritmētiskās kvadrātsaknes precīzo vai aptuveno vērtību, spriežot un veicot aprēķinus, izmantojot funkcijas =yx grafiku, lietojot kalkulatoru."},
+      {"code": "8.3.4", "text_lv": "Atliek uz skaitļu taisnes skaitli (ar norādīto precizitāti), kas pierakstīts kā aritmētiskā kvadrātsakne."},
+      {"code": "8.3.5", "text_lv": "Lieto aritmētiskās kvadrātsaknes īpašības un darbību īpašības, lai aprēķinātu izteiksmes vērtību, veiktu izteiksmju pārveidojumus."},
+      {"code": "8.3.K", "text_lv": "Kompleksie uzdevumi: zināšanu lietošana jaunās situācijās", "results_lv": ["Skaidro reālu skaitļu precīzu vai aptuvenu vērtību izmantošanu konkrētos piemēros, t. sk. mērījumos; raksturo, ar kādu precizitāti veicami mērījumi konkrētā situācijā. (M.9.3.3.1., M.9.5.3.1.)", "Apzināti seko aprēķinu gaitai kopumā un pārbauda iegūtos rezultātus (to skaitā starprezultātus), lietojot digitālos rīkus vai galvā nosakot aptuveno vērtību, veicot darbības ar reāliem skaitļiem. (M.9.3.2.7.)", "Nosaka, pamato skaitļu piederību noteiktai reālo skaitļu apakškopai. (M.9.3.1.4.)", "Lieto pieņemtos apzīmējumus un konkrētos piemēros skaidro, kas ir iracionāla skaitļa, kurš pierakstīts kā kvadrātsakne no racionāla skaitļa, skaitliskā vērtība un kā to iegūt, lietojot arī digitālos rīkus. (M.9.3.1.1., M.9.3.2.3., M.9.3.2.8.)", "Veido, formulē, pieraksta algoritmus darbību izpildei ar kvadrātsaknēm, lietojot pieņemtos simbolus un burtus; skaidro iespējas kvadrātsakņu summu vai starpību pierakstīt citādi, lietojot darbību īpašības. (M.9.3.2.2., M.9.1.1.1., M.9.1.1.2., M.9.2.1.2.)", "Salīdzina dažādā veidā pierakstītus reālus skaitļus, sakārto tos augošā vai dilstošā secībā; salīdzina reālu skaitļu izteiksmju (1 vai 2 darbības) vērtības spriežot, pamatojot spriedumus. (M.9.3.1.3., M.9.3.2.1., M.9.3.2.6.)"]}
+  ]},
+  {"code": "8.4", "grade": 8, "week": 14, "hours": 20, "title_lv": "Kā aprēķina laukumu jebkuram trijstūrim, riņķim?", "title_en": "Area of triangle and circle", "prereq": ["7.5", "4.7"], "skills": [
+      {"code": "8.4.1", "text_lv": "Lieto trijstūra laukuma un riņķa laukuma aprēķināšanas formulas nezināmo lielumu, t. sk. riņķa sektora laukuma aprēķināšanai."},
+      {"code": "8.4.2", "text_lv": "Sadala figūru citās figūrās, kuru laukumu var aprēķināt, izmantojot dotos lielumus."},
+      {"code": "8.4.3", "text_lv": "Uzzīmē cilindru, taisnu prizmu, zīmēšanai lieto arī digitālos rīkus."},
+      {"code": "8.4.4", "text_lv": "Aprēķina taisnas prizmas un cilindra virsmas laukumu un tilpumu, lieto sakarības starp lielumiem nezināmo lielumu aprēķināšanai."},
+      {"code": "8.4.K", "text_lv": "Kompleksie uzdevumi: zināšanu lietošana jaunās situācijās", "results_lv": ["Spriež, lieto laukuma īpašības un jau zināmo par plaknes figūru laukuma aprēķināšanu, lai pamatotu trijstūra laukuma formulu. (M.9.6.4.1.)", "Ar algebriskām izteiksmēm apraksta plaknes figūru un telpisku ķermeņu lielumus, sakarības starp tiem. (M.9.6.4.2.)", "Skaidro, kuru lielumu garumu attiecība un kuru nogriežņu savstarpējais novietojums saglabājas, kuru – nesaglabājas taisnstūra paralēlskaldņa attēlojumā; izmantojot atbilstošus digitālos rīkus, zīmē taisnu prizmu, regulāru piramīdu, cilindru, konusu, to izklājumus, pēta to skatus dažādās plaknēs, īpašības. (M.9.6.1.7., M.9.6.1.9.)", "Nosaka, raksturo iespējamo telpisko ķermeni pēc dažiem tā skatiem. (M.9.6.1.10.)"]}
+  ]},
+  {"code": "8.5", "grade": 8, "week": 18, "hours": 22, "title_lv": "Kas kopīgs četrstūriem, kuru pretējās malas ir pa pāriem paralēlas?", "title_en": "Parallelograms", "prereq": ["7.6"], "skills": [
+      {"code": "8.5.1", "text_lv": "Nosaka divu taišņu savstarpējo novietojumu, lietojot taišņu paralelitātes pazīmes."},
+      {"code": "8.5.2", "text_lv": "Lieto sakarību par četrstūra leņķu summu, lai aprēķinātu nezināmos lielumus, formulētu apgalvojumus par figūru īpašībām."},
+      {"code": "8.5.3", "text_lv": "Četrstūrī saskata un pamato divu trijstūru vienādību, secina par četrstūra elementu vienādību, loģiski saistot divus spriedumus."},
+      {"code": "8.5.4", "text_lv": "Lieto paralelograma (t. sk. romba, taisnstūra, kvadrāta) īpašības, lai aprēķinātu nezināmos lielumus, formulētu apgalvojumus par figūru īpašībām."},
+      {"code": "8.5.5", "text_lv": "Lieto paralelograma un romba laukuma formulas nezināmo lielumu aprēķināšanai."},
+      {"code": "8.5.K", "text_lv": "Kompleksie uzdevumi: zināšanu lietošana jaunās situācijās", "results_lv": ["Klasificē četrstūrus, paralelogramus pēc dažādām, t. sk. paša noteiktām, pazīmēm. (M.9.6.1.3.)", "Izmanto jau zināmo par taišņu savstarpējo novietojumu plaknē un ar cirkuli un lineālu (līnijas novilkšanai) baltā lapā konstruē paralēlas taisnes, paralelogramu. (M.9.6.1.6.)", "Pierāda, lieto paralelograma (t. sk. romba, taisnstūra, kvadrāta) īpašības, pazīmes. (M.9.2.3.6., M.9.6.3.1., M.9.6.1.1.)", "Spriež, lieto laukuma īpašības, jau zināmo par plaknes figūru laukuma aprēķināšanu, lai pamatotu paralelograma, romba laukuma aprēķināšanas formulas. (M.9.6.4.1.)"]}
+  ]},
+  {"code": "8.6", "grade": 8, "week": 23, "hours": 20, "title_lv": "Kā skaidro un izpilda darbības ar izteiksmēm?", "title_en": "Operations with polynomials", "prereq": ["8.2", "7.7"], "skills": [
+      {"code": "8.6.1", "text_lv": "Saskaita, atņem monomus, reizina un dala monomu ar monomu, kāpina monomu, saskaita, atņem polinomus, reizina monomu ar binomu vai trinomu, reizina binomu ar binomu, reizina binomu ar trinomu."},
+      {"code": "8.6.2", "text_lv": "Ar algebrisku izteiksmi apraksta plaknes figūru, telpisku ķermeņu lielumus."},
+      {"code": "8.6.K", "text_lv": "Kompleksie uzdevumi: zināšanu lietošana jaunās situācijās", "results_lv": ["Dotu algebrisku izteiksmi interpretē kā figūru lielumus (garums, laukums, tilpums). (M.9.1.2.2.)", "Skaidro, kā saskaitīt, reizināt un dalīt monomus, kā saskaitīt un atņemt polinomus, kā monomu sareizināt ar polinomu, jauno saistot ar jau zināmo – izmantojot darbību īpašības un pakāpju īpašības, modelējot ģeometriski, izvērtējot iespējas spriest pēc analoģijas. (M.9.4.3.1., M.9.4.3.3., M.9.1.2.2., M.9.2.1.1.)", "Spriež, izmanto saistību starp darbībām, lai noteiktu nezināmo lielumu vienādības (monomu summa, reizinājums, dalījums, polinomu summa, monoma un binoma reizinājums) pierakstā (nezināmais jebkurā pozīcijā). (M.9.2.1.2., M.9.4.3.3.)"]}
+  ]},
+  {"code": "8.7", "grade": 8, "week": 27, "hours": 21, "title_lv": "Kā dažādas funkcijas izmanto matemātiskai modelēšanai?", "title_en": "Functions for modelling", "prereq": ["7.4", "8.2"], "skills": [
+      {"code": "8.7.1", "text_lv": "Uzzīmē funkciju = 2y ax ; =+2y ax c ; = ++2 y ax bx c (vienkāršās situācijās); = ky x grafiku, nosakot konkrētas vērtības, izmantojot zināšanas par grafiku formu, simetriskumu."},
+      {"code": "8.7.2", "text_lv": "No kvadrātfunkcijas grafika nosaka parabolas virsotni, funkcijas vērtību apgabalu un lielāko (mazāko) vērtību, intervālus, kuros funkcija ir augoša (dilstoša), krustpunktus ar asīm, intervālus, kuros funkcijas vērtības ir pozitīvas (negatīvas)."},
+      {"code": "8.7.3", "text_lv": "No funkcijas = ky x grafika nosaka funkcijas vērtību apgabalu; intervālus, kuros funkcija ir augoša (dilstoša); intervālus, kuros funkcijas vērtības ir pozitīvas (negatīvas)."},
+      {"code": "8.7.4", "text_lv": "No dota funkcijas grafika nosaka dota vienādojuma saknes, dotas nevienādības atrisinājumu."},
+      {"code": "8.7.5", "text_lv": "Atrisina kvadrātvienādojumus, kas pārveidojami formā =2xt, vienādojumu =a bx ."},
+      {"code": "8.7.K", "text_lv": "Kompleksie uzdevumi: zināšanu lietošana jaunās situācijās", "results_lv": ["No sakarības grafika nosaka lielumu skaitliskās vērtības, raksturo sakarību starp lielumiem, izmantojot kontekstu un matemātikas valodu. (M.9.4.2.3.)", "Secina un skaidro, kā no funkcijas grafika nolasīt vienādojuma un nevienādības atrisinājumu, izmantojot zināšanas par to, kas ir vienādojuma sakne, ko nozīmē atrisināt vienādojumu un nevienādību. (M.9.2.1.2., M.9.4.3.1.)", "Pēta, izmantojot arī digitālos rīkus, un raksturo funkciju =+2y ax c ; = ky x grafiku īpašības un novietojumu koordinātu plaknē dažādām a, c un k vērtībām. (M.9.2.1.2.)"]}
+  ]},
+  {"code": "8.8", "grade": 8, "week": 32, "hours": 16, "title_lv": "Kā nosaka taisnleņķa trijstūra nezināmās malas garumu?", "title_en": "Pythagorean theorem", "prereq": ["8.3", "7.5"], "skills": [
+      {"code": "8.8.1", "text_lv": "Ar cirkuli un lineālu (bez skalas) konstruē taisnleņķa trijstūri atbilstoši dotajiem lielumiem un/vai nosacījumiem."},
+      {"code": "8.8.2", "text_lv": "Pierāda divu taisnleņķa trijstūru vienādību, izmantojot trijstūru vienādības pazīmes."},
+      {"code": "8.8.3", "text_lv": "Apraksta risinājuma gaitu, raksturojot gan katru figūru atsevišķi, gan figūras, kuras no tām veidojas, skaidrojot nogriežņu un leņķu nozīmi katrā no tām."},
+      {"code": "8.8.4", "text_lv": "Lieto Pitagora teorēmu, lai aprēķinātu taisnleņķa trijstūra nezināmo malu, nezināmo lielumu plaknes figūrā."},
+      {"code": "8.8.K", "text_lv": "Kompleksie uzdevumi: zināšanu lietošana jaunās situācijās", "results_lv": ["Skaidro kādu no Pitagora teorēmas vizuālajiem pierādījumiem, izmantojot laukuma īpašības, figūru lielumu pierakstu ar algebriskām izteiksmēm. (M.9.6.4.2., M.9.6.1.5., M.9.1.2.1.)", "Lieto Pitagora teorēmu, lai praktiski atliktu vai pārbaudītu taisnu leņķi. (M.9.6.4.1.)", "Lieto Pitagora teorēmu, lai konstruētu iracionālu skaitli, kas pierakstīts kā aritmētiskā kvadrātsakne. (M.9.1.2.2.)"]}
+  ]},
+  {"code": "9.1", "grade": 9, "week": 1, "hours": 18, "title_lv": "Kā definē un raksturo līdzīgus trijstūrus?", "title_en": "Similar triangles", "prereq": ["7.6", "6.1"], "skills": [
+      {"code": "9.1.1", "text_lv": "Ar cirkuli un lineālu sadala nogriezni vienādās daļās, lietojot Talesa teorēmu."},
+      {"code": "9.1.2", "text_lv": "Nosaka proporcionālus nogriežņus, ja leņķi krusto paralēlas taisnes; lieto teorēmu par proporcionāliem nogriežņiem, lai aprēķinātu nezināmo lielumu."},
+      {"code": "9.1.3", "text_lv": "Lieto trijstūra viduslīnijas īpašību nezināmo lielumu noteikšanai."},
+      {"code": "9.1.4", "text_lv": "Saskata līdzīgus trijstūrus, pamato līdzību ar definīciju vai kādu no pazīmēm."},
+      {"code": "9.1.5", "text_lv": "Lieto līdzīgu trijstūru elementu, perimetru un laukumu attiecību nezināmo lielumu noteikšanai."},
+      {"code": "9.1.K", "text_lv": "Kompleksie uzdevumi: zināšanu lietošana jaunās situācijās", "results_lv": ["Veido skaitliskas proporcijas ģeometrisko attēlojumu, izmantojot pieredzi un prasmi veidot ģeometriskos modeļus, izvēloties kādu no tiem. (M.9.1.2.2., M.9.6.3.3.)", "Lasa 2 vai 3 trijstūra viduslīnijas īpašību pierādījumus, atrod un skaidro kļūdas tajos. (M.9.2.3.5.)", "Aplūko konkrētus piemērus, nosaka un pamato līdzīgu trijstūru atbilstošo nogriežņu, perimetru un laukumu attiecību. (M.9.6.4.2., M.9.6.3.3., M.9.6.3.4.)"]}
+  ]},
+  {"code": "9.2", "grade": 9, "week": 5, "hours": 20, "title_lv": "Kas kopīgs četrstūriem, kuriem tieši divas malas ir paralēlas?", "title_en": "Trapezoids", "prereq": ["8.5", "8.4"], "skills": [
+      {"code": "9.2.1", "text_lv": "Ar cirkuli un lineālu (līnijas novilkšanai) konstruē trapeci, vienādsānu trapeci un taisnleņķa trapeci, ievērojot dotos lielumus."},
+      {"code": "9.2.2", "text_lv": "Lieto trapeces un vienādsānu trapeces īpašības, trapeces viduslīnijas īpašību, lai aprēķinātu figūru nezināmos lielumus, formulētu apgalvojumus par figūru īpašībām."},
+      {"code": "9.2.3", "text_lv": "Lieto trapeces laukuma formulu nezināmo lielumu aprēķināšanai."},
+      {"code": "9.2.4", "text_lv": "Aprēķina virsmas laukumu un tilpumu taisnai prizmai, kuras pamatā ir trapece."},
+      {"code": "9.2.K", "text_lv": "Kompleksie uzdevumi: zināšanu lietošana jaunās situācijās", "results_lv": ["Lieto trijstūru līdzību, Pitagora teorēmu, trijstūra viduslīnijas īpašību, lai aprēķinātu trapeces vai vienādsānu trapeces nezināmos lielumus. (M.9.6.1.1., M.9.6.4.1., M.9.6.3.4.)", "Aplūko konkrētus piemērus, formulē pieņēmumu par sakarību starp trapeces viduslīnijas un pamatu garumiem un pierāda to. (M.9.2.1.2., M.9.2.3.6.)", "Pierāda kādu no trapeces, vienādsānu trapeces īpašībām vai pazīmēm. (M.9.2.3.6., M.9.6.3.1., M.9.6.1.1.)", "Spriež, lieto laukuma īpašības un jau zināmo par plaknes figūru laukuma aprēķināšanu, lai pamatotu trapeces laukuma aprēķināšanas formulas. (M.9.6.4.1., M.9.2.3.6.)", "Sadarbojas mazās grupās (2 vai 3 skolēni) – plāno un veido kopsavilkumu par izvēlēto telpisko ķermeni, raksturojot attēlošanu, izklājumu un tā veidošanu, elementus, lielumus un to aprēķināšanu, lietošanu sadzīves situācijās. (M.9.1.1.4., M.9.6.1.8., M.9.6.1.9.)"]}
+  ]},
+  {"code": "9.3", "grade": 9, "week": 9, "hours": 18, "title_lv": "Kā aprēķinos izmanto taisnleņķa trijstūra divu malu attiecību?", "title_en": "Trigonometry in a right triangle", "prereq": ["9.1", "8.8"], "skills": [
+      {"code": "9.3.1", "text_lv": "Lieto tabulas, digitālos rīkus, lai noteiktu dažādu šauru leņķu sinusa, kosinusa, tangensa vērtības."},
+      {"code": "9.3.2", "text_lv": "Lasa un pieraksta pēc dzirdētā šaurā leņķa trigonometriskās sakarības, demonstrējot izpratni par simbolu lietojumu."},
+      {"code": "9.3.3", "text_lv": "Aprēķina taisnleņķa trijstūra nezināmos lielumus, ja dots viena šaurā leņķa lielums un vienas malas garums vai divu malu garumi."},
+      {"code": "9.3.4", "text_lv": "Apraksta risinājuma gaitu, raksturojot gan katru figūru atsevišķi, gan figūras, kas no tām veidojas, skaidrojot nogriežņu un leņķu nozīmi katrā no figūrām."},
+      {"code": "9.3.5", "text_lv": "Lieto trigonometriskās sakarības taisnleņķa trijstūrī, lai aprēķinātu plaknes figūru lielumus."},
+      {"code": "9.3.K", "text_lv": "Kompleksie uzdevumi: zināšanu lietošana jaunās situācijās", "results_lv": ["Spriež konkrēti vai vispārīgi, formulē secinājumus par malu attiecību līdzīgos taisnleņķa trijstūros. (M.9.6.3.3., M.9.6.4.2.)", "Spriež konkrēti vai vispārīgi, izmanto vienādmalu, vienādsānu trijstūra īpašības, Pitagora teorēmu un secina par malu attiecību, ja taisnleņķa trijstūra šaurais leņķis ir 30°; 45°. (M.9.6.4.1., M.9.6.4.2.)"]}
+  ]},
+  {"code": "9.4", "grade": 9, "week": 13, "hours": 22, "title_lv": "Kā izmanto izteiksmju sadalīšanu reizinājos?", "title_en": "Factoring", "prereq": ["8.6"], "skills": [
+      {"code": "9.4.1", "text_lv": "Sadala polinomu reizinātājos, iznesot kopīgo reizinātāju pirms iekavām, skaidrojot savu darbību."},
+      {"code": "9.4.2", "text_lv": "Sadala polinomu reizinātājos, izmantojot SRF un skaidrojot savu darbību."},
+      {"code": "9.4.3", "text_lv": "Izteiksmju pārveidojumos lieto sadalīšanu reizinātājos, binoma kvadrāta formulu un kvadrātu starpības formulu."},
+      {"code": "9.4.4", "text_lv": "Atrisina nepilnos kvadrātvienādojumus, lietojot sadalīšanu reizinātājos."},
+      {"code": "9.4.K", "text_lv": "Kompleksie uzdevumi: zināšanu lietošana jaunās situācijās", "results_lv": ["Lieto sadalīšanu reizinātājos jaunās situācijās, piemēram, lai pamatotu dalāmību, raksturotu izteiksmju īpašības, sadalītu reizinātājos trinomu (vienkāršos gadījumos). (M.9.4.3.3., M.9.4.4.1., M.9.2.3.6.)", "Spriež, izmanto skaitļa 0 un darbību īpašības, nosakot nepilnā kvadrātvienādojuma saknes. (M.9.4.3.4., M.9.2.3.6.)", "Skaidro SRF, izmantojot laukumu un tā īpašības. (M.9.1.2.2., M.9.4.3.2.)", "Skaidro, argumentē SRF priekšrocības, veicot skaitliskus aprēķinus konkrētos piemēros. (M.9.3.2.3., M.9.2.2.5.)"]}
+  ]},
+  {"code": "9.5", "grade": 9, "week": 18, "hours": 22, "title_lv": "Kā skaidro un izmanto formulas darbā ar kvadrātvienādojumu, kvadrātfunkciju?", "title_en": "Quadratic equation and function", "prereq": ["9.4", "8.7", "8.3"], "skills": [
+      {"code": "9.5.1", "text_lv": "Nosaka kvadrātvienādojuma sakņu skaitu, izmantojot diskriminanta skaitlisko vērtību."},
+      {"code": "9.5.2", "text_lv": "Lieto sakņu formulu, lai atrisinātu kvadrātvienādojumu."},
+      {"code": "9.5.3", "text_lv": "Veic ekvivalentus pārveidojumus, lai kvadrātvienādojumu pārveidotu pamatformā."},
+      {"code": "9.5.4", "text_lv": "Uzzīmē kvadrātfunkcijas grafiku, izmantojot virsotnes formulu, funkcijas nulles."},
+      {"code": "9.5.5", "text_lv": "Atrisina kvadrātnevienādību, nevienādību sistēmu (lineāra nevienādība un kvadrātnevienādība)."},
+      {"code": "9.5.6", "text_lv": "Atrisina situāciju uzdevumus, izmantojot kvadrātvienādojumu."},
+      {"code": "9.5.K", "text_lv": "Kompleksie uzdevumi: zināšanu lietošana jaunās situācijās", "results_lv": ["Veido, formulē kvadrātnevienādību atrisināšanas algoritmu, izmantojot kvadrātfunkcijas grafiku. (M.9.4.3.1., M.9.1.2.3.)", "Sadarbojas, pēta, izmantojot digitālos rīkus, sakarības starp funkciju grafiku novietojumu koordinātu plaknē un koeficientiem formulu pierakstā. (M.9.2.1.2.)", "Raksturo, argumentē kvadrātfunkcijas dažādu pieraksta veidu (piemēram, ( )( ) ( )=-- =- + =- -22 2 8; 4 2 ; 1 9)yx x yx x yx priekšrocības grafika uzzīmēšanai, funkcijas īpašību noteikšanai un lietošanai. (M.9.1.2.3., M.9.4.2.2., M.9.2.2.5.)", "Veido praktiskas problēmas matemātisko modeli – kvadrātfunkciju vai kvadrātvienādojumu – un lieto zināšanas par kvadrātfunkciju un kvadrātvienādojumu, lai atrisinātu problēmu. (M.9.2.2.6., M.9.4.2.3.)"]}
+  ]},
+  {"code": "9.6", "grade": 9, "week": 22, "hours": 20, "title_lv": "Kā apraksta situācijas ar diviem nezināmiem lielumiem?", "title_en": "Systems of two equations", "prereq": ["7.8", "7.4"], "skills": [
+      {"code": "9.6.1", "text_lv": "Nosaka skaitļu pārus – vienādojuma ar diviem mainīgajiem konkrētus atrisinājumus."},
+      {"code": "9.6.2", "text_lv": "Atrisina lineāru vienādojumu sistēmu ar grafisko paņēmienu."},
+      {"code": "9.6.3", "text_lv": "Atrisina lineāru vienādojumu sistēmu analītiski, izvēloties sev piemērotu paņēmienu."},
+      {"code": "9.6.4", "text_lv": "Atrisina situāciju uzdevumus, lietojot lineāru vienādojumu sistēmu."},
+      {"code": "9.6.K", "text_lv": "Kompleksie uzdevumi: zināšanu lietošana jaunās situācijās", "results_lv": ["Veido un atrisina praktiskas situācijas matemātisko modeli – sastāda vienādojumu ar diviem mainīgajiem, vienādojumu sistēmu; spriedumos izmanto kontekstam atbilstošu skaitļu kopu. (M.9.2.2.3.)", "Lieto izpratni par vienādojumu sistēmas atrisināšanas paņēmieniem, algebrisko pārveidojumu prasmes un atrisina divu vienādojumu sistēmu, kas satur vismaz vienu kvadrātvienādojumu, izvēloties sev piemērotu paņēmienu. (M.9.4.3.4.)", "Lieto pilno pārlasi, lai noteiktu vienādojuma ar diviem nezināmajiem naturālos atrisinājumus. (M.9.2.3.4.)"]}
+  ]},
+  {"code": "9.7", "grade": 9, "week": 27, "hours": 19, "title_lv": "Kā skaitļu virkni pieraksta ar formulu?", "title_en": "Sequences", "prereq": ["7.7"], "skills": [
+      {"code": "9.7.1", "text_lv": "Aprēķina konkrētus skaitļu virknes locekļus, ja virkne pierakstīta ar rekurentu sakarību (skolēni šo jēdzienu nelieto), skaidro simbolu lietojumu."},
+      {"code": "9.7.2", "text_lv": "Lieto aritmētiskās progresijas vispārīgā locekļa formulu nezināmu lielumu noteikšanai."},
+      {"code": "9.7.K", "text_lv": "Kompleksie uzdevumi: zināšanu lietošana jaunās situācijās", "results_lv": ["Meklē informāciju par Fibonači virkni, atlasa un apkopo būtiskāko, pastāsta citiem, lietojot pieņemto terminoloģiju un apzīmējumus. (M.9.1.1.1.)", "Pēta, formulē likumsakarību aritmētiskajā progresijā un pieraksta likumsakarību formulas veidā. (M.9.4.1.1., M.9.1.1.2.)", "Veido, salīdzina divas praktiska konteksta situācijas un to matemātiskos modeļus, t. sk. to grafiskos attēlus – lineāru funkciju un aritmētisko progresiju (lineāru funkciju, kuras definīcijas apgabalu veido naturāli skaitļi). (M.9.2.2.2., M.9.4.2.3.)", "Veido praktiskas situācijas matemātisko modeli, lietojot aritmētisko progresiju, izmanto arī divus nezināmos lielumus un prasmi atrisināt lineāru vienādojumu sistēmu. (M.9.4.4.1., M.9.4.3.4.)"]}
+  ]},
+  {"code": "9.8", "grade": 9, "week": 31, "hours": 20, "title_lv": "Kā raksturo riņķa līnijas un daudzstūra savstarpējo novietojumu?", "title_en": "Circles and polygons", "prereq": ["7.6", "8.4"], "skills": [
+      {"code": "9.8.1", "text_lv": "Konstruē ap trijstūri apvilktu riņķa līniju."},
+      {"code": "9.8.2", "text_lv": "Konstruē trijstūrī ievilktu riņķa līniju."},
+      {"code": "9.8.3", "text_lv": "Lieto riņķa līnijas pieskares īpašību plaknes figūras īpašību pamatošanai, nezināmo lielumu noteikšanai."},
+      {"code": "9.8.4", "text_lv": "Aprēķina daudzstūra leņķu summu, nosaka daudzstūra veidu, zinot leņķu summu."},
+      {"code": "9.8.5", "text_lv": "Nosaka nezināmo lielumu, izmantojot sakarību starp regulāra daudzstūra leņķa lielumu un leņķu summu."},
+      {"code": "9.8.K", "text_lv": "Kompleksie uzdevumi: zināšanu lietošana jaunās situācijās", "results_lv": ["Nosaka, pamato punktu ģeometrisko vietu jaunās situācijās (piemēram, punkti, kuri ir vienādā attālumā no trijstūra virsotnēm, vienādā attālumā no trijstūra malām). (M.9.6.1.4.)", "Nosaka, pamato, vai ap četrstūri var apvilkt riņķa līniju, vai četrstūrī var ievilkt riņķa līniju, izmantojot iepriekš apgūto par četrstūru īpašībām. (M.9.6.2.2.)", "Spriež, formulē un pamato sakarības starp regulārā četrstūrī (trijstūrī, sešstūrī) ievilktas riņķa līnijas un ap regulāru četrstūri (trijstūri, sešstūri) apvilktas riņķa līnijas lielumiem. (M.9.6.2.2.)"]}
+  ]},
+  {"code": "V1", "grade": 10, "week": 1, "hours": 26, "title_lv": "Leņķa paplašinājums un trijstūra elementu aprēķināšana", "title_en": "Any angle, solving triangles", "prereq": ["9.3"], "skills": [
+      {"code": "V1.1", "text_lv": "Konstruē figūras attēlu pagriezienā par noteiktu leņķi ap dotu pagrieziena centru, nosaka pagrieziena leņķi pēc figūras un tās attēla savstarpējā novietojuma."},
+      {"code": "V1.2", "text_lv": "Raksturo pagrieziena leņķa novietojumu vienības riņķī un attēlo pagrieziena leņķi vienības riņķī, ievērojot nosacījumus, t. sk. tā sinusa (kosinusa) skaitlisko vērtību."},
+      {"code": "V1.3", "text_lv": "Nosaka jebkura pagrieziena leņķa sinusa un kosinusa precīzu vai aptuvenu vērtību, izmantojot definīcijas, attēlojumu vienības riņķī vai digitālos rīkus."},
+      {"code": "V1.4", "text_lv": "Lasa un pieraksta pēc dzirdētā, salīdzina un sakārto augošā/dilstošā secībā skaitļus, kas pierakstīti kā pagrieziena leņķa sinuss vai kosinuss."},
+      {"code": "V1.5", "text_lv": "Lieto sakarību s in2 α + cos 2 α = 1 nezināmās sinusa vai kosinusa vērtības noteikšanai."},
+      {"code": "V1.6", "text_lv": "Lieto sakarības s in(180° – α) = s in α un cos (180° – α) = – cos α plata leņķa sinusa/kosinusa vērtības noteikšanai, spriedumu formulēšanai."},
+      {"code": "V1.7", "text_lv": "Lieto trijstūra laukuma aprēķināšanas formulu S = 1 2 𝑎 ∙ 𝑏 ∙ s in γ, kur γ ir leņķis starp malām 𝑎 un 𝑏 ."},
+      {"code": "V1.8", "text_lv": "Lieto sinusu teorēmu vai kosinusu teorēmu trijstūra elementu aprēķināšanai."},
+      {"code": "V1.9", "text_lv": "Nosaka leņķa precīzo vai aptuveno vērtību, ja zināma tā sinusa vai kosinusa vērtība, izvēloties sev vai situācijai piemērotu veidu – lietojot vienības riņķi, digitālos rīkus vai vērtību tabulas."},
+      {"code": "V1.K", "text_lv": "Kompleksie uzdevumi: zināšanu lietošana jaunās situācijās", "results_lv": ["Skaidro un definē figūras pagriezienu plaknē kā funkciju, kuras definīcijas kopu veido plaknes punkti. (M.A.1.2.4.; M.A.6.1.2.)", "Pēta, formulē pagrieziena īpašības un tās lieto, lai noteiktu sinusa/kosinusa vērtības vai leņķu vērtības, ja zināma sinusa/kosinusa vērtība; raksturo saistību starp pagriezienu un centrālo simetriju. (M.A.2.1.2.; M.A.6.1.2.)", "Pierāda sakarības s in2 α + cos 2 α = 1, s in(180° – α) = s in α un cos (180° – α) = – cos α, sinusu teorēmu, kosinusu teorēmu. (M.O.2.3.1.; M.A.2.3.1.; M.A.6.1.1.)", "Lieto sakarības starp trijstūra malām un leņķiem, lai noteiktu nezināmos lielumus un raksturotu sakarības starp lielumiem dažādos kontekstos (piemēram, navigācija, mērniecība); izmanto uzziņu avotus, lai iegūtu, precizētu trūkstošo informāciju. (M.O.6.1.1.; M.A.1.1.1.; M.A.2.1.1.)"]}
+  ]},
+  {"code": "V2", "grade": 10, "week": 5, "hours": 26, "title_lv": "Vektori", "title_en": "Vectors", "prereq": ["8.8", "9.1"], "skills": [
+      {"code": "V2.1", "text_lv": "Nosaka un skaidro kolineārus vektorus, vienādi vai pretēji vērstus vektorus, vienādus vektorus, pretējus vektorus, vienības vektorus un komplanārus vektorus, ja tie doti ģeometriskā formā."},
+      {"code": "V2.2", "text_lv": "Izpilda darbības ar vektoriem ģeometriskā formā – reizina ar skaitli, saskaita, atņem, aprēķina divu vektoru skalāro reizinājumu, izmantojot definīciju 𝑎 ⃗ ∙ 𝑏 ⃗ = |𝑎 ⃗| ∙ |𝑏 ⃗| ∙ cos α, ja α ir leņķis starp vektoriem."},
+      {"code": "V2.3", "text_lv": "Attēlo zīmējumā un nosaka punkta koordinātas Dekarta koordinātu sistēmā telpā, ievērojot dotos nosacījumus."},
+      {"code": "V2.4", "text_lv": "Nosaka vektora koordinātas (projekcijas uz asīm) plaknē un telpā, izvēloties piemērotāko paņēmienu."},
+      {"code": "V2.5", "text_lv": "Izpilda darbības ar vektoriem koordinātu formā – saskaita, atņem, reizina vektoru ar skaitli, aprēķina vektora garumu (moduli), vektoru skalāro reizinājumu."},
+      {"code": "V2.6", "text_lv": "Aprēķina leņķi starp diviem vektoriem, izmantojot vektoru skalāro reizinājumu."},
+      {"code": "V2.K", "text_lv": "Kompleksie uzdevumi: zināšanu lietošana jaunās situācijās", "results_lv": ["Izsaka vektoru kā divu nekolineāru vektoru lineāru kombināciju plaknē un pierāda, ka to var izdarīt vienā vienīgā veidā, izsaka vektoru kā trīs nekomplanāru vektoru lineāru kombināciju telpā; skaidro vektora koordinātas, izmantojot vienības vektorus. (M.A.6.2.1.)", "Lieto vektorus fizikas kontekstā (piemēram, aprēķinot rezultējošo spēku); izvēlas un argumentē piemērotāko vektoru uzdošanas veidu. (M.O.6.2.1.; M.A.1.2.1.)", "Lieto vektorus, pamatojot plaknes figūru veidu un īpašības, nosakot plaknes figūru un telpisku ķermeņu lielumus; izvēlas un argumentē piemērotāko vektoru uzdošanas veidu. (M.A.1.2.1.; M.A.6.1.1.; M.A.6.2.2.; M.A.6.3.4.)"]}
+  ]},
+  {"code": "V3", "grade": 10, "week": 10, "hours": 24, "title_lv": "Koordinātu metode", "title_en": "Coordinate method", "prereq": ["V2", "9.6"], "skills": [
+      {"code": "V3.1", "text_lv": "Lieto formulu attālumam starp diviem punktiem plaknē un telpā, sakarības starp nogriežņa galapunktu un viduspunkta koordinātām."},
+      {"code": "V3.2", "text_lv": "Nosaka no grafika un analītiski argumenta pieaugumu, funkcijas pieaugumu, taisnes virziena koeficientu, lieto pieņemtos apzīmējumus."},
+      {"code": "V3.3", "text_lv": "Attēlo koordinātu plaknē taisni, ja dots tās vienādojums (dažādi pieraksta veidi); pāriet no viena taisnes uzdošanas veida uz citu, skaidrojot un lietojot ekvivalentus pārveidojumus."},
+      {"code": "V3.4", "text_lv": "Uzraksta un lieto taisnes vienādojumu, ja dots: 1) viena taisnes punkta koordinātas un virziena koeficients; 2) divu taisnes punktu koordinātas; 3) taisnes novietojums koordinātu plaknē, t. sk., ja tā paralēla kādai no asīm."},
+      {"code": "V3.5", "text_lv": "Attēlo riņķa līniju koordinātu plaknē, ja dots tās vienādojums (𝑥 – 𝑎 )2 + (𝑦 – 𝑏 )2 = R2; uzraksta riņķa līnijas vienādojumu, ievērojot dotos nosacījumus vai tās attēlojumu koordinātu plaknē."},
+      {"code": "V3.K", "text_lv": "Kompleksie uzdevumi: zināšanu lietošana jaunās situācijās", "results_lv": ["Spriež induktīvi, deduktīvi un formulē saistību starp taisni un tai perpendikulāru vektoru, sakarības starp koeficientiem paralēlu vai perpendikulāru taišņu vienādojumos, pamato formulu attāluma no punkta līdz taisnei noteikšanai. (M.A.2.1.2.; M.A.6.2.3.; M.O.6.2.5.; M.O.6.2.6.)", "Lieto koordinātu metodi fizikas kontekstā, piemēram, analītiski apraksta un raksturo taisnvirziena kustību; izvēlas piemērotāko taišņu uzdošanas veidu. (M.O.6.2.1.; M.A.1.2.1.)", "Lieto koordinātu metodi, pamatojot plaknes figūru veidu un īpašības, nosakot plaknes figūru un telpisku ķermeņu lielumus; izvēlas un argumentē piemērotāko vektoru vai taišņu uzdošanas veidu. (M.A.1.2.1.; M.A.6.1.1.; M.A.6.2.2.; M.A.6.2.3.; M.A.6.3.4.)", "Nosaka un raksturo analītiski uzdotas sakarības, piemēram, 𝑥2 – 4y2 = 0, |𝑥| – |y|=2, punktu ģeometrisko vietu, un otrādi – veido, pārbauda līniju vienādojumus pēc to attēlojumiem koordinātu plaknē; skaidro saistību ar vienādojumu, nevienādību un to sistēmu ar diviem nezināmajiem atrisināšanu. (M.A.1.2.3.; M.A.6.2.4.)"]}
+  ]},
+  {"code": "V4", "grade": 10, "week": 14, "hours": 24, "title_lv": "Planimetrija", "title_en": "Plane geometry", "prereq": ["9.8", "9.1", "V1"], "skills": [
+      {"code": "V4.1", "text_lv": "Lieto sakarību starp centra leņķi un ievilktu leņķi."},
+      {"code": "V4.2", "text_lv": "Aprēķina riņķa sektora un riņķa segmenta laukumu."},
+      {"code": "V4.3", "text_lv": "Lieto riņķī ievilkta un ap to apvilkta četrstūra īpašības un pazīmes."},
+      {"code": "V4.4", "text_lv": "Lieto sakarības starp nogriežņiem riņķa līnijā."},
+      {"code": "V4.5", "text_lv": "Lieto sakarības starp nogriežņiem regulārā trijstūrī, kvadrātā, regulārā sešstūrī."},
+      {"code": "V4.K", "text_lv": "Kompleksie uzdevumi: zināšanu lietošana jaunās situācijās", "results_lv": ["Pazīstamās un jaunās situācijās lieto pierādījumu no pretējā. (M.O.2.3.2.; M.A.2.3.2.)", "Veido tiešo pierādījumu, izmantojot jau zināmo un lietojot apgūtos matemātikas instrumentus, piemēram, trijstūru līdzību, laukuma īpašības. (M.O.2.3.1.; M.A.6.1.1.)", "Konkrētos piemēros skaidro jēdzienus “pietiekams nosacījums” un “nepieciešams nosacījums”, kā arī izteikuma formu “tad un tikai tad”. (M.A.2.3.3.)"]}
+  ]},
+  {"code": "V5", "grade": 10, "week": 18, "hours": 32, "title_lv": "Kopas, matemātiskā indukcija, kombinatorika", "title_en": "Sets, induction, combinatorics", "prereq": ["7.1", "9.7"], "skills": [
+      {"code": "V5.1", "text_lv": "Raksturo īpašības, kas piemīt kopas visiem elementiem, uzdod kopu, izvēloties piemērotu veidu."},
+      {"code": "V5.2", "text_lv": "Nosaka, vai kopa galīga/bezgalīga; skaidro saistību starp skaitļu kopām ℕ, ℤ, ℚ, ℝ, nosaka, vai objekts pieder kopai."},
+      {"code": "V5.3", "text_lv": "Nosaka galīgu vai bezgalīgu kopu apvienojumu, šķēlumu un starpību, darbības ar kopām attēlo ar Venna diagrammu."},
+      {"code": "V5.4", "text_lv": "Nosaka un pamato kopas elementa vai apakškopas ar noteiktu īpašību eksistenci."},
+      {"code": "V5.5", "text_lv": "Nosaka un pamato izlases veidu (sakārtota, nesakārtota) konkrētos piemēros, izmantojot izpratni par kontekstu."},
+      {"code": "V5.6", "text_lv": "Aprēķina skaitļa faktoriālu, izpilda darbības ar faktoriāliem, t. sk., ja tie doti vispārīgā veidā."},
+      {"code": "V5.7", "text_lv": "Nosaka objektu/elementu, apakškopu/izlašu skaitu, spriežot vai izmantojot formulas variāciju, permutāciju un kombināciju skaita aprēķināšanai."},
+      {"code": "V5.8", "text_lv": "Konkrētos piemēros skaidro matemātiskās indukcijas principa izmantošanu: nosaka bāzi, raksturo induktīvo soli, veido pierādījumu (induktīvo pāreju) vienkāršās situācijās."},
+      {"code": "V5.9", "text_lv": "Veido Ņūtona binoma (a + b) n izvirzījumu kāpinātāja 𝑛 nelielām (nepārsniedz 6) vērtībām, nosaka noteiktus saskaitāmos, to koeficientus vai sakarības starp tiem, ievērojot dotos nosacījumus."},
+      {"code": "V5.K", "text_lv": "Kompleksie uzdevumi: zināšanu lietošana jaunās situācijās", "results_lv": ["Pēta, formulē un pierāda galīgas kopas visu iespējamo apakškopu (ieskaitot tukšu kopu) skaitu, kombināciju skaita īpašības; izvēlas sev piemērotu pierādīšanas paņēmienu. (M.A.2.1.1.; M.A.2.3.1.; M.A.2.3.4.; M.A.5.1.1.)", "Lieto matemātiskās indukcijas principu jaunās situācijās, piemēram, pierādot formulas permutāciju un variāciju skaita aprēķināšanai, izteiksmes dalāmību ar naturālu skaitli. (M.A.2.3.4.; M.A.5.1.1.)", "Pēta, formulē un pierāda likumsakarības algebriskās izteiksmēs un to pierakstā, t. sk., lietojot Ņūtona binomu. (M.A.2.1.2.; M.A.5.1.2.)", "Modelē situāciju ar vienādojumu, nevienādību, lietojot formulas variāciju vai kombināciju skaita noteikšanai, atrisina matemātisko modeli un izvērtē iegūtā atrisinājuma atbilstību kontekstam. (M.A.5.1.3.; M.O.2.2.1.)"]}
+  ]},
+  {"code": "V6", "grade": 10, "week": 23, "hours": 22, "title_lv": "Funkcijas īpašības", "title_en": "Function properties", "prereq": ["9.5", "8.7"], "skills": [
+      {"code": "V6.1", "text_lv": "Pamato, vai sakarība (uzdota dažādos veidos) ir funkcija."},
+      {"code": "V6.2", "text_lv": "Pēc grafika nosaka un raksturo funkcijas īpašības."},
+      {"code": "V6.3", "text_lv": "Nosaka funkcijas īpašības (vislielākā/ vismazākā vērtība, augšanas/dilšanas intervāli, pāra/nepāra funkcija) analītiski."},
+      {"code": "V6.4", "text_lv": "Dotai saliktai funkcijai nosaka iekšējo funkciju un ārējo funkciju."},
+      {"code": "V6.5", "text_lv": "Skicē vai zīmē funkciju grafikus, izmantojot funkciju īpašības, grafika precizēšanai nosakot koordinātas atsevišķiem punktiem, lietojot elementāro pamatfunkciju grafiku transformācijas."},
+      {"code": "V6.6", "text_lv": "Nosaka skaitļu virkņu īpašības (augoša/ dilstoša, lielākā/mazākā vērtība)."},
+      {"code": "V6.K", "text_lv": "Kompleksie uzdevumi: zināšanu lietošana jaunās situācijās", "results_lv": ["Pēta, formulē, pamato pakāpes funkcijas 𝑓(𝑥) = 𝑥𝑛 īpašības, ja kāpinātājs 𝑛 ir vesels skaitlis. (M.A.4.2.3.)", "Zīmē intervālos dažādi uzdotas funkcijas grafiku, raksturo un pamato funkcijas īpašības. (M.A.4.2.1.)", "Skaidro, kas ir salikta funkcija, lietojot jēdzienus “iekšējā funkcija” un “ārējā funkcija”; raksturo salikto funkciju īpašības, grafiku uzzīmēšanu ar zināšanām par attiecīgo elementāro funkciju. (M.O.4.2.3.)", "Uzzīmē un raksturo funkciju y = |𝑓(𝑥)|, y = 𝑓(|𝑥|) īpašības un grafikus, izmantojot zināšanas par funkcijas y = 𝑓(𝑥) īpašībām un grafiku. (M.A.2.1.2.; M.A.4.2.5.)", "Lieto matemātiskās indukcijas principu, pierādot ar formulu uzdotas skaitļu virknes pirmo 𝑛 locekļu summu, rekurenti uzdotas virknes vispārīgā locekļa formulu, skaitļu virknes pirmo 𝑛 locekļu summu. (M.A.2.3.4.; M.A.4.1.1.)"]}
+  ]},
+  {"code": "V7", "grade": 10, "week": 27, "hours": 32, "title_lv": "Algebriskās daļas, daļveida vienādojumi un nevienādības", "title_en": "Rational expressions and equations", "prereq": ["9.4", "7.9", "9.5"], "skills": [
+      {"code": "V7.1", "text_lv": "Sadala izteiksmi reizinātājos, lietojot kubu starpības un kubu summas formulas."},
+      {"code": "V7.2", "text_lv": "Nosaka algebriskas daļas definīcijas kopu un to pieraksta, korekti lietojot pieņemtos apzīmējumus."},
+      {"code": "V7.3", "text_lv": "Saīsina vai paplašina algebrisku daļu, algebriskai daļai atdala veselo daļu."},
+      {"code": "V7.4", "text_lv": "Reizina un dala, saskaita un atņem algebriskas daļas."},
+      {"code": "V7.5", "text_lv": "Atrisina daļveida vienādojumu, izvēloties sev piemērotu paņēmienu."},
+      {"code": "V7.6", "text_lv": "Atrisina daļveida nevienādību, izvēloties sev piemērotu paņēmienu."},
+      {"code": "V7.7", "text_lv": "Risina situāciju uzdevumus ar dažādiem kontekstiem (kustība, plānotais un faktiski esošais, maisījumi u. tml.), lietojot daļveida vienādojumus vai nevienādības."},
+      {"code": "V7.K", "text_lv": "Kompleksie uzdevumi: zināšanu lietošana jaunās situācijās", "results_lv": ["Spriež induktīvi, deduktīvi un formulē saīsināto reizināšanas formulu vispārinājumus, un lieto tos, sadalot izteiksmi reizinātājos. (M.A.2.1.2.; M.A.4.4.1.)", "Izsaka algebrisku daļu kā divu daļu (saucēji ir lineāras izteiksmes) summu ar nenoteikto koeficientu metodi, piemēram, 4𝑥–9 = A + B , skaidro savu darbību. (M.A.4.4.3.)", "Veic un skaidro algebrisku daļu ekvivalentus pārveidojumus, ja to saucējā un skaitītājā ir izteiksmes ar vispārīgā veidā uzdotām pakāpēm (kāpinātājs ir vispārīgi uzdots skaitlis). (M.A.4.4.2.)", "Skaidro, ko nozīmē risināt vienādojumu vai nevienādību ar parametru; risina daļveida vienādojumus vai nevienādības ar parametru. (M.A.2.1.3.; M.A.4.5.6.)"]}
+  ]},
+  {"code": "V8", "grade": 10, "week": 32, "hours": 16, "title_lv": "Daļveida funkcija, funkcijas robeža", "title_en": "Rational function, limits", "prereq": ["V7", "V6"], "skills": [
+      {"code": "V8.1", "text_lv": "Analītiski vai pēc grafika nosaka un raksturo daļveida funkcijas īpašības (funkcijas nulles, vienādas zīmes intervāli, vērtību kopa, lielākā/mazākā vērtība), asimptotas un robežas, izmanto tās funkcijas grafika uzzīmēšanai (t. sk. ar digitāliem rīkiem), situāciju vai procesu, ko tās modelē, raksturošanai."},
+      {"code": "V8.2", "text_lv": "Uzzīmē/uzskicē daļveida funkcijas y = 𝑎 𝑥 + b grafiku, c𝑥+d izmantojot ekvivalentos pārveidojumus, funkciju īpašības, analītiski nosakot asimptotas un grafika punktus tā precizēšanai."},
+      {"code": "V8.K", "text_lv": "Kompleksie uzdevumi: zināšanu lietošana jaunās situācijās", "results_lv": ["Pēta un raksturo parametru ietekmi uz daļveida funkcijas grafiku, izmantojot algebriskos pārveidojumus, funkciju grafiku transformācijas, digitālos rīkus. (M.O.4.2.4.; M.A.2.1.2.)", "Nosaka daļveida funkcijas robežu, spriežot, izmantojot funkcijas grafika īpašības. (M.A.4.3.1.)", "Spriež, nosaka un pamato virknes monotonitāti un virknes robežu, kad arguments tiecas uz bezgalību. (M.A.4.1.2.)", "Lieto zināšanas par daļveida vienādojumiem, nevienādībām un daļveida funkciju kompleksu problēmu risināšanā. (M.O.4.5.7.; M.A.2.1.1.)"]}
+  ]},
+  {"code": "V9", "grade": 11, "week": 1, "hours": 34, "title_lv": "Statistika", "title_en": "Statistics", "prereq": ["8.1"], "skills": [
+      {"code": "V9.1", "text_lv": "Raksturo kvantitatīvus un kategoriālus (kvalitatīvus) datus, attēlo tos biežuma tabulās vai grafiski vienam vai diviem mainīgiem lielumiem (pazīmēm), t. sk., izmantojot digitālos rīkus."},
+      {"code": "V9.2", "text_lv": "Atbilstoši datu veidam (diskrēti, nepārtraukti), izmantojot reālu datu piemērus un atbilstošus digitālos rīkus, nosaka datu kopas vidējos lielumus (aritmētiskais vidējais, mediāna, moda) un izkliedes mērus (amplitūda, kvartiles, starpkvartiļu amplitūda, vidējā absolūtā novirze, dispersija, standartnovirze)."},
+      {"code": "V9.3", "text_lv": "Analizē un interpretē datus pēc to vidējiem lielumiem un izkliedes mēriem."},
+      {"code": "V9.4", "text_lv": "Veido, t. sk. ar digitāliem rīkiem, datu grafisko attēlojumu (stabiņu un kastu diagramma, izkliedes diagramma, histogramma), konkrētos piemēros izvērtē to lietojumu un formulē ar datiem pamatotus secinājumus."},
+      {"code": "V9.5", "text_lv": "Salīdzina divas vai vairākas izlases, izmantojot vidējos lielumus, izkliedes mērus, stabiņu un kastu diagrammas, izkliedes diagrammu."},
+      {"code": "V9.6", "text_lv": "Raksturo divu mainīgo lielumu (pazīmju) saistību, izmantojot biežuma tabulas, izkliedes diagrammas un Pīrsona korelācijas koeficientu (lineāra saistība) un atbilstošus digitālos rīkus."},
+      {"code": "V9.7", "text_lv": "Salīdzina divu vai vairāku kopu datu sadalījumus, aprakstot un izmantojot kopas datu sadalījuma simetriskumu un formu, izmantojot vidējos lielumus un izkliedes mērus."},
+      {"code": "V9.8", "text_lv": "Izmanto lineāro regresiju, atbilstošus IT rīkus, lai analizētu divu mainīgo lielumu/pazīmju saistību."},
+      {"code": "V9.K", "text_lv": "Kompleksie uzdevumi: zināšanu lietošana jaunās situācijās", "results_lv": ["Lieto atbilstošus digitālos rīkus, lai raksturotu un pamatotu izlašu un populācijas (ģenerālkopas) raksturlielumu atšķirību; salīdzina divas vai vairāk izlases, izmantojot vidējos lielumus, izkliedes mērus, stabiņu un kastu diagrammu, izkliedes diagrammu. (M.O.5.3.1.; M.O.5.3.5.)", "Argumentēti raksturo pētījumu, tā mērķi, piemēram, vai dotais jautājums ir statistiski analizējams, izlases reprezentativitāti, mainīgā lieluma (pazīmes) atbilstību pētāmai problēmai, vidējo lielumu un izkliedes mēru lietojumu u. tml. (M.O.5.3.1.; M.O.5.3.3.; M.O.5.3.4.)", "Skaidro atšķirību starp saistību un cēloņsakarību un nosaka, vai saistība starp atkarīgo un neatkarīgo mainīgo konkrētajā pētījumā ļauj secināt cēloņsakarību. (M.O.5.3.7.)", "Patstāvīgi veic pētījumu – pēta divu lielumu saistību, t. sk. korelāciju, regresiju – izvēlas lielumus, plāno un veic datu ievākšanu, izmanto digitālos rīkus datu apstrādei un attēlošanai, analizē datus un interpretē rezultātus. (M.O.5.3.2.; M.O.5.3.3.; M.O.5.3.6.; M.O.5.3.7.; M.A.5.3.3.; M.A.5.3.4.)"]}
+  ]},
+  {"code": "V10", "grade": 11, "week": 6, "hours": 34, "title_lv": "Eksponentfunkcija, vienādojumi un nevienādības", "title_en": "Exponential function and equations", "prereq": ["V6", "8.2"], "skills": [
+      {"code": "V10.1", "text_lv": "Ģeometrisko progresiju raksturo aprakstoši, ar vispārīgā locekļa formulu un rekurenti, attēlo grafiski."},
+      {"code": "V10.2", "text_lv": "Lieto ģeometriskās progresijas vispārīgā locekļa formulu un pirmo 𝑛 locekļu summas formulu, bezgalīgi dilstošas ģeometriskās progresijas visu locekļu summas formulu nezināmo lielumu un sakarību starp virknes locekļiem noteikšanai."},
+      {"code": "V10.3", "text_lv": "Lasa, uzraksta pēc dzirdētā izteiksmes, kas satur 𝑛­tās pakāpes saknes, pakāpes ar racionālu kāpinātāju un logaritmus, skaidro pieņemto simbolu un apzīmējumu lietojumu."},
+      {"code": "V10.4", "text_lv": "Aprēķina precīzo vai aptuveno vērtību (t. sk. ar digitāliem rīkiem) skaitļiem, kas izteikti kā 𝑛­tās pakāpes saknes vai pakāpes ar racionālu kāpinātāju, tos salīdzina, sakārto augošā/dilstošā secībā un novērtē, starp kādiem veseliem skaitļiem tie atrodas."},
+      {"code": "V10.5", "text_lv": "Identiski pārveido izteiksmes, kas satur 𝑛­tās pakāpes saknes un pakāpes ar racionālu kāpinātāju, lietojot 𝑛­tās pakāpes saknes īpašības (saknes rādītāja paplašināšana/saīsināšana, sakne no reizinājuma, dalījuma, pakāpes un saknes) un pakāpju īpašības, pāreju no viena skaitļa pieraksta veida uz otru."},
+      {"code": "V10.6", "text_lv": "Zīmē, t. sk., izmantojot digitālos rīkus, eksponentfunkcijas 𝑓(𝑥) = c ⋅ 𝑎 k𝑥+b grafiku, izmantojot funkcijas un grafika īpašības, nosakot atsevišķus grafika punktus un funkcijas robežu."},
+      {"code": "V10.7", "text_lv": "Atrisina eksponentvienādojumu un eksponentnevienādību (pārveidojami formā 𝑎 𝑓(𝑥) = 𝑎 𝑔(𝑥), 𝑎 𝑓(𝑥) < 𝑎 𝑔(𝑥)), lietojot pakāpju īpašību; skaidro un pamato veiktos pārveidojumus, lietojot eksponentfunkcijas īpašības."},
+      {"code": "V10.8", "text_lv": "Nosaka logaritma, t. sk. decimāllogaritma un naturāllogaritma, precīzo vai aptuveno skaitlisko vērtību, izmantojot logaritma definīciju, bāzes maiņas formulu, piemērotas eksponentfunkcijas grafiku vai digitālos rīkus; vienādību 𝑎 𝑥 = b pieraksta, izmantojot logaritmu, un otrādi."},
+      {"code": "V10.K", "text_lv": "Kompleksie uzdevumi: zināšanu lietošana jaunās situācijās", "results_lv": ["Pierāda ģeometriskās progresijas vispārīgā locekļa formulu, pirmo 𝑛 locekļu summas formulu un ģeometriskās progresijas īpašības, lietojot matemātiskās indukcijas principu. (M.A.2.3.4.; M.A.4.1.1.)", "Formulē un pierāda 𝑛­tās pakāpes sakņu, pakāpju ar racionālu kāpinātāju īpašības; skaidro un veic algebriskus pārveidojumus ar 𝑛­tās pakāpes saknēm un pakāpēm ar racionālu kāpinātāju, korekti veidojot vārdisko komunikāciju un simbolisko pierakstu. (M.O.1.1.2.; M.O.2.3.1.; M.A.3.2.1.; M.A.4.4.4.)", "Analizē un lieto dotus vai izveidotus eksponenciālus modeļus (funkcijas, vienādojumus, nevienādības), t. sk. salikto procentu formulu situācijās ar citu mācību jomu kontekstu, piemēram, radioaktīvo izotopu pussabrukšanas periods, pasaules iedzīvotāju skaits, baktēriju populācijas vairošanās, banku rēķini, lai noteiktu nezināmo lielumu, formulētu secinājumus. (M.O.4.1.1.; M.O.4.1.2.; M.O.4.2.6.; M.O.4.5.7.; M.A.2.2.1.)", "Veic aprēķinus, lietojot izklājlapas, un formulē pieņēmumu par skaitli e kā virknes (1 + 1 𝑛) 𝑛 robežu, kad 𝑛 → +∞. (M.A.3.1.1.; M.A.4.1.3.)", "Atrisina vienkāršus (𝑎 𝑥 = b, 𝑎 𝑥 < b) eksponentvienādojumus un nevienādības ar parametru, skaidro atrisinājumu. (M.A.2.1.3.; M.A.4.5.6.)", "Argumentēti izvēlas vienādojumu risināšanas vispārīgo paņēmienu (sadalīšana reizinātājos, substitūcija, grafiskais paņēmiens) eksponentvienādojumu vai nevienādību risināšanai, veido un skaidro atrisinājumu. (M.O.4.5.5.)"]}
+  ]},
+  {"code": "V11", "grade": 11, "week": 12, "hours": 32, "title_lv": "Inversā funkcija un logaritmiskā funkcija", "title_en": "Inverse and logarithmic functions", "prereq": ["V10"], "skills": [
+      {"code": "V11.1", "text_lv": "Lieto inversās funkcijas definīciju, lai noteiktu dotai funkcijai inverso funkciju un tās īpašības; ja nepieciešams, sašaurina dotās funkcijas definīcijas kopu."},
+      {"code": "V11.2", "text_lv": "Uzzīmē, t. sk., lietojot digitālos rīkus, logarit­ miskās funkcijas f (𝑥) = c log a (k𝑥+b) + d grafiku, izmantojot funkcijas un grafika īpašības un nosakot atsevišķus grafika punktus."},
+      {"code": "V11.3", "text_lv": "Lasa, pieraksta, salīdzina, sakārto augošā/ dilstošā secībā, novērtē, starp kādiem veseliem skaitļiem atrodas skaitļi, kas izteikti kā logaritmi, nosaka to precīzu vai aptuvenu vērtību, t. sk. ar digitāliem rīkiem."},
+      {"code": "V11.4", "text_lv": "Pārveido izteiksmes, aprēķina to skaitlisko vērtību, lietojot logaritma definīciju, logaritmisko pamatidentitāti, logaritmu īpašības, bāzes maiņas formulu."},
+      {"code": "V11.5", "text_lv": "Atrisina logaritmiskos vienādojumus un nevienādības (pārveidojami formā log a 𝑥 = b, log a 𝑥 > b, log a f (𝑥) = log a g(𝑥), log a f (𝑥) < log a g(𝑥), lietojot logaritma definīciju un darbības ar logaritmiem; skaidro un pamato veiktos pārveidojumus un to ekvivalenci, lietojot logaritmiskās funkcijas īpašības."},
+      {"code": "V11.K", "text_lv": "Kompleksie uzdevumi: zināšanu lietošana jaunās situācijās", "results_lv": ["Skaidro, kas ir viennozīmīga atbilstība, dotai funkcijai inversā funkcija, nosacījumus tās eksistencei un īpašības; raksturo savstarpēji inversu funkciju grafiku novietojumu koordinātu plaknē, definē logaritmisko funkciju kā eksponentfunkcijas inverso funkciju. (M.O.1.1.2.; M.A.2.1.1.; M.A.4.2.2.)", "Pēta, raksturo un pamato funkcijas f (𝑥) = c log a (k𝑥+b) + d īpašības (definīcijas kopa, vērtību kopa, funkcijas nulles, vienādas zīmes intervāli, lielākā/mazākā vērtība), asimptotas, funkcijas robežu un grafika novietojumu koordinātu plaknē, lietojot funkcijas grafika transformācijas. (M.A.4.2.4.)", "Pēta, formulē un pierāda logaritmu īpašības, skaidro un veic algebriskus pārveidojumus ar logaritmiem, korekti veidojot vārdisko komunikāciju un simbolisko pierakstu, piemēram, izsaka log 2 20, ja lg 2 = a. (M.O.1.1.2.; M.A.2.1.2.; M.A.3.2.1.; M.A.4.4.4.)", "Spriež, formulē logaritmisko vienādojumu un nevienādību atrisināšanas algoritmus (izmantojot definīciju, pārveidojot formā log a f (𝑥) = log a g(𝑥), log a f (𝑥) < log a g(𝑥), logaritmējot abas vienādojuma puses), skaidro un lieto vienādojumu risināšanas vispārīgos paņēmienus (sadalīšana reizinātājos, substitūcija, grafiskais paņēmiens), pamato pārveidojumu ekvivalenci. (M.A.1.2.2.; M.A.2.1.1.; M.A.4.5.1.; M.A.4.5.3.)", "Lieto logaritmus, darbības ar tiem un logaritmisko funkciju citu mācību jomu (piemēram, ķīmija – pH noteikšana, ģeogrāfija – Rihtera skala, fizika – akustika) kontekstos. (M.O.2.2.1.; M.O.3.3.1.; M.A.2.2.1.)"]}
+  ]},
+  {"code": "V12", "grade": 11, "week": 17, "hours": 52, "title_lv": "Funkcijas atvasinājums, tā lietojums", "title_en": "Derivative and its use", "prereq": ["V8"], "skills": [
+      {"code": "V12.1", "text_lv": "Lieto funkcijas atvasinājuma un ar to saistīto jēdzienu simbolisko pierakstu."},
+      {"code": "V12.2", "text_lv": "Nosaka atvasinājumu vai atvasinājuma punktā skaitlisko vērtību konstantai funkcijai, lineārai funkcijai, kvadrātfunkcijai, izmantojot atvasinājuma definīciju vai ģeometrisko interpretāciju."},
+      {"code": "V12.3", "text_lv": "Izmantojot formulas vai atvasināšanas likumus, atvasina pakāpes funkciju, funkcijas y = e 𝑥 un y = ln 𝑥 saliktu funkciju formā f (a𝑥+b), ja f ir kāda no nosauktajām funkcijām, funkciju summu, reizinājumu, dalījumu."},
+      {"code": "V12.4", "text_lv": "Uzraksta vienādojumu funkcijas grafika pieskarei dotā punktā, izmantojot funkcijas atvasinājumu."},
+      {"code": "V12.5", "text_lv": "Nosaka nezināmo lielumu (piemēram, ātrums, paātrinājums, laiks, kad tiks sasniegts dotais ātrums vai paātrinājums, ceļš noteiktā laikā) pēc dota taisnvirziena kustības vienādojuma."},
+      {"code": "V12.6", "text_lv": "Analītiski nosaka a) intervālus, kuros funkcija ir augoša un kuros – dilstoša, b) kritiskos punktus, ekstrēma punktus un ekstrēmus, c) funkcijas pārliekuma punktus, funkcijas grafika ieliekuma un izliekuma intervālus un skicē funkcijas grafiku, izmantojot iegūto informāciju."},
+      {"code": "V12.7", "text_lv": "Aprēķina funkcijas lielāko un mazāko vērtību slēgtā intervālā."},
+      {"code": "V12.K", "text_lv": "Kompleksie uzdevumi: zināšanu lietošana jaunās situācijās", "results_lv": ["Nosaka robežu, izmantojot funkcijas, tās grafika īpašības vai uzziņu literatūrā atrasto definīciju un teorēmas par robežām, t. sk., novēršot nenoteiktības ∞/∞ un 0/0. (M.A.1.1.1.; M.A.4.3.1.)", "Skaidro funkcijas nepārtrauktību, izmantojot definīciju; raksturo funkcijas nepārtrauktību un pārtraukuma punktus pēc dota vai uzzīmēta funkcijas grafika, konkrētos piemēros raksturo saistību starp atvasinājuma eksistenci un funkcijas nepārtrauktību. (M.A.4.3.1.)", "Uzziņu literatūrā atrod informāciju, konkrētos piemēros skaidro, ko rāda funkcijas atvasinājums, ja funkcija, kuras arguments ir laiks, apraksta kādu procesu, piemēram, fizikā, ekonomikā. (M.A.1.1.1.; M.A.1.2.5.)", "Skaidro funkcijas atvasinājuma punktā ģeometrisko interpretāciju, izmantojot dotus vai pašu veidotus vizuālos attēlojumus, animācijas; raksturo un lieto funkcijas atvasinājuma punktā saistību ar šajā punktā novilktās pieskares vienādojumu, lai noteiktu nezināmos lielumus, formulētu spriedumus. (M.A.1.2.5.; M.A.4.3.2.)", "Pamato pakāpes funkcijas atvasināšanas formulu, izmantojot matemātiskās indukcijas principu. (M.A.4.3.2.; M.A.4.3.3.; M.A.1.2.4.; M.A.2.3.4.)", "Lieto jēdzienus “nepieciešams nosacījums” un “pietiekams nosacījums”, skaidrojot saistību starp ekstrēma punktiem un kritiskajiem punktiem, formulējot ekstrēma punktu atrašanas algoritmu u. tml. (M.A.2.3.3.; M.A.4.3.4.)", "Pēta polinomiālas funkcijas un daļveida funkcijas īpašības un konstruē funkcijas grafiku, izmantojot atvasinājumu, zināšanas par funkciju un to grafiku īpašībām, funkcijas robežu, vertikālajām un horizontālajām asimptotām. (M.A.4.3.1.; M.A.4.3.3.; M.A.4.3.4.; M.A.4.3.5.)", "Veido un uzraksta funkciju, kas matemātiski apraksta kādu lielumu ģeometrijas, fizikas vai citu jomu kontekstos, nosaka lieluma vislielāko/vismazāko vērtību dotajā intervālā, izmantojot funkcijas atvasinājumu. (M.A.2.2.1.; M.A.4.3.5.)"]}
+  ]},
+  {"code": "V13", "grade": 11, "week": 25, "hours": 40, "title_lv": "Trigonometrija", "title_en": "Trigonometry", "prereq": ["V1", "V6"], "skills": [
+      {"code": "V13.1", "text_lv": "Pāriet no grādiem uz radiāniem, un otrādi."},
+      {"code": "V13.2", "text_lv": "Uzskicē funkciju y = s in 𝑥, y = cos 𝑥, y = tg 𝑥, y = ctg 𝑥 grafikus."},
+      {"code": "V13.3", "text_lv": "Nosaka pagrieziena leņķa tangensu un kotangensu vienības riņķī, no funkciju y = tg 𝑥 un y = ctg 𝑥 grafika, lietojot digitālos rīkus; aprēķina vērtību skaitliskai izteiksmei, kas satur pagrieziena leņķa tangensus, kotangensus."},
+      {"code": "V13.4", "text_lv": "Attēlo vienības riņķī pagrieziena leņķus, ja zināma to sinusa (kosinusa, tangensa, kotangensa) vērtība."},
+      {"code": "V13.5", "text_lv": "Atrisina trigonometriskos vienādojumus formā s in (a𝑥+b) = c, cos (a𝑥+b) = c, tg (a𝑥+b) = c, ctg (a𝑥+b) = c."},
+      {"code": "V13.6", "text_lv": "Veic algebriskus pārveidojumus ar trigonometriskām izteiksmēm."},
+      {"code": "V13.7", "text_lv": "Lieto sakarības starp viena un tā paša argumenta trigonometriskajām funkcijām, redukcijas formulas, divkārša argumenta formulas un argumentu saskaitīšanas formulas izteiksmju pārveidojumos, identitāšu pierādījumos, izteiksmju skaitlisko vērtību aprēķināšanā, pārveidojot trigonometriskos vienādojumus par pamatvienādojumiem."},
+      {"code": "V13.8", "text_lv": "Atvasina funkcijas y = s in 𝑥, y = cos 𝑥, saliktu funkciju formā f (a𝑥+b), ja f ir kāda no nosauktajām funkcijām."},
+      {"code": "V13.K", "text_lv": "Kompleksie uzdevumi: zināšanu lietošana jaunās situācijās", "results_lv": ["Pierāda sakarību starp leņķa lielumu grādos un radiānos, redukcijas formulas un viena argumenta sakarības, formulu cos (α – β ) = cos α cos β + s in α s in β, izmantojot vektoru skalāro reizinājumu vai sakarības taisnleņķa trijstūrī (interpretāciju metodi); to izmanto, lai pierādītu citas argumenta summas formulas un divkāršā argumenta formulas. (M.A.1.2.4.; M.A.2.3.1.; M.A.4.4.5.; M.A.4.4.6.; M.A.4.4.7.)", "Skaidro nosacījumu par viennozīmīgu atbilstību un definē inversās trigonometriskās funkcijas, skicē to grafikus, iegūst informāciju par simbolisko apzīmējumu. (M.A.2.1.1.; M.A.4.2.2.)", "Konkrētos piemēros spriež, skaidro un pamato trigonometrisko pamatvienādojumu atrisināšanu, skaidro atrisinājumu kopas simbolisko pierakstu un to salīdzina ar virkņu simbolisko pierakstu. (M.A.1.2.1.; M.A.1.2.4.; M.A.4.5.2.)", "Argumentēti izvēlas, lieto un izvērtē dažādu, t. sk. vienādojumu atrisināšanas vispārīgo paņēmienu (sadalīšana reizinātājos, substitūcija, grafiskais paņēmiens) lietojumu trigonometrisku vienādojumu atrisināšanai. (M.A.4.5.2.; M.A.4.5.3.)", "Pēta, pamato, t. sk., izmantojot atvasinājumu, uzzīmē, t. sk. ar digitāliem rīkiem, funkciju y = a ⋅ s in (b𝑥+c) + d, y = a ⋅ cos (b𝑥+c) + d, y = a ∙ tg (b𝑥+c), y = a ∙ ctg (b𝑥+c) grafikus, nosaka to definīcijas kopu, vērtību kopu, periodu, funkcijas nulles, vienādas zīmes intervālus, augšanas/dilšanas intervālus, lielāko/mazāko vērtību, asimptotas un paritāti, izmantojot grafiku un analītiski; vispārīgi raksturo trigonometrisko funkciju grafiku transformācijas, novietojumu koordinātu plaknē. (M.O.4.2.4.; M.O.4.2.5.; M.A.4.2.5.)", "Izmantojot digitālu simulāciju vai situācijas aprakstu, pēta un matemātiski raksturo fizikālos lielumus un sakarības starp tiem, nosaka nezināmos lielumus dažādos fizikas kontekstos, piemēram, mehāniskās svārstības, skaņa, maiņstrāva. (M.O.3.3.2.; M.O.4.2.6.)"]}
+  ]},
+  {"code": "V14", "grade": 11, "week": 31, "hours": 26, "title_lv": "Paralelitāte un perpendikularitāte telpā", "title_en": "Lines and planes in space", "prereq": ["V4"], "skills": [
+      {"code": "V14.1", "text_lv": "Raksturo un pamato divu taišņu, taisnes un plaknes, divu plakņu savstarpējo novietojumu."},
+      {"code": "V14.2", "text_lv": "Lieto atbilstošus simbolus, pieņemtos apzīmējumus un jēdzienus figūru savstarpējā novietojuma raksturošanai, spriedumu un uzdevumu atrisinājuma pierakstīšanai."},
+      {"code": "V14.3", "text_lv": "Veido telpisku figūru un daudzskaldņu attēlus plaknē."},
+      {"code": "V14.4", "text_lv": "Lieto taišņu, plakņu, taišņu un plakņu paralelitātes un perpendikularitātes nosacījumus, definīcijas leņķim starp taisnēm telpā, leņķim starp taisni un plakni, divplakņu kakta leņķim un attālumam līdz plaknei, sakarību starp slīpni, slīpnes projekciju un perpendikulu, sakarību starp slīpņu un to projekciju garumiem, triju perpendikulu teorēmu, lai formulētu un pamatotu apgalvojumus un aprēķinātu nezināmos lielumus."},
+      {"code": "V14.5", "text_lv": "Veido un raksturo daudzskaldņa šķēlumu ar plakni."},
+      {"code": "V14.K", "text_lv": "Kompleksie uzdevumi: zināšanu lietošana jaunās situācijās", "results_lv": ["Skaidro stereometriju kā aksiomātisku sistēmu un veido pierādījumus, izmantojot piederības aksiomas, secinājumus no tām, lietojot tiešo pierādījumu un pierādījumu no pretējā. (M.A.2.3.2.; M.A.6.3.1.)", "Skaidro un nosaka leņķi starp šķērsām taisnēm. (M.A.6.3.4.)", "Pēta un formulē vispārīgus secinājumus par plaknes figūras un telpiska ķermeņa attēlošanu paralēlajā projicēšanā; izmanto uzziņu avotus, lai izvērtētu iegūto rezultātu. (M.A.1.1.1.; M.A.2.1.1.; M.A.6.3.2.)", "Veido telpiska ķermeņa šķēlumu ar plakni, ja dotie šķēluma plaknes punkti nav tieši savienojami; skaidro un pamato konstrukcijas gaitu. (M.A.6.3.3.)", "Pierāda taisnes un plaknes perpendikularitātes pazīmi, teorēmu par slīpņu un to projekciju garumu salīdzināšanu, triju perpendikulu teorēmu; formulē un pierāda apgrieztās teorēmas. (M.O.2.3.1.; M.A.2.1.2.)"]}
+  ]},
+  {"code": "V15", "grade": 12, "week": 1, "hours": 32, "title_lv": "Varbūtību teorijas elementi", "title_en": "Probability theory", "prereq": ["V5", "V9"], "skills": [
+      {"code": "V15.1", "text_lv": "Konkrētos piemēros nosaka mēģinājumu iznākumu kopu, tās noteiktas apakškopas atbilstoši nosacījumiem."},
+      {"code": "V15.2", "text_lv": "Nosaka, attēlo ar Venna diagrammu divu notikumu apvienojumu, šķēlumu, starpību; izmanto darbības ar notikumiem, lai skaidrotu un aprēķinātu varbūtību."},
+      {"code": "V15.3", "text_lv": "Aprēķina relatīvo biežumu/statistisko varbūtību."},
+      {"code": "V15.4", "text_lv": "Aprēķina divu notikumu apvienojuma varbūtību P (A ∪ B)."},
+      {"code": "V15.5", "text_lv": "Aprēķina notikumam A pretējo notikumu A ̅, izmantojot spriešanu vai sakarību P (A) =1 – P (A ̅)."},
+      {"code": "V15.6", "text_lv": "Lieto varbūtību reizināšanas formulu."},
+      {"code": "V15.7", "text_lv": "Aprēķina nosacīto varbūtību, izmantojot formulu P (A│B) = P (A ∩ B) P (B) ."},
+      {"code": "V15.K", "text_lv": "Kompleksie uzdevumi: zināšanu lietošana jaunās situācijās", "results_lv": ["Iegūst datus (t. sk. digitāli) un skaidro, kas ir notikuma relatīvais biežums/statistiskā varbūtība, formulē ar datiem pamatotus secinājumus, izmantojot doto vai aprēķināto statistisko varbūtību, tās saistību ar varbūtību. (M.O.5.2.3.)", "Konkrētos piemēros izmanto izvēļu koku un skaidro, kas ir nosacītā varbūtība, attēlo un raksturo saistību starp P (B), P (B ̅ ), P (A│B ), P (A ̅│B ), P (A│B ̅ ), P (A ̅│B ̅ ) un to skaitliskajām vērtībām, formulē secinājumus. (M.O.5.2.5.)", "Pamato, vai notikumi a) ir nesavienojami vai savienojami, b) ir vai nav neatkarīgi; skaidro formulas vai paņēmiena izvēli varbūtības aprēķināšanai. (M.O.5.2.6.; M.A.5.2.1.)", "Lieto pilnās varbūtības formulu. (M.A.5.2.1.; M.A.5.2.2.)"]}
+  ]},
+  {"code": "V16", "grade": 12, "week": 6, "hours": 22, "title_lv": "Polinomi", "title_en": "Polynomials", "prereq": ["9.4", "V7"], "skills": [
+      {"code": "V16.1", "text_lv": "Lieto polinoma simbolisko pierakstu, formulējot apgalvojumus, pierakstot matemātiskas izteiksmes un to pārveidojumus."},
+      {"code": "V16.2", "text_lv": "Nedalot nosaka atlikumu polinoma P𝑛 (𝑥) dalījumam ar binomu 𝑥–𝑥0."},
+      {"code": "V16.3", "text_lv": "Dala polinomu P𝑛 (𝑥) ar binomu 𝑥–𝑥0."},
+      {"code": "V16.4", "text_lv": "Sadala reizinātājos polinomu, izmantojot Bezū teorēmas secinājumu."},
+      {"code": "V16.5", "text_lv": "Nosaka polinoma P𝑛 (𝑥) veselās saknes."},
+      {"code": "V16.K", "text_lv": "Kompleksie uzdevumi: zināšanu lietošana jaunās situācijās", "results_lv": ["Atrisina augstāku kārtu vienādojumus, lietojot piemērotu vienādojumu risināšanas paņēmienu (sadalīšanu reizinātājos, substitūciju, grafisko paņēmienu); skaidro paņēmiena izvēli. (M.A.2.1.1.; M.A.4.5.4.)", "Dala 𝑛­tās pakāpes polinomu ar m­tās pakāpes polinomu (𝑛 ≥ m), skaidro iespēju izmantot polinomu reizināšanu un saskaitīšanu, lai pārbaudītu dalīšanas rezultātu ar atlikumu vai bez tā. (M.A.1.2.1.)", "Skaidro un lieto Bezū teorēmas secinājumu polinomu sadalīšanai reizinātājos, algebrisku daļu saīsināšanai, augstāku kārtu vienādojumu atrisināšanai. (M.A.4.4.1.)", "Pēta, formulē un pamato sakarības starp reducēta trešās pakāpes vienādojuma saknēm un koeficientiem (vispārinātā Vjeta teorēma). (M.A.2.1.2.)"]}
+  ]},
+  {"code": "V17", "grade": 12, "week": 9, "hours": 34, "title_lv": "Integrālis, tā lietojums", "title_en": "Integral and its use", "prereq": ["V12"], "skills": [
+      {"code": "V17.1", "text_lv": "Aprēķina nenoteikto integrāli, izmantojot nenoteiktā integrāļa īpašības, integrēšanas pamatformulas."},
+      {"code": "V17.2", "text_lv": "Aprēķina noteikto integrāli, izmantojot Ņūtona–Leibnica formulu."},
+      {"code": "V17.3", "text_lv": "Aprēķina plaknes figūras laukumu, izmantojot noteikto integrāli."},
+      {"code": "V17.4", "text_lv": "Aprēķina rotācijas ķermeņa tilpumu, izmantojot noteikto integrāli."},
+      {"code": "V17.K", "text_lv": "Kompleksie uzdevumi: zināšanu lietošana jaunās situācijās", "results_lv": ["Skaidro, lieto nenoteikto integrāli, tā īpašības un integrēšanas formulas. (M.A.4.3.6.)", "Risina kompleksu matemātisku problēmu, saistot algebras un matemātiskās analīzes zināšanas, piemēram, integrē, izmantojot polinoma dalīšanu ar polinomu, veselā izteikšanu no algebriskas daļas. (M.A.1.2.4.; M.A.4.3.7.)", "Skaidro līklīnijas trapeces laukuma aprēķināšanu, lieto noteikto integrāli, lieto Ņūtona–Leibnica formulu plaknes figūras laukuma un rotācijas ķermeņa tilpuma aprēķināšanai. (M.A.1.2.5.; M.A.4.3.7.)", "Skaidro, lieto noteikto integrāli taisnvirziena kustībā noietā ceļa, ātruma noteikšanai, kompleksas problēmas (konteksts – taisnvirziena kustība) atrisināšanai. (M.A.1.2.5.; M.A.4.3.7.)"]}
+  ]},
+  {"code": "V18", "grade": 12, "week": 15, "hours": 28, "title_lv": "Prizma un piramīda", "title_en": "Prism and pyramid", "prereq": ["V14", "8.4"], "skills": [
+      {"code": "V18.1", "text_lv": "Konstruē dotai figūrai homotētisku figūru ģeometriski un koordinātu formā."},
+      {"code": "V18.2", "text_lv": "Aprēķina nezināmos lielumus, t. sk. homotētijas koeficientu, izmantojot doto informāciju par homotētiskām figūrām."},
+      {"code": "V18.3", "text_lv": "Raksturo, pamato, attēlo raksturīgos elementus (piemēram, nogriežņus, leņķus, šķēlumus, šķautnes, skaldnes) prizmā, piramīdā, nošķeltā piramīdā."},
+      {"code": "V18.4", "text_lv": "Veido telpiska ķermeņa zīmējumu, ievērojot nosacījumus par to, kādi lielumi saglabājas, kādi – nesaglabājas."},
+      {"code": "V18.5", "text_lv": "Attēlo un iegūst nepieciešamo informāciju no telpiska ķermeņa attēlojuma dažādās plaknēs."},
+      {"code": "V18.6", "text_lv": "Aprēķina prizmas, piramīdas un nošķeltas piramīdas raksturīgo nogriežņu garumu un raksturīgo leņķu lielumu, izmantojot plaknes figūru īpašības, t. sk., ja lielumi uzdoti vispārīgi, pamato savus spriedumus."},
+      {"code": "V18.7", "text_lv": "Lieto prizmas, t. sk. slīpas, piramīdas un nošķeltas piramīdas virsmas laukuma un tilpuma aprēķināšanas formulas, t. sk., ja lielumi uzdoti vispārīgi, pamato savus spriedumus."},
+      {"code": "V18.K", "text_lv": "Kompleksie uzdevumi: zināšanu lietošana jaunās situācijās", "results_lv": ["Pierāda, ka figūras ir homotētiskas. (M.O.6.1.2.; M.A.2.1.2.)", "Kritiski izvērtē telpiska ķermeņa zīmējuma viennozīmīgu atbilstību objektam, iesaka precizējumus, kas jāveic zīmējumā un argumentē savus spriedumus. (M.A.1.1.1.; M.A.1.2.1.; M.A.6.3.2.)", "Pamato slīpas prizmas virsmas laukuma un tilpuma aprēķināšanas formulas. (M.A.6.3.5.)", "Pēta, formulē un pamato īpašības piramīdai ar vienādām sānu šķautnēm, piramīdai ar vienādiem divplakņu kakta leņķiem pie pamata. (M.A.2.1.2.)", "Algebriski modelē un pamato sakarības starp lielumiem prizmās un piramīdās, pēta, nosaka un pamato lielumu iespējamās vērtības. (M.A.6.3.4.)"]}
+  ]},
+  {"code": "V19", "grade": 12, "week": 19, "hours": 36, "title_lv": "Rotācijas ķermeņi, ģeometrisko ķermeņu kombinācijas", "title_en": "Solids of revolution", "prereq": ["V18"], "skills": [
+      {"code": "V19.1", "text_lv": "Uzzīmē un raksturo rotācijas ķermeni, kas veidojas, plaknes figūrai rotējot ap dotu taisni, spriežot vai izmantojot digitālos rīkus."},
+      {"code": "V19.2", "text_lv": "Uzzīmē un raksturo rotācijas ķermeņa aksiālšķēlumu, lodes šķēlumu ar plakni un šķēlumu raksturīgos lielumus."},
+      {"code": "V19.3", "text_lv": "Lieto plaknes figūru līdzību, lai aprēķinātu konusa un nošķelta konusa elementus, ja dotie lielumi ir konkrēti un vispārīgi uzdoti lielumi."},
+      {"code": "V19.4", "text_lv": "Lieto cilindra, konusa, lodes virsmas laukuma un tilpuma aprēķināšanas formulas, lai aprēķinātu nezināmo lielumu, formulētu un pamatotu apgalvojumus, ja dotie lielumi ir konkrēti un vispārīgi uzdoti lielumi."},
+      {"code": "V19.5", "text_lv": "Uzziņas literatūrā iegūst uzdevuma atrisināšanai nepieciešamo formulu jaunās vai neskaidrās situācijās un skaidro formulas pierakstā lietoto apzīmējumu nozīmi."},
+      {"code": "V19.6", "text_lv": "Veido telpisku ķermeņu (prizma un cilindrs, konuss un piramīda, cilindrs un konuss, lode un cilindrs, prizma un lode, konuss un lode) kombinācijas attēlus plaknē, t. sk. ar digitālo rīku palīdzību."},
+      {"code": "V19.K", "text_lv": "Kompleksie uzdevumi: zināšanu lietošana jaunās situācijās", "results_lv": ["Pamato formulas konusa sānu virsmas laukuma aprēķināšanai, izmantojot sānu virsmas izklājumu, zināšanas par riņķa sektoru, tā raksturīgiem lielumiem. (M.O.2.1.1.; M.O.2.3.1.; M.O.6.3.5.)", "Pamato telpisku ķermeņu kombinācijas (prizma un cilindrs, konuss un piramīda, cilindrs un konuss, lode un cilindrs, prizma un lode, konuss un lode) eksistenci (iespēju ievilkt, apvilkt), izvēlas situācijai piemērotāko attēlošanas veidu, t. sk., izmantojot digitālos rīkus. (M.A.2.1.2.; M.A.6.3.7.)", "Pēta, formulē, pierāda un lieto telpisku ķermeņu un to kombināciju īpašības, pamato sakarības starp abu ķermeņu raksturīgajiem lielumiem, nosaka un pamato lielumu iespējamās vērtības. (M.A.6.3.4.; M.A.6.3.5.; M.A.6.3.6.; M.A.6.3.7.)", "Risina kompleksu problēmu, saistot stereometrijas un citas matemātikas apakšnozares satura elementus jaunā situācijā, piemēram, veido algebrisko modeli, nosaka lielumu mazāko/lielāko iespējamo vērtību, izmantojot atvasinājumu, aprēķina rotācijas ķermeņa tilpumu, izmantojot noteikto integrāli. (M.A.1.2.4.; M.A.2.1.1.; M.A.2.3.1.; M.A.4.3.5.)"]}
+  ]},
+  {"code": "V20", "grade": 12, "week": 25, "hours": 26, "title_lv": "Varbūtību sadalījumi", "title_en": "Probability distributions", "prereq": ["V15"], "skills": [
+      {"code": "V20.1", "text_lv": "Nosaka gadījuma lieluma veidu (diskrēts, nepārtraukts)."},
+      {"code": "V20.2", "text_lv": "Konkrētos piemēros raksturo varbūtību sadalījuma veidu (vienmērīgs, binomiāls)."},
+      {"code": "V20.3", "text_lv": "Nosaka varbūtības diskrēta gadījuma lieluma vērtībām, ja dota tabula, grafiks vai formula."},
+      {"code": "V20.4", "text_lv": "Lieto diskrēta gadījuma lieluma sagaidāmās vērtības aprēķināšanas formulu ar nezināmo jebkurā pozīcijā."},
+      {"code": "V20.5", "text_lv": "Lieto Bernulli formulu varbūtību noteikša- nai."},
+      {"code": "V20.6", "text_lv": "Ar piemērotiem digitāliem rīkiem zīmē normālsadalījumu, ja zināma vidējā vērtība un standartnovirze, un nolasa atbilstošās varbūtības."},
+      {"code": "V20.K", "text_lv": "Kompleksie uzdevumi: zināšanu lietošana jaunās situācijās", "results_lv": ["Konkrētos piemēros skaidro un nosaka diskrēta gadījuma lieluma varbūtību sadalījumu, aprēķina nezināmos lielumus. (M.A.5.2.3.)", "Saskata, raksturo binomiālo sadalījumu, lieto Bernulli formulu, binomiālā sadalījuma sagaidāmās vērtības aprēķināšanas formulu. (M.A.5.2.4.)", "Saskata, raksturo normālsadalījumu, lieto vidējo vērtību, standartnovirzi un vienas, divu un trīs standartnoviržu likumu datu raksturošanai. (M.A.5.3.1.)", "Formulē pētāmo sakarību, veic izpēti, pamatoti izvēlas statistiskas lielumus datu raksturošanai, formulē pamatotus secinājumus. (M.A.5.3.3.; M.A.5.3.4.)"]}
+  ]},
+  {"code": "V21", "grade": 12, "week": 29, "hours": 38, "title_lv": "Vienādojumi un nevienādības, to sistēmas", "title_en": "Equations, inequalities, systems", "prereq": ["V11", "V13", "V7"], "skills": [
+      {"code": "V21.1", "text_lv": "Atrisina augstāku kārtu nevienādības ar intervālu metodi."},
+      {"code": "V21.2", "text_lv": "Atrisina vienādojumus un nevienādības, izvēloties piemērotāko no vispārīgajām risināšanas metodēm (piemēram, sadalīšana reizinātājos, substitūcijas metode, grafiskā metode)."},
+      {"code": "V21.3", "text_lv": "Atrisina vienādojumu un nevienādību sistēmas, izvēloties piemērotāko risināšanas metodi."},
+      {"code": "V21.4", "text_lv": "Atrisina situāciju uzdevumus, sastādot vienādojumu vai vienādojumu sistēmu."},
+      {"code": "V21.5", "text_lv": "Atrisina nevienādības un nevienādību sistēmas ar diviem mainīgajiem, attēlojot koordinātu plaknē to atrisinājumu kopu."},
+      {"code": "V21.K", "text_lv": "Kompleksie uzdevumi: zināšanu lietošana jaunās situācijās", "results_lv": ["Konkrētos piemēros skaidro, ko nozīmē risināt vienādojumu un nevienādību ar parametru; atrisina dažādu veidu vienkāršus vienādojumus, to sistēmas un nevienādības ar parametru. (M.A.2.1.3.)", "Atrisina vienādojumus, t. sk., augstāku kārtu lietojot piemērotu risināšanas paņēmienu (sadalot reizinātājos, substitūciju, grafisko paņēmienu), un skaidro paņēmiena izvēli. (M.A.2.1.1.; M.A.4.5.4.)", "Atrisina jauktas vienādojumu sistēmas, kas var saturēt pirmās, otrās pakāpes vienādojumus, daļveida vienādojumus, eksponentvienādojumus vai logaritmiskus vienādojumus. (M.A.4.5.5.)", "Sastāda matemātisko modeli (vienādojumu, nevienādību, vienādojumu sistēmu, nevienādību sistēmu) atbilstoši problēmas nosacījumiem, atrisina to un izvērtē matemātiskā atrisinājuma atbilstību situācijai. (M.O.4.5.7.; M.A.2.1.1.; M.A.2.2.2.)"]}
+  ]},
+  {"code": "O1", "grade": 5, "week": null, "hours": 12, "title_lv": "Pilnā pārlase, piemērs", "title_en": "Case analysis, examples", "prereq": ["3.2"], "skills": [
+      {"code": "O1.1", "text_lv": "Pilnā pārlase, piemērs"}
+  ]},
+  {"code": "O2", "grade": 5, "week": null, "hours": 12, "title_lv": "Maģiskās konfigurācijas, skaitļu sakārtojumi", "title_en": "Magic squares, number arrangements", "prereq": ["3.2"], "skills": [
+      {"code": "O2.1", "text_lv": "Maģiskās konfigurācijas, skaitļu sakārtojumi"}
+  ]},
+  {"code": "O3", "grade": 5, "week": null, "hours": 12, "title_lv": "Skaitļa pieraksts", "title_en": "Digits and number notation", "prereq": ["5.1"], "skills": [
+      {"code": "O3.1", "text_lv": "Skaitļa pieraksts"}
+  ]},
+  {"code": "O4", "grade": 5, "week": null, "hours": 12, "title_lv": "Saskaitīšanas un reizināšanas likums, izlases", "title_en": "Sum and product rules", "prereq": ["4.4"], "skills": [
+      {"code": "O4.1", "text_lv": "Saskaitīšanas un reizināšanas likums, izlases"}
+  ]},
+  {"code": "O5", "grade": 5, "week": null, "hours": 12, "title_lv": "Svēršanas uzdevumi, turnīri", "title_en": "Weighing puzzles, tournaments", "prereq": ["O4"], "skills": [
+      {"code": "O5.1", "text_lv": "Svēršanas uzdevumi, turnīri"}
+  ]},
+  {"code": "O6", "grade": 5, "week": null, "hours": 12, "title_lv": "Periodiskas virknes", "title_en": "Periodic sequences", "prereq": ["5.2"], "skills": [
+      {"code": "O6.1", "text_lv": "Periodiskas virknes"}
+  ]},
+  {"code": "O7", "grade": 6, "week": null, "hours": 12, "title_lv": "Simetrija spēlēs", "title_en": "Games and symmetric strategy", "prereq": ["O1"], "skills": [
+      {"code": "O7.1", "text_lv": "Simetrija spēlēs"}
+  ]},
+  {"code": "O8", "grade": 6, "week": null, "hours": 12, "title_lv": "Skaitļu dalāmība", "title_en": "Divisibility", "prereq": ["5.2"], "skills": [
+      {"code": "O8.1", "text_lv": "Skaitļu dalāmība"}
+  ]},
+  {"code": "O9", "grade": 6, "week": null, "hours": 12, "title_lv": "Dirihlē princips", "title_en": "Pigeonhole principle", "prereq": ["4.4"], "skills": [
+      {"code": "O9.1", "text_lv": "Dirihlē princips"}
+  ]},
+  {"code": "O10", "grade": 6, "week": null, "hours": 12, "title_lv": "Induktīvi spriedumi, pāreja uz vienkāršāku problēmu", "title_en": "Inductive reasoning, simpler cases", "prereq": ["O1"], "skills": [
+      {"code": "O10.1", "text_lv": "Induktīvi spriedumi, pāreja uz vienkāršāku problēmu"}
+  ]},
+  {"code": "O11", "grade": 7, "week": null, "hours": 12, "title_lv": "Eilera-Venna diagrammas", "title_en": "Euler-Venn diagrams", "prereq": ["7.1"], "skills": [
+      {"code": "O11.1", "text_lv": "Eilera-Venna diagrammas"}
+  ]},
+  {"code": "O12", "grade": 7, "week": null, "hours": 12, "title_lv": "Grafi", "title_en": "Graphs", "prereq": ["O4"], "skills": [
+      {"code": "O12.1", "text_lv": "Grafi"}
+  ]},
+  {"code": "O13", "grade": 7, "week": null, "hours": 12, "title_lv": "Invariantu metode", "title_en": "Invariants", "prereq": ["O8"], "skills": [
+      {"code": "O13.1", "text_lv": "Invariantu metode"}
+  ]},
+  {"code": "O14", "grade": 7, "week": null, "hours": 12, "title_lv": "Invariantu metode – krāsošana", "title_en": "Coloring arguments", "prereq": ["O13"], "skills": [
+      {"code": "O14.1", "text_lv": "Invariantu metode – krāsošana"}
+  ]},
+  {"code": "O15", "grade": 7, "week": null, "hours": 12, "title_lv": "Plaknes un figūru pārklāšana, figūras sadalīšana", "title_en": "Tiling and cutting figures", "prereq": ["4.7"], "skills": [
+      {"code": "O15.1", "text_lv": "Plaknes un figūru pārklāšana, figūras sadalīšana"}
+  ]},
+  {"code": "O16", "grade": 7, "week": null, "hours": 12, "title_lv": "Ģeometrija: trijstūri un leņķi, pierādījuma uzdevumi", "title_en": "Geometry proofs: triangles, angles", "prereq": ["7.6"], "skills": [
+      {"code": "O16.1", "text_lv": "Ģeometrija: trijstūri un leņķi, pierādījuma uzdevumi"}
+  ]},
+  {"code": "O17", "grade": 8, "week": null, "hours": 12, "title_lv": "Ģeometrija, palīglīnijas", "title_en": "Geometry with auxiliary lines", "prereq": ["O16", "8.5"], "skills": [
+      {"code": "O17.1", "text_lv": "Ģeometrija, palīglīnijas"}
+  ]},
+  {"code": "O18", "grade": 8, "week": null, "hours": 12, "title_lv": "Vienādojumi veselos skaitļos", "title_en": "Equations in integers", "prereq": ["O8", "7.8"], "skills": [
+      {"code": "O18.1", "text_lv": "Vienādojumi veselos skaitļos"}
+  ]},
+  {"code": "O19", "grade": 8, "week": null, "hours": 12, "title_lv": "Ekstremālais princips", "title_en": "Extremal principle", "prereq": ["O1"], "skills": [
+      {"code": "O19.1", "text_lv": "Ekstremālais princips"}
+  ]},
+  {"code": "O20", "grade": 9, "week": null, "hours": 12, "title_lv": "Rekurentas virknes", "title_en": "Recurrent sequences", "prereq": ["9.7"], "skills": [
+      {"code": "O20.1", "text_lv": "Rekurentas virknes"}
+  ]},
+  {"code": "O21", "grade": 9, "week": null, "hours": 12, "title_lv": "Atlikumi un kongruences", "title_en": "Remainders, modular arithmetic", "prereq": ["O8"], "skills": [
+      {"code": "O21.1", "text_lv": "Atlikumi un kongruences"}
+  ]},
+  {"code": "O22", "grade": 9, "week": null, "hours": 12, "title_lv": "Riņķa līnijas ģeometrija, ievilkti leņķi", "title_en": "Circle geometry, inscribed angles", "prereq": ["9.8", "O16"], "skills": [
+      {"code": "O22.1", "text_lv": "Riņķa līnijas ģeometrija, ievilkti leņķi"}
+  ]},
+  {"code": "O23", "grade": 9, "week": null, "hours": 12, "title_lv": "Kvadrātvienādojumi, pilnā kvadrāta atdalīšana", "title_en": "Quadratics, completing the square", "prereq": ["9.5"], "skills": [
+      {"code": "O23.1", "text_lv": "Kvadrātvienādojumi, pilnā kvadrāta atdalīšana"}
+  ]},
+  {"code": "O24", "grade": 10, "week": null, "hours": 12, "title_lv": "Nevienādību pierādīšana, vidējie lielumi", "title_en": "Proving inequalities, means", "prereq": ["9.4", "8.3"], "skills": [
+      {"code": "O24.1", "text_lv": "Nevienādību pierādīšana, vidējie lielumi"}
+  ]},
+  {"code": "O25", "grade": 10, "week": null, "hours": 12, "title_lv": "Polinomi, Vjeta teorēma", "title_en": "Polynomials, Vieta's formulas", "prereq": ["9.5"], "skills": [
+      {"code": "O25.1", "text_lv": "Polinomi, Vjeta teorēma"}
+  ]},
+  {"code": "O26", "grade": 10, "week": null, "hours": 12, "title_lv": "Kombinatorika: izlases, binomiālie koeficienti", "title_en": "Combinatorics, binomial coefficients", "prereq": ["V5", "O4"], "skills": [
+      {"code": "O26.1", "text_lv": "Kombinatorika: izlases, binomiālie koeficienti"}
+  ]},
+  {"code": "O27", "grade": 11, "week": null, "hours": 12, "title_lv": "Funkcionālvienādojumi", "title_en": "Functional equations", "prereq": ["V6"], "skills": [
+      {"code": "O27.1", "text_lv": "Funkcionālvienādojumi"}
+  ]}
+]
