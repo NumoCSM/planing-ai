@@ -3,6 +3,5 @@
 .venv/
 .ruff_cache/
 __pycache__/
-data/
-out/
 unsloth_compiled_cache/
+data/training/

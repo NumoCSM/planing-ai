@@ -1,13 +1,12 @@
 from pathlib import Path
 
-ROOT = Path(__file__).parent
-GRAPH_FILE = ROOT / "curriculum" / "skills_graph.json"
-DATA_DIR = ROOT / "data"
-PLANS_FILE = DATA_DIR / "plans.jsonl"
-OUT_DIR = ROOT / "out"
-MODEL_DIR = ROOT / "model"
+DATA_FOLDER = Path(__file__).parent.parent / "data"
 
-SCHOOL_WEEKS = 34
+CURRICULUM_FILE = DATA_FOLDER / "skola2030" / "skills.json"
+MODEL_FILE = DATA_FOLDER /  "models" / "numo.gguf"
+
+SERVER_PORT = 8000
+
 MINUTES_PER_TASK = 2
 MINUTE_OPTIONS = [5, 10, 15, 20, 30, 45, 60, 90, 120, 180, 240]
 MAX_PLAN_DAYS = 7
@@ -25,17 +24,7 @@ MAX_NEAR_TOPICS = 9
 MAX_OLD_WEAK_TOPICS = 3
 MAX_PLAN_SKILLS = 20
 
-STUDENTS_TO_GENERATE = 200000
-
-STUDENT_MODEL = "unsloth/Qwen3.5-0.8B"
-LORA_RANK = 64
-EPOCHS = 1
-LEARNING_RATE = 2e-4
-MAX_TOKENS = 4096
-GGUF_QUANT = "q8_0"
-
 LLAMA_SERVER = Path("~/.unsloth/llama.cpp/llama-server").expanduser()
 LLAMA_PORT = 8080
 PARALLEL_PLANS = 8
-EVAL_STUDENTS = 100
-EVAL_FIRST_STUDENT = 1000000
+TOKENS_PER_PLAN = 4096
